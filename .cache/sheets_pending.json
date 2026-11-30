@@ -3283,6 +3283,43 @@
       "headline": "Defesa Civil:(ES)  ALERTA de CHUVA PERSISTENTE e VENTO em Aracruz, Ibiracu e Joao Neiva nas proximas 4 horas. Evite area de risco. Emergencia ligue 193.",
       "description": "(ES)  ALERTA de CHUVA PERSISTENTE e VENTO em Aracruz, Ibiracu e Joao Neiva nas proximas 4 horas. Evite area de risco. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193."
+    },
+    {
+      "identifier": "201310/2026",
+      "entry_id": "201310/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-11-30T16:07:43-03:00",
+      "onset": "2026-11-30T16:07:43-03:00",
+      "expires": "2026-11-30T20:05:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Guaçuí/ES, Dores do Rio Preto/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de  CHUVA INTENSA, RAIOSe VENTO  em Dores do Rio Preto e Guacui nas proximas 04 horas. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de  CHUVA INTENSA, RAIOSe VENTO  em Dores do Rio Preto e Guacui nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193."
     }
   ]
 }
