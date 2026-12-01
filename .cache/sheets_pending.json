@@ -3357,6 +3357,53 @@
       "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil.",
       "description": "(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193."
+    },
+    {
+      "identifier": "201563/2026",
+      "entry_id": "201563/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-01T17:32:07-03:00",
+      "onset": "2026-12-01T17:32:07-03:00",
+      "expires": "2026-12-01T20:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201803",
+          "municipio_nome": "Divino de São Lourenço",
+          "municipio_slug": "divino-de-sao-lourenco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO nas regioes de CAPARAO nas proximas 03 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO nas regioes de CAPARAÓ nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193."
     }
   ]
 }
