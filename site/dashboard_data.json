@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:38:35.237224-03:00",
+  "generated_at": "2026-12-01T16:43:12.573888-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "window_hours": 24,
@@ -1027,7 +1027,7 @@
     }
   ],
   "cards": {
-    "vigentes": 1,
+    "vigentes": 0,
     "ultimas24h": 1,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
@@ -1048,7 +1048,7 @@
       "location": "Mimoso do Sul",
       "uf": "ES",
       "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil.",
-      "status": "vigente",
+      "status": "expirado",
       "identifier": "201508/2026",
       "entry_id": "201508/2026",
       "sent": "2026-12-01T13:45:38-03:00",
@@ -1123,7 +1123,7 @@
   ],
   "status_distribution": [
     {
-      "label": "vigente",
+      "label": "expirado",
       "count": 1
     }
   ],
@@ -1158,7 +1158,7 @@
       "sender": "CENAD-SEDEC",
       "senderName": "Defesa Civil Estadual do Espírito Santo",
       "sent": "2026-12-01T13:45:38-03:00",
-      "status": "vigente",
+      "status": "expirado",
       "msgType": "Alert",
       "category": "Met",
       "event": "CHUVAS INTENSAS",
@@ -1217,7 +1217,7 @@
       "uf": "ES",
       "location": "Mimoso do Sul",
       "event_short": "Chuvas Intensas",
-      "status_vigencia": "vigente",
+      "status_vigencia": "expirado",
       "date": "01/12/2026",
       "time": "13:45",
       "sent_br": "2026-12-01T13:45:38-03:00",
@@ -1226,10 +1226,10 @@
       "duration_minutes": 174,
       "duration_hours": 2.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 172,
-      "time_since_hours": 2.87,
+      "time_since_minutes": 177,
+      "time_since_hours": 2.95,
       "time_since_bucket": "1h a 3h",
-      "is_active": true,
+      "is_active": false,
       "affected_municipio_ids": [
         "3203403",
         "3203809"
