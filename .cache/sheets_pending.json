@@ -3320,6 +3320,43 @@
       "headline": "Defesa Civil:(ES)  ALERTA de  CHUVA INTENSA, RAIOSe VENTO  em Dores do Rio Preto e Guacui nas proximas 04 horas. Evite area de risco. Emergencia ligue 193.",
       "description": "(ES)  ALERTA de  CHUVA INTENSA, RAIOSe VENTO  em Dores do Rio Preto e Guacui nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento. Em casos de emergência ligue 193."
+    },
+    {
+      "identifier": "201508/2026",
+      "entry_id": "201508/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-01T13:45:38-03:00",
+      "onset": "2026-12-01T13:45:38-03:00",
+      "expires": "2026-12-01T16:40:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Mimoso do Sul/ES, Muqui/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil.",
+      "description": "(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193."
     }
   ]
 }
