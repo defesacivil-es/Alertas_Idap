@@ -20,7 +20,11 @@ O titulo e resolvido pelo ID; renomear a aba nao altera o destino.
 - Datas texto em horario de Brasilia, formato DD/MM/AAAA HH:mm:ss. IDs e
   mensagens sao texto RAW: formula recebida no RSS nao e executada.
 - Cabecalhos sao criados somente em aba inteiramente vazia. Estrutura diferente
-  ou IDs duplicados bloqueiam o envio; nao sobrescrevemos dados existentes.
+  por adicao ou reordenacao de colunas e aceita por nome. Colunas obrigatorias
+  ausentes, titulos vazios/duplicados ou IDs duplicados bloqueiam o envio;
+  nao sobrescrevemos dados existentes.
+- A coluna opcional Tipo de Envio segue a regra operacional aprovada: Severo e
+  Extremo = Cell Broadcast; demais niveis = SMS/WhatsApp. Nao e comprovacao de entrega.
 - Linhas ja existentes sao preservadas mesmo que o RSS tenha alterado o conteudo.
   Ha aviso no log para divergencias; alertas com novo ID criam nova linha.
 - A primeira execucao captura o historico ainda disponivel e o feed; nao ha
@@ -136,7 +140,8 @@ nao persiste estado remoto nem grava na planilha de producao.
    Nao inserir alerta ficticio nem apagar linhas reais para testar.
 
 Falhas de autenticacao ou Sheets aparecem em outcome/summary, mas nao bloqueiam
-a publicacao do dashboard. Falha de persistencia Git falha o build para nao
+a publicacao do dashboard. Um job de verificacao separado marca o workflow como
+falho quando o Sheets falha, evitando status verde enganoso. Falha de persistencia Git falha o build para nao
 anunciar uma fila apenas local como duravel. A desativacao de Sheets nao remove
 registros da planilha nem apaga a fila ja existente.
 

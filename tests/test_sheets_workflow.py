@@ -32,6 +32,16 @@ class WorkflowTests(unittest.TestCase):
         self.assertTrue(any(".cache/sheets_pending.json" in s["with"]["path"] for s in artifacts))
         self.assertFalse(any("gha-creds" in s["with"]["path"] for s in artifacts))
 
+    def test_sync_failure_is_visible_without_blocking_deploy(self):
+        workflow = yaml.safe_load(Path(".github/workflows/idap_daily_maps.yml").read_text(encoding="utf-8"))
+        jobs = workflow["jobs"]
+        self.assertIn("sheets_problem", jobs["build"]["outputs"])
+        self.assertEqual(jobs["deploy"]["needs"], "build")
+        status = jobs["sheets-status"]
+        self.assertEqual(status["needs"], "build")
+        self.assertIn("sheets_problem", status["if"])
+        self.assertIn("exit 1", status["steps"][0]["run"])
+
     def test_dry_run_does_not_authenticate_and_denied_apply_does_not_touch_queue(self):
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / "pending.json"

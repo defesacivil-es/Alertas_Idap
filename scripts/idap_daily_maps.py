@@ -1049,7 +1049,7 @@ def main() -> int:
         # Keep only fields needed by Sheets, not polygons or arbitrary CAP metadata.
         keys = ("identifier", "entry_id", "senderName", "sent", "onset", "expires",
                 "affected_municipios", "municipio_nome", "areaDesc", "event", "nivel",
-                "headline", "description", "instruction")
+                "headline", "description", "instruction", "channel_list")
         candidates = [{k: asdict(a).get(k) for k in keys} for a in records]
         save_pending(pending_path, merge_pending(load_pending(pending_path), candidates))
 

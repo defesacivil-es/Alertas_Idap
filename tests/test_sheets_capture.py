@@ -16,7 +16,7 @@ def record(identifier):
     values.update(identifier=identifier, entry_id=identifier, senderName=TARGET_SENDER,
                   sent="2001-01-01T00:00:00Z", onset="2001-01-01T00:00:00Z",
                   expires="2001-01-02T00:00:00Z", nivel="Baixo", polygon_points=0,
-                  has_geocode=False, areaDesc="Serra/ES")
+                  has_geocode=False, areaDesc="Serra/ES", channel_list="Google")
     return collector.AlertRecord(**values)
 
 
@@ -71,6 +71,7 @@ class CaptureTests(unittest.TestCase):
             self.assertEqual({r["identifier"] for r in rows}, {"new", "old"})
             self.assertEqual(len(rows), 2)
             self.assertNotIn("geometry_wkt", rows[0])
+            self.assertEqual(rows[0]["channel_list"], "Google")
 
     def test_mesh_failure_does_not_lose_captured_records(self):
         with tempfile.TemporaryDirectory() as d:

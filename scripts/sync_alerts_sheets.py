@@ -8,10 +8,35 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
 
-from .sheets_registry import HEADERS, alert_key, load_pending, merge_pending, row_values, save_pending
+from .sheets_registry import HEADERS, alert_key, load_pending, merge_pending, normalized, row_values, save_pending
 
 LOG = logging.getLogger(__name__)
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
+
+
+class SheetSchemaError(ValueError):
+    """Safe, actionable schema diagnostics without exposing row contents."""
+
+
+def header_positions(headers: list[str]) -> dict[str, int]:
+    positions = {}
+    for i, label in enumerate(headers):
+        key = normalized(label)
+        if not key or key in positions:
+            raise SheetSchemaError("Blank or duplicate column title; queue preserved")
+        positions[key] = i
+    missing = [label for label in HEADERS if normalized(label) not in positions]
+    if missing:
+        raise SheetSchemaError("Required columns missing: " + ", ".join(missing))
+    return positions
+
+
+def align_values(alert: dict, now: datetime, headers: list[str]) -> list[str]:
+    values = dict(zip(map(normalized, HEADERS), row_values(alert, now)))
+    # User-approved operational classification, not evidence of transport delivery.
+    delivery = "Cell Broadcast" if normalized(alert.get("nivel")) in {"severo", "extremo"} else "SMS/WhatsApp"
+    values.setdefault(normalized("Tipo de Envio"), delivery)
+    return [values.get(normalized(label), "") for label in headers]
 
 
 def require_production() -> None:
@@ -71,7 +96,10 @@ class SheetsClient:
 
     def append_rows(self, rows: list[list[str]]) -> None:
         # No automatic POST retry: a timeout can occur after the server committed.
-        self._request("POST", self._range_url("A:L") + ":append",
+        width = len(rows[0])
+        if not width or any(len(row) != width for row in rows):
+            raise SheetSchemaError("Inconsistent row width")
+        self._request("POST", self._range_url(f"A:{column_name(width)}") + ":append",
                       params={"valueInputOption": "RAW", "insertDataOption": "INSERT_ROWS"},
                       json={"majorDimension": "ROWS", "values": rows})
 
@@ -79,18 +107,18 @@ class SheetsClient:
 def existing_index(rows: list[list[str]]) -> dict:
     if not rows:
         return {}
-    if rows[0] != list(HEADERS):
-        raise ValueError("Unexpected header; no changes made to existing sheet")
+    positions = header_positions(rows[0])
     index = {}
     for raw in rows[1:]:
         if not any(raw):
             continue
-        if len(raw) > len(HEADERS):
-            raise ValueError("Unexpected data outside the configured columns")
-        row = [*raw, *([""] * (len(HEADERS) - len(raw)))]
-        key = alert_key({"identifier": row[0], "senderName": row[7]})
+        if len(raw) > len(rows[0]):
+            raise SheetSchemaError("Data in a column without a title")
+        padded = [*raw, *([""] * (len(rows[0]) - len(raw)))]
+        row = [padded[positions[normalized(label)]] for label in HEADERS]
+        key = alert_key({"identifier": row[HEADERS.index("ID do alerta")], "senderName": row[HEADERS.index("Emissor")]})
         if key is None or key in index:
-            raise ValueError("Invalid or duplicate existing ID; manual reconciliation needed")
+            raise SheetSchemaError("Invalid or duplicate existing ID; manual reconciliation needed")
         index[key] = row
     return index
 
@@ -102,6 +130,7 @@ def sync_pending(client: SheetsClient, pending_path: Path, now: datetime) -> dic
         return result
     rows = client.read_rows()
     index = existing_index(rows)
+    headers = rows[0] if rows else list(HEADERS)
     if not rows:
         client.initialize_headers()
     missing = []
@@ -118,7 +147,7 @@ def sync_pending(client: SheetsClient, pending_path: Path, now: datetime) -> dic
     save_pending(pending_path, pending)
     valid = []
     for alert in pending:
-        row = row_values(alert, now)
+        row = align_values(alert, now, headers)
         if any(len(cell) > 50000 for cell in row):
             LOG.warning("Cell exceeds Sheets size limit; ID %s kept pending", alert_key(alert)[1])
             result["warnings"] += 1
@@ -188,7 +217,11 @@ def main(argv=None) -> int:
         return 1 if result["pending"] else 0
     except Exception as error:
         # HTTP bodies and credential details must not leak into public workflow logs.
-        LOG.error("Sheets synchronization failed (%s); pending queue preserved", type(error).__name__)
+        if isinstance(error, SheetSchemaError):
+            LOG.error("Sheets schema error: %s", error)
+        else:
+            status = getattr(getattr(error, "response", None), "status_code", None)
+            LOG.error("Sheets synchronization failed (%s, HTTP %s); pending queue preserved", type(error).__name__, status)
         return 1
 
 
