@@ -1,4 +1,167 @@
 {
   "version": 1,
-  "alerts": []
+  "alerts": [
+    {
+      "identifier": "201310/2026",
+      "entry_id": "201310/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-11-30T16:07:43-03:00",
+      "onset": "2026-11-30T16:07:43-03:00",
+      "expires": "2026-11-30T20:05:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Dores do Rio Preto",
+      "areaDesc": "Guaçuí/ES, Dores do Rio Preto/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de  CHUVA INTENSA, RAIOSe VENTO  em Dores do Rio Preto e Guacui nas proximas 04 horas. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de  CHUVA INTENSA, RAIOSe VENTO  em Dores do Rio Preto e Guacui nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "201508/2026",
+      "entry_id": "201508/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-01T13:45:38-03:00",
+      "onset": "2026-12-01T13:45:38-03:00",
+      "expires": "2026-12-01T16:40:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Mimoso do Sul",
+      "areaDesc": "Mimoso do Sul/ES, Muqui/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil.",
+      "description": "(ES)  ALERTA de CHUVAS E VENTOS em Muqui e Mimoso do Sul nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "201563/2026",
+      "entry_id": "201563/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-01T17:32:07-03:00",
+      "onset": "2026-12-01T17:32:07-03:00",
+      "expires": "2026-12-01T20:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201803",
+          "municipio_nome": "Divino de São Lourenço",
+          "municipio_slug": "divino-de-sao-lourenco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Divino de São Lourenço",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO nas regioes de CAPARAO nas proximas 03 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO nas regioes de CAPARAÓ nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "201568/2026",
+      "entry_id": "201568/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-01T18:07:46-03:00",
+      "onset": "2026-12-01T18:07:46-03:00",
+      "expires": "2026-12-01T21:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Irupi",
+      "areaDesc": "Irupi/ES, Iúna/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO na regiao do CAPARAO nas proximas 03 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO na região do CAPARAÓ nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    }
+  ]
 }
