@@ -266,6 +266,34 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO INTENSOS e GRANIZO PONTUAL em Presidente Kennedy nas proximas 03 horas.",
       "instruction": "Proteja-se. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201882/2026",
+      "entry_id": "201882/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T19:29:12-03:00",
+      "onset": "2026-12-02T19:29:12-03:00",
+      "expires": "2026-12-03T01:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Muqui/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVAI NTENSA, RAIOS E VENTO em MUQUI nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVAI NTENSA, RAIOS E VENTO em MUQUI nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
     }
   ]
 }
