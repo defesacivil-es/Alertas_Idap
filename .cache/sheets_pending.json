@@ -210,6 +210,34 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO INTENSOS e GRANIZO PONTUAL na regiao de SUL nas proximas 03 horas.",
       "instruction": "Proteja-se. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201858/2026",
+      "entry_id": "201858/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T18:13:31-03:00",
+      "onset": "2026-12-02T18:13:31-03:00",
+      "expires": "2026-12-02T21:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Mimoso do Sul/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO INTENSOS e GRANIZO PONTUAL em Mimoso do Sul nas proximas 03 horas.Proteja-se. Em casos de emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO INTENSOS e GRANIZO PONTUAL em Mimoso do Sul nas proximas 03 horas.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
