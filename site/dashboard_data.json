@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:58:35.026970-03:00",
+  "generated_at": "2026-12-01T21:04:25.997663-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "window_hours": 24,
@@ -1027,7 +1027,7 @@
     }
   ],
   "cards": {
-    "vigentes": 1,
+    "vigentes": 0,
     "ultimas24h": 3,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
@@ -1048,7 +1048,7 @@
       "location": "Irupi",
       "uf": "ES",
       "headline": "Defesa Civil:(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO na regiao do CAPARAO nas proximas 03 horas. Evite area de risco. Emergencia ligue 193",
-      "status": "vigente",
+      "status": "expirado",
       "identifier": "201568/2026",
       "entry_id": "201568/2026",
       "sent": "2026-12-01T18:07:46-03:00",
@@ -1245,12 +1245,8 @@
   ],
   "status_distribution": [
     {
-      "label": "vigente",
-      "count": 1
-    },
-    {
       "label": "expirado",
-      "count": 2
+      "count": 3
     }
   ],
   "category_distribution": [
@@ -1292,7 +1288,7 @@
       "sender": "CENAD-SEDEC",
       "senderName": "Defesa Civil Estadual do Espírito Santo",
       "sent": "2026-12-01T18:07:46-03:00",
-      "status": "vigente",
+      "status": "expirado",
       "msgType": "Alert",
       "category": "Met",
       "event": "CHUVAS INTENSAS",
@@ -1351,7 +1347,7 @@
       "uf": "ES",
       "location": "Irupi",
       "event_short": "Chuvas Intensas",
-      "status_vigencia": "vigente",
+      "status_vigencia": "expirado",
       "date": "01/12/2026",
       "time": "18:07",
       "sent_br": "2026-12-01T18:07:46-03:00",
@@ -1360,10 +1356,10 @@
       "duration_minutes": 172,
       "duration_hours": 2.87,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 170,
-      "time_since_hours": 2.83,
+      "time_since_minutes": 176,
+      "time_since_hours": 2.93,
       "time_since_bucket": "1h a 3h",
-      "is_active": true,
+      "is_active": false,
       "affected_municipio_ids": [
         "3202652",
         "3203007"
@@ -1458,8 +1454,8 @@
       "duration_minutes": 177,
       "duration_hours": 2.95,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 206,
-      "time_since_hours": 3.43,
+      "time_since_minutes": 212,
+      "time_since_hours": 3.53,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1548,8 +1544,8 @@
       "duration_minutes": 174,
       "duration_hours": 2.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 432,
-      "time_since_hours": 7.2,
+      "time_since_minutes": 438,
+      "time_since_hours": 7.3,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
