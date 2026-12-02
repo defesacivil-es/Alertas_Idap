@@ -52,4 +52,9 @@ Testes cobrem o caso real de 13 colunas, novas colunas de anotacoes, ordem
 invertida, retentativa sem duplicidade, schema invalido e job de falha separado.
 Publicacao e reexecucao autorizadas pelo usuario. Os dados existentes nao devem
 ser sobrescritos: a reconciliacao deve reconhecer 88 candidatos ja presentes
-e inserir apenas os quatro IDs ausentes. Resultado real a confirmar no workflow.
+e inserir apenas os quatro IDs ausentes.
+
+Confirmacao em producao: workflow 46940670524 terminou com sucesso, registrando
+`inserted=4`, `already_present=88`, `pending=0`, `warnings=0`. A leitura posterior
+confirmou 348 IDs unicos, os quatro IDs recuperados e todos os 344 registros
+anteriores identicos ao snapshot anterior ao reparo. A fila remota ficou vazia.
