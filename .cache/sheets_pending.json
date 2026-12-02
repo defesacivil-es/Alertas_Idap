@@ -332,6 +332,44 @@
       "description": "(ES)  ALERTA de CHUVA NTENSA, RAIOS E VENTO na região SUL nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201888/2026",
+      "entry_id": "201888/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T19:54:34-03:00",
+      "onset": "2026-12-02T19:54:34-03:00",
+      "expires": "2026-12-03T01:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202801",
+          "municipio_nome": "Itapemirim",
+          "municipio_slug": "itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203320",
+          "municipio_nome": "Marataízes",
+          "municipio_slug": "marataizes",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Itapemirim/ES, Marataízes/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas próximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
     }
   ]
 }
