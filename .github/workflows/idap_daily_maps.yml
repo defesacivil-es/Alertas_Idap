@@ -18,6 +18,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      sheets_problem: ${{ steps.sheets_health.outputs.problem }}
 
     steps:
       - name: Checkout
@@ -153,6 +155,7 @@ jobs:
           poetry run python -m scripts.persist_idap_state
 
       - name: Resumo do registro de alertas
+        id: sheets_health
         if: always()
         env:
           ENABLED: ${{ vars.SHEETS_ENABLED || 'false' }}
@@ -160,7 +163,12 @@ jobs:
           SYNC: ${{ steps.sheets_sync.outcome }}
           PERSIST: ${{ steps.persist.outcome }}
           CAPTURE_ERROR: ${{ steps.collect.outputs.capture_error }}
+          SHEETS_PROBLEM: ${{ vars.SHEETS_ENABLED == 'true' && github.ref == 'refs/heads/main' && (steps.google_auth.outcome == 'failure' || steps.sheets_sync.outcome == 'failure' || steps.collect.outputs.capture_error == 'true') }}
         run: |
+          echo "problem=$SHEETS_PROBLEM" >> "$GITHUB_OUTPUT"
+          if [ "$SHEETS_PROBLEM" = "true" ]; then
+            echo "::error::Sheets synchronization failed. Pending alerts are retained; inspect the sync step."
+          fi
           {
             echo "### Registro de alertas / Sheets"
             echo "- Habilitado: $ENABLED"
@@ -170,6 +178,17 @@ jobs:
             echo "- Persistencia remota: ${PERSIST:-skipped}"
             echo "- A sincronizacao com a planilha e independente da publicacao do mapa."
           } >> "$GITHUB_STEP_SUMMARY"
+
+  sheets-status:
+    name: Verificar sincronizacao do Sheets
+    needs: build
+    if: ${{ always() && needs.build.outputs.sheets_problem == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sinalizar falha sem impedir o deploy do dashboard
+        run: |
+          echo "::error::Alerts were not synchronized with Google Sheets. Review the pending queue and build logs."
+          exit 1
 
   deploy:
     if: ${{ github.actor != 'nektos/act' }}
