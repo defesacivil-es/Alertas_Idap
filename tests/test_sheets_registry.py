@@ -15,6 +15,9 @@ def alert(**changes):
 
 
 class RegistryTests(unittest.TestCase):
+    def test_missing_delivery_metadata_is_completed_from_retained_history(self):
+        merged = merge_pending([alert()], [alert(channel_list="Google")])
+        self.assertEqual(merged[0]["channel_list"], "Google")
     def test_key_fallback_and_filter(self):
         self.assertEqual(alert_key(alert()), (TARGET_SENDER.casefold().replace("í", "i"), "123/2026"))
         self.assertEqual(alert_key({"identifier": "UNKNOWN", "entry_id": "valid", "senderName": TARGET_SENDER})[1], "valid")

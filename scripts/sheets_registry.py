@@ -123,6 +123,8 @@ def merge_pending(pending: list[dict], candidates: list[dict]) -> list[dict]:
             result[key] = deepcopy(alert)
             continue
         previous = result[key]
+        if not previous.get("channel_list") and alert.get("channel_list"):
+            previous["channel_list"] = alert["channel_list"]
         if any(previous.get(k) != alert.get(k) for k in ("description", "headline", "expires")):
             LOG.warning("Different contents for existing ID %s; first version preserved", key[1])
         if alert.get("affected_municipios"):

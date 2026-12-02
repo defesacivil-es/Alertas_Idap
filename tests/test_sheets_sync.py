@@ -86,6 +86,46 @@ class SyncTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 require_production()
 
+    def test_extra_delivery_column_preserves_positions_and_deduplication(self):
+        headers = [*HEADERS[:7], "Tipo de Envio", *HEADERS[7:]]
+        existing = row_values(alert(), NOW)
+        existing.insert(7, "SMS/WhatsApp")
+        client = MemoryClient([headers, existing])
+        result, remaining = self.run_sync(client, [alert(), alert("2", channel_list="Google")])
+        self.assertEqual((result["inserted"], result["already_present"]), (1, 1))
+        self.assertEqual(remaining, [])
+        self.assertEqual(client.rows[1][7], "SMS/WhatsApp")
+        self.assertEqual(client.rows[2][7:9], ["SMS/WhatsApp", TARGET_SENDER])
+        self.assertEqual(len(client.rows[2]), 13)
+        result, _ = self.run_sync(client, [alert("2", channel_list="Google")])
+        self.assertEqual(result["inserted"], 0)
+        self.assertEqual(client.calls, 1)
+
+    def test_delivery_type_follows_user_approved_level_policy(self):
+        headers = [*HEADERS[:7], "Tipo de Envio", *HEADERS[7:]]
+        client = MemoryClient([headers])
+        result, _ = self.run_sync(client, [alert("s", nivel="Severo"), alert("e", nivel="Extremo"), alert("m", nivel="Médio")])
+        self.assertEqual(result["inserted"], 3)
+        self.assertEqual([row[7] for row in client.rows[1:]], ["Cell Broadcast", "Cell Broadcast", "SMS/WhatsApp"])
+
+    def test_reordered_columns_and_user_notes_do_not_break_sync(self):
+        headers = ["Anotações", *reversed(HEADERS)]
+        values = row_values(alert(), NOW)
+        client = MemoryClient([headers, ["Preservar", *reversed(values)]])
+        result, _ = self.run_sync(client, [alert(), alert("2", description="=1+1")])
+        self.assertEqual(result["inserted"], 1)
+        self.assertEqual(client.rows[1][0], "Preservar")
+        self.assertEqual(client.rows[2][0], "")
+        self.assertEqual(client.rows[2][headers.index("Mensagem")], "=1+1")
+        self.assertEqual(client.rows[2][headers.index("Emissor")], TARGET_SENDER)
+
+    def test_required_or_duplicate_headers_fail_without_dropping_queue(self):
+        for headers in [list(HEADERS[:-1]), [*HEADERS, "emissor"], [*HEADERS, ""]]:
+            client = MemoryClient([headers])
+            with self.assertRaises(ValueError):
+                self.run_sync(client, [alert()])
+            self.assertEqual(client.calls, 0)
+
     def test_client_resolves_renamed_sheet_and_sends_raw(self):
         class Response:
             def __init__(self, payload): self.payload = payload
@@ -108,3 +148,5 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(params["valueInputOption"], "RAW")
         self.assertEqual(params["insertDataOption"], "INSERT_ROWS")
         self.assertIn("Nova%20aba", session.calls[-1][1])
+        client.append_rows([["x"] * 13])
+        self.assertIn("A%3AM:append", session.calls[-1][1])
