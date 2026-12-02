@@ -162,6 +162,54 @@
       "description": "(ES)  ALERTA de CHUVAS INTENSAS, RAIOS e VENTO na região do CAPARAÓ nas proximas 03 horas. Evite area de risco. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201851/2026",
+      "entry_id": "201851/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T17:38:37-03:00",
+      "onset": "2026-12-02T17:38:37-03:00",
+      "expires": "2026-12-02T20:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200508",
+          "municipio_nome": "Apiacá",
+          "municipio_slug": "apiaca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201100",
+          "municipio_nome": "Bom Jesus do Norte",
+          "municipio_slug": "bom-jesus-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO INTENSOS e GRANIZO PONTUAL na regiao de SUL nas proximas 03 horas. Proteja-se. Em casos de emergencia ligue 193",
+      "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO INTENSOS e GRANIZO PONTUAL na regiao de SUL nas proximas 03 horas.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
