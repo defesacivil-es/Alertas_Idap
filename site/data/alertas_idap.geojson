@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T19:35:06.853865+00:00",
-  "total_alerts": 12,
+  "generated_at": "2026-12-03T19:39:49.365898+00:00",
+  "total_alerts": 13,
   "features": [
     {
       "type": "Feature",
@@ -98154,6 +98154,99 @@
                 -40.679,
                 -20.556
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "202030/2026",
+        "entry_id": "202030/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-03T16:31:01-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-03T16:31:01-03:00",
+        "expires": "2026-12-03T17:35:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS e RAJADAS_DE_VENTO em Sooretama na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA INTENSA, RAIOS e RAJADAS_DE_VENTO em Sooretama na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Sooretama/ES",
+        "polygon_raw": "-19.215,-40.088 -19.185,-40.071 -19.167,-40.103 -19.069,-40.097 -19.076,-40.213 -19.196,-40.135 -19.215,-40.088",
+        "polygon_points": 7,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3205010",
+        "municipio_nome": "Sooretama",
+        "municipio_slug": "sooretama",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3205010",
+            "municipio_nome": "Sooretama",
+            "municipio_slug": "sooretama",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "03/12/2026 16:31",
+        "onset_label": "03/12/2026 16:31",
+        "expires_label": "03/12/2026 17:35"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.135,
+              -19.196
+            ],
+            [
+              -40.213,
+              -19.076
+            ],
+            [
+              -40.097,
+              -19.069
+            ],
+            [
+              -40.103,
+              -19.167
+            ],
+            [
+              -40.071,
+              -19.185
+            ],
+            [
+              -40.088,
+              -19.215
+            ],
+            [
+              -40.135,
+              -19.196
             ]
           ]
         ]
