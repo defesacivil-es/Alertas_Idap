@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T20:14:08.708680+00:00",
-  "total_alerts": 16,
+  "generated_at": "2026-12-03T20:19:05.764996+00:00",
+  "total_alerts": 17,
   "features": [
     {
       "type": "Feature",
@@ -123354,6 +123354,95 @@
                 -41.204,
                 -20.885
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "202037/2026",
+        "entry_id": "202037/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-03T17:13:19-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-03T17:13:19-03:00",
+        "expires": "2026-12-03T18:10:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA e VENTO INTENSO em Nestor Gomes, Sao Mateus na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA INTENSA e RAJADAS_DE_VENTO em Nestor Gomes, Sao Mateus na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "São Mateus/ES",
+        "polygon_raw": "-18.727,-40.238 -18.732,-40.237 -18.736,-40.219 -18.726,-40.216 -18.722,-40.224 -18.727,-40.238",
+        "polygon_points": 6,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3204906",
+        "municipio_nome": "São Mateus",
+        "municipio_slug": "sao-mateus",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3204906",
+            "municipio_nome": "São Mateus",
+            "municipio_slug": "sao-mateus",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "03/12/2026 17:13",
+        "onset_label": "03/12/2026 17:13",
+        "expires_label": "03/12/2026 18:10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.224,
+              -18.722
+            ],
+            [
+              -40.216,
+              -18.726
+            ],
+            [
+              -40.219,
+              -18.736
+            ],
+            [
+              -40.237,
+              -18.732
+            ],
+            [
+              -40.238,
+              -18.727
+            ],
+            [
+              -40.224,
+              -18.722
             ]
           ]
         ]

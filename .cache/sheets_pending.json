@@ -1869,6 +1869,34 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Cachoeiro de Itapemirim nas proximas 3 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202037/2026",
+      "entry_id": "202037/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T17:13:19-03:00",
+      "onset": "2026-12-03T17:13:19-03:00",
+      "expires": "2026-12-03T18:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204906",
+          "municipio_nome": "São Mateus",
+          "municipio_slug": "sao-mateus",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "São Mateus/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA e VENTO INTENSO em Nestor Gomes, Sao Mateus na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA INTENSA e RAJADAS_DE_VENTO em Nestor Gomes, Sao Mateus na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
