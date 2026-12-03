@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:23:00.622958-03:00",
+  "generated_at": "2026-12-03T00:28:25.703255-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "window_hours": 24,
@@ -1027,17 +1027,56 @@
     }
   ],
   "cards": {
-    "vigentes": 12,
-    "ultimas24h": 21,
+    "vigentes": 13,
+    "ultimas24h": 22,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 6,
-    "alertasSeverosExtremos": 6,
+    "alertasSeveros": 7,
+    "alertasSeverosExtremos": 7,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 35,
     "municipiosComAlertas": 35
   },
   "latest_alerts": [
+    {
+      "time": "00:19",
+      "date": "03/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Afonso Cláudio",
+      "uf": "ES",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "201938/2026",
+      "entry_id": "201938/2026",
+      "sent": "2026-12-03T00:19:56-03:00",
+      "onset": "2026-12-03T00:19:56-03:00",
+      "expires": "2026-12-03T02:20:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3200102",
+      "municipio_nome": "Afonso Cláudio",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200102",
+          "municipio_nome": "Afonso Cláudio",
+          "municipio_slug": "afonso-claudio",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3200102"
+      ],
+      "affected_municipio_names": [
+        "Afonso Cláudio"
+      ]
+    },
     {
       "time": "00:16",
       "date": "03/12/2026",
@@ -1492,52 +1531,13 @@
       "affected_municipio_names": [
         "Alegre"
       ]
-    },
-    {
-      "time": "22:04",
-      "date": "02/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Severo",
-      "location": "Cachoeiro de Itapemirim",
-      "uf": "ES",
-      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
-      "status": "expirado",
-      "identifier": "201920/2026",
-      "entry_id": "201920/2026",
-      "sent": "2026-12-02T22:04:47-03:00",
-      "onset": "2026-12-02T22:04:47-03:00",
-      "expires": "2026-12-02T23:05:00-03:00",
-      "category": "Met",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Observed",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3201209",
-      "municipio_nome": "Cachoeiro de Itapemirim",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201209",
-          "municipio_nome": "Cachoeiro de Itapemirim",
-          "municipio_slug": "cachoeiro-de-itapemirim",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3201209"
-      ],
-      "affected_municipio_names": [
-        "Cachoeiro de Itapemirim"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 21
+      "count": 22
     }
   ],
   "level_distribution": [
@@ -1547,25 +1547,29 @@
     },
     {
       "label": "Severo",
-      "count": 6
+      "count": 7
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 21
+      "count": 22
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 21
+      "count": 22
     }
   ],
   "municipio_distribution": [
     {
       "municipio": "Cachoeiro de Itapemirim",
       "count": 3
+    },
+    {
+      "municipio": "Afonso Cláudio",
+      "count": 2
     },
     {
       "municipio": "Brejetuba",
@@ -1618,10 +1622,6 @@
     {
       "municipio": "São José do Calçado",
       "count": 2
-    },
-    {
-      "municipio": "Afonso Cláudio",
-      "count": 1
     },
     {
       "municipio": "Domingos Martins",
@@ -1707,7 +1707,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 12
+      "count": 13
     },
     {
       "label": "expirado",
@@ -1717,7 +1717,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 21
+      "count": 22
     }
   ],
   "duration_distribution": [
@@ -1727,13 +1727,13 @@
     },
     {
       "label": "Até 2h",
-      "count": 7
+      "count": 8
     }
   ],
   "time_since_distribution": [
     {
       "label": "1h a 3h",
-      "count": 10
+      "count": 11
     },
     {
       "label": "3h a 6h",
@@ -1751,10 +1751,81 @@
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 21
+      "count": 22
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "201938/2026",
+      "entry_id": "201938/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T00:19:56-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-03T00:19:56-03:00",
+      "expires": "2026-12-03T02:20:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergência ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Afonso Cláudio/ES",
+      "polygon_raw": "-20.071,-41.132 -20.085,-41.131 -20.097,-41.121 -20.096,-41.114 -20.074,-41.118 -20.07,-41.114 -20.052,-41.106 -20.05,-41.112 -20.071,-41.132",
+      "polygon_points": 9,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.112 -20.05, -41.106 -20.052, -41.114 -20.07, -41.118 -20.074, -41.114 -20.096, -41.121 -20.097, -41.131 -20.085, -41.132 -20.071, -41.112 -20.05))",
+      "municipio_id": "3200102",
+      "municipio_nome": "Afonso Cláudio",
+      "municipio_slug": "afonso-claudio",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200102",
+          "municipio_nome": "Afonso Cláudio",
+          "municipio_slug": "afonso-claudio",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Afonso Cláudio",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "03/12/2026",
+      "time": "00:19",
+      "sent_br": "2026-12-03T00:19:56-03:00",
+      "onset_br": "2026-12-03T00:19:56-03:00",
+      "expires_br": "2026-12-03T02:20:00-03:00",
+      "duration_minutes": 120,
+      "duration_hours": 2.0,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 8,
+      "time_since_hours": 0.13,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3200102"
+      ],
+      "affected_municipio_names": [
+        "Afonso Cláudio"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "201937/2026",
       "entry_id": "201937/2026",
@@ -1859,8 +1930,8 @@
       "duration_minutes": 173,
       "duration_hours": 2.88,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 6,
-      "time_since_hours": 0.1,
+      "time_since_minutes": 12,
+      "time_since_hours": 0.2,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1938,8 +2009,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 43,
-      "time_since_hours": 0.72,
+      "time_since_minutes": 48,
+      "time_since_hours": 0.8,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2034,9 +2105,9 @@
       "duration_minutes": 215,
       "duration_hours": 3.58,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 58,
-      "time_since_hours": 0.97,
-      "time_since_bucket": "Até 1h",
+      "time_since_minutes": 64,
+      "time_since_hours": 1.07,
+      "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
         "3200300",
@@ -2109,8 +2180,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 82,
-      "time_since_hours": 1.37,
+      "time_since_minutes": 87,
+      "time_since_hours": 1.45,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2180,8 +2251,8 @@
       "duration_minutes": 243,
       "duration_hours": 4.05,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 86,
-      "time_since_hours": 1.43,
+      "time_since_minutes": 92,
+      "time_since_hours": 1.53,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2266,8 +2337,8 @@
       "duration_minutes": 236,
       "duration_hours": 3.93,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 99,
-      "time_since_hours": 1.65,
+      "time_since_minutes": 105,
+      "time_since_hours": 1.75,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2357,8 +2428,8 @@
       "duration_minutes": 58,
       "duration_hours": 0.97,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 111,
-      "time_since_hours": 1.85,
+      "time_since_minutes": 116,
+      "time_since_hours": 1.93,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2469,8 +2540,8 @@
       "duration_minutes": 214,
       "duration_hours": 3.57,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 117,
-      "time_since_hours": 1.95,
+      "time_since_minutes": 122,
+      "time_since_hours": 2.03,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2546,8 +2617,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 120,
-      "time_since_hours": 2.0,
+      "time_since_minutes": 125,
+      "time_since_hours": 2.08,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2617,8 +2688,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 138,
-      "time_since_hours": 2.3,
+      "time_since_minutes": 143,
+      "time_since_hours": 2.38,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2693,8 +2764,8 @@
       "duration_minutes": 186,
       "duration_hours": 3.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 149,
-      "time_since_hours": 2.48,
+      "time_since_minutes": 154,
+      "time_since_hours": 2.57,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2770,8 +2841,8 @@
       "duration_minutes": 55,
       "duration_hours": 0.92,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 158,
-      "time_since_hours": 2.63,
+      "time_since_minutes": 163,
+      "time_since_hours": 2.72,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2855,8 +2926,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 170,
-      "time_since_hours": 2.83,
+      "time_since_minutes": 175,
+      "time_since_hours": 2.92,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2995,8 +3066,8 @@
       "duration_minutes": 219,
       "duration_hours": 3.65,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 182,
-      "time_since_hours": 3.03,
+      "time_since_minutes": 187,
+      "time_since_hours": 3.12,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3113,8 +3184,8 @@
       "duration_minutes": 291,
       "duration_hours": 4.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 254,
-      "time_since_hours": 4.23,
+      "time_since_minutes": 260,
+      "time_since_hours": 4.33,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3205,8 +3276,8 @@
       "duration_minutes": 305,
       "duration_hours": 5.08,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 268,
-      "time_since_hours": 4.47,
+      "time_since_minutes": 273,
+      "time_since_hours": 4.55,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3293,8 +3364,8 @@
       "duration_minutes": 317,
       "duration_hours": 5.28,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 280,
-      "time_since_hours": 4.67,
+      "time_since_minutes": 286,
+      "time_since_hours": 4.77,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3371,8 +3442,8 @@
       "duration_minutes": 330,
       "duration_hours": 5.5,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 293,
-      "time_since_hours": 4.88,
+      "time_since_minutes": 299,
+      "time_since_hours": 4.98,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3447,8 +3518,8 @@
       "duration_minutes": 196,
       "duration_hours": 3.27,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 339,
-      "time_since_hours": 5.65,
+      "time_since_minutes": 344,
+      "time_since_hours": 5.73,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3523,8 +3594,8 @@
       "duration_minutes": 176,
       "duration_hours": 2.93,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 369,
-      "time_since_hours": 6.15,
+      "time_since_minutes": 374,
+      "time_since_hours": 6.23,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3619,8 +3690,8 @@
       "duration_minutes": 171,
       "duration_hours": 2.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 404,
-      "time_since_hours": 6.73,
+      "time_since_minutes": 409,
+      "time_since_hours": 6.82,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
