@@ -1363,6 +1363,34 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Sao Gabriel da Palha nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202006/2026",
+      "entry_id": "202006/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T14:34:20-03:00",
+      "onset": "2026-12-03T14:34:20-03:00",
+      "expires": "2026-12-03T20:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204658",
+          "municipio_nome": "São Domingos do Norte",
+          "municipio_slug": "sao-domingos-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "São Domingos do Norte/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Sao Domingos do Norte nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Sao Domingos do Norte nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
