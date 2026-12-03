@@ -1229,6 +1229,112 @@
       "description": "(ES)  ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Santa Leopoldina e Serra nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201995/2026",
+      "entry_id": "201995/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T14:01:51-03:00",
+      "onset": "2026-12-03T14:01:51-03:00",
+      "expires": "2026-12-03T20:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201803",
+          "municipio_nome": "Divino de São Lourenço",
+          "municipio_slug": "divino-de-sao-lourenco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao do CAPARO nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao do CAPARO nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "201997/2026",
+      "entry_id": "201997/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T14:04:39-03:00",
+      "onset": "2026-12-03T14:04:39-03:00",
+      "expires": "2026-12-03T20:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200136",
+          "municipio_nome": "Águia Branca",
+          "municipio_slug": "aguia-branca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200359",
+          "municipio_nome": "Alto Rio Novo",
+          "municipio_slug": "alto-rio-novo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204005",
+          "municipio_nome": "Pancas",
+          "municipio_slug": "pancas",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao do CENTRO-OESTE nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao do CENTRO-OESTE nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
