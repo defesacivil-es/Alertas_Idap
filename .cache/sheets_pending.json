@@ -2067,6 +2067,34 @@
       "description": "(ES)  ALERTA de CHUVA PERSISTENTE em Alfredo Chaves. Risco de alagamentos nas proximas 2 horas. Evite area de risco. Emergencia ligue 193.",
       "instruction": "Proteja-se. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202056/2026",
+      "entry_id": "202056/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T18:51:07-03:00",
+      "onset": "2026-12-03T18:51:07-03:00",
+      "expires": "2026-12-03T21:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Muniz Freire/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Muniz Freire nas proximas 2 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Muniz Freire nas proximas 2 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
