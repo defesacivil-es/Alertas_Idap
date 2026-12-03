@@ -567,6 +567,46 @@
       "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na próxima hora. Proteja-se. Emergencia ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201917/2026",
+      "entry_id": "201917/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T21:44:56-03:00",
+      "onset": "2026-12-02T21:44:56-03:00",
+      "expires": "2026-12-02T22:40:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 323000.38
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 51973.55
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
     }
   ]
 }
