@@ -607,6 +607,34 @@
       "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201918/2026",
+      "entry_id": "201918/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T21:53:36-03:00",
+      "onset": "2026-12-02T21:53:36-03:00",
+      "expires": "2026-12-03T01:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203106",
+          "municipio_nome": "Jerônimo Monteiro",
+          "municipio_slug": "jeronimo-monteiro",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Jerônimo Monteiro/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:Alerta de Chuvas Intensas para Jeronimo Monteiro/ES. Siga as orientacoes da defesa civil local e do plano de contingencia municipal. Em caso de em",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas 3 horas. Proteja-se. Emergência ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
     }
   ]
 }
