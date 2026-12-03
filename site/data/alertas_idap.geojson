@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T01:55:36.834225+00:00",
-  "total_alerts": 11,
+  "generated_at": "2026-12-03T02:01:37.855969+00:00",
+  "total_alerts": 12,
   "features": [
     {
       "type": "Feature",
@@ -68698,6 +68698,129 @@
               [
                 -41.322,
                 -20.496
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "201928/2026",
+        "entry_id": "201928/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-02T22:56:04-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "certainty": "Observed",
+        "onset": "2026-12-02T22:56:04-03:00",
+        "expires": "2026-12-03T03:00:00-03:00",
+        "nivel": "Médio",
+        "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas  4 horas. Proteja-se. Emergencia ligue 193.",
+        "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas  4 horas. Proteja-se. Emergência ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Iúna/ES",
+        "polygon_raw": "-20.427,-41.555 -20.428,-41.502 -20.374,-41.509 -20.377,-41.552 -20.427,-41.555\n-20.33,-41.539 -20.335,-41.545 -20.344,-41.547 -20.365,-41.528 -20.363,-41.52 -20.348,-41.523 -20.338,-41.524 -20.33,-41.539",
+        "polygon_points": 13,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3203007",
+        "municipio_nome": "Iúna",
+        "municipio_slug": "iuna",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3203007",
+            "municipio_nome": "Iúna",
+            "municipio_slug": "iuna",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#ffd92f",
+        "sent_label": "02/12/2026 22:56",
+        "onset_label": "02/12/2026 22:56",
+        "expires_label": "03/12/2026 03:00"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -41.509,
+                -20.374
+              ],
+              [
+                -41.502,
+                -20.428
+              ],
+              [
+                -41.555,
+                -20.427
+              ],
+              [
+                -41.552,
+                -20.377
+              ],
+              [
+                -41.509,
+                -20.374
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.523,
+                -20.348
+              ],
+              [
+                -41.52,
+                -20.363
+              ],
+              [
+                -41.528,
+                -20.365
+              ],
+              [
+                -41.547,
+                -20.344
+              ],
+              [
+                -41.545,
+                -20.335
+              ],
+              [
+                -41.539,
+                -20.33
+              ],
+              [
+                -41.524,
+                -20.338
+              ],
+              [
+                -41.523,
+                -20.348
               ]
             ]
           ]
