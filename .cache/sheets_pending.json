@@ -1669,6 +1669,64 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Sooretama nas proximas 4 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202022/2026",
+      "entry_id": "202022/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T15:55:05-03:00",
+      "onset": "2026-12-03T15:55:05-03:00",
+      "expires": "2026-12-03T20:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200409",
+          "municipio_nome": "Anchieta",
+          "municipio_slug": "anchieta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202603",
+          "municipio_nome": "Iconha",
+          "municipio_slug": "iconha",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204203",
+          "municipio_nome": "Piúma",
+          "municipio_slug": "piuma",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204401",
+          "municipio_nome": "Rio Novo do Sul",
+          "municipio_slug": "rio-novo-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao LITORAL SUL nas proximas 4 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na região LITORAL SUL nas proximas 4 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
