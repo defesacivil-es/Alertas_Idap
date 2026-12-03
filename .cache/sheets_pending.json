@@ -981,6 +981,74 @@
       "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergência ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201937/2026",
+      "entry_id": "201937/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T00:16:18-03:00",
+      "onset": "2026-12-03T00:16:18-03:00",
+      "expires": "2026-12-03T03:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200102",
+          "municipio_nome": "Afonso Cláudio",
+          "municipio_slug": "afonso-claudio",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201902",
+          "municipio_nome": "Domingos Martins",
+          "municipio_slug": "domingos-martins",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202405",
+          "municipio_nome": "Guarapari",
+          "municipio_slug": "guarapari",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203346",
+          "municipio_nome": "Marechal Floriano",
+          "municipio_slug": "marechal-floriano",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas  03 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas  03 horas. Proteja-se. Emergência ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
     }
   ]
 }
