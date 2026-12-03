@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:01:06.139288-03:00",
+  "generated_at": "2026-12-03T01:05:40.608376-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "window_hours": 24,
@@ -1027,17 +1027,56 @@
     }
   ],
   "cards": {
-    "vigentes": 7,
-    "ultimas24h": 23,
+    "vigentes": 8,
+    "ultimas24h": 24,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 8,
-    "alertasSeverosExtremos": 8,
+    "alertasSeveros": 9,
+    "alertasSeverosExtremos": 9,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 35,
     "municipiosComAlertas": 35
   },
   "latest_alerts": [
+    {
+      "time": "01:00",
+      "date": "03/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Laranja da Terra",
+      "uf": "ES",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "201941/2026",
+      "entry_id": "201941/2026",
+      "sent": "2026-12-03T01:00:30-03:00",
+      "onset": "2026-12-03T01:00:30-03:00",
+      "expires": "2026-12-03T02:00:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3203163",
+      "municipio_nome": "Laranja da Terra",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3203163"
+      ],
+      "affected_municipio_names": [
+        "Laranja da Terra"
+      ]
+    },
     {
       "time": "00:49",
       "date": "03/12/2026",
@@ -1468,76 +1507,13 @@
         "Irupi",
         "Muniz Freire"
       ]
-    },
-    {
-      "time": "22:25",
-      "date": "02/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "Castelo",
-      "uf": "ES",
-      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS nas proximas 04 horas. Proteja-se. Emergencia ligue 193.",
-      "status": "vigente",
-      "identifier": "201923/2026",
-      "entry_id": "201923/2026",
-      "sent": "2026-12-02T22:25:50-03:00",
-      "onset": "2026-12-02T22:25:50-03:00",
-      "expires": "2026-12-03T02:00:00-03:00",
-      "category": "Met",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3201407",
-      "municipio_nome": "Castelo",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201407",
-          "municipio_nome": "Castelo",
-          "municipio_slug": "castelo",
-          "intersection_area_m2": null
-        },
-        {
-          "municipio_id": "3202454",
-          "municipio_nome": "Ibatiba",
-          "municipio_slug": "ibatiba",
-          "intersection_area_m2": null
-        },
-        {
-          "municipio_id": "3202652",
-          "municipio_nome": "Irupi",
-          "municipio_slug": "irupi",
-          "intersection_area_m2": null
-        },
-        {
-          "municipio_id": "3203700",
-          "municipio_nome": "Muniz Freire",
-          "municipio_slug": "muniz-freire",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3201407",
-        "3202454",
-        "3202652",
-        "3203700"
-      ],
-      "affected_municipio_names": [
-        "Castelo",
-        "Ibatiba",
-        "Irupi",
-        "Muniz Freire"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 23
+      "count": 24
     }
   ],
   "level_distribution": [
@@ -1547,29 +1523,29 @@
     },
     {
       "label": "Severo",
-      "count": 8
+      "count": 9
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 23
+      "count": 24
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 23
+      "count": 24
     }
   ],
   "municipio_distribution": [
     {
-      "municipio": "Cachoeiro de Itapemirim",
+      "municipio": "Laranja da Terra",
       "count": 3
     },
     {
-      "municipio": "Laranja da Terra",
-      "count": 2
+      "municipio": "Cachoeiro de Itapemirim",
+      "count": 3
     },
     {
       "municipio": "Afonso Cláudio",
@@ -1707,7 +1683,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 7
+      "count": 8
     },
     {
       "label": "expirado",
@@ -1717,7 +1693,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 23
+      "count": 24
     }
   ],
   "duration_distribution": [
@@ -1727,7 +1703,7 @@
     },
     {
       "label": "Até 2h",
-      "count": 9
+      "count": 10
     }
   ],
   "time_since_distribution": [
@@ -1741,7 +1717,7 @@
     },
     {
       "label": "Até 1h",
-      "count": 3
+      "count": 4
     },
     {
       "label": "6h a 12h",
@@ -1751,10 +1727,81 @@
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 23
+      "count": 24
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "201941/2026",
+      "entry_id": "201941/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T01:00:30-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-03T01:00:30-03:00",
+      "expires": "2026-12-03T02:00:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergência ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Laranja da Terra/ES",
+      "polygon_raw": "-19.864,-40.973 -19.894,-40.975 -19.894,-40.944 -19.868,-40.947 -19.864,-40.973",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-40.947 -19.868, -40.944 -19.894, -40.975 -19.894, -40.973 -19.864, -40.947 -19.868))",
+      "municipio_id": "3203163",
+      "municipio_nome": "Laranja da Terra",
+      "municipio_slug": "laranja-da-terra",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Laranja da Terra",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "03/12/2026",
+      "time": "01:00",
+      "sent_br": "2026-12-03T01:00:30-03:00",
+      "onset_br": "2026-12-03T01:00:30-03:00",
+      "expires_br": "2026-12-03T02:00:00-03:00",
+      "duration_minutes": 59,
+      "duration_hours": 0.98,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 5,
+      "time_since_hours": 0.08,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3203163"
+      ],
+      "affected_municipio_names": [
+        "Laranja da Terra"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "201940/2026",
       "entry_id": "201940/2026",
@@ -1814,8 +1861,8 @@
       "duration_minutes": 55,
       "duration_hours": 0.92,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 12,
-      "time_since_hours": 0.2,
+      "time_since_minutes": 16,
+      "time_since_hours": 0.27,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1885,8 +1932,8 @@
       "duration_minutes": 120,
       "duration_hours": 2.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 41,
-      "time_since_hours": 0.68,
+      "time_since_minutes": 45,
+      "time_since_hours": 0.75,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2001,8 +2048,8 @@
       "duration_minutes": 173,
       "duration_hours": 2.88,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 44,
-      "time_since_hours": 0.73,
+      "time_since_minutes": 49,
+      "time_since_hours": 0.82,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2080,8 +2127,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 81,
-      "time_since_hours": 1.35,
+      "time_since_minutes": 85,
+      "time_since_hours": 1.42,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2176,8 +2223,8 @@
       "duration_minutes": 215,
       "duration_hours": 3.58,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 96,
-      "time_since_hours": 1.6,
+      "time_since_minutes": 101,
+      "time_since_hours": 1.68,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2251,8 +2298,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 120,
-      "time_since_hours": 2.0,
+      "time_since_minutes": 125,
+      "time_since_hours": 2.08,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2322,8 +2369,8 @@
       "duration_minutes": 243,
       "duration_hours": 4.05,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 125,
-      "time_since_hours": 2.08,
+      "time_since_minutes": 129,
+      "time_since_hours": 2.15,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2408,8 +2455,8 @@
       "duration_minutes": 236,
       "duration_hours": 3.93,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 137,
-      "time_since_hours": 2.28,
+      "time_since_minutes": 142,
+      "time_since_hours": 2.37,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2499,8 +2546,8 @@
       "duration_minutes": 58,
       "duration_hours": 0.97,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 149,
-      "time_since_hours": 2.48,
+      "time_since_minutes": 154,
+      "time_since_hours": 2.57,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2611,8 +2658,8 @@
       "duration_minutes": 214,
       "duration_hours": 3.57,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 155,
-      "time_since_hours": 2.58,
+      "time_since_minutes": 159,
+      "time_since_hours": 2.65,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2688,8 +2735,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 158,
-      "time_since_hours": 2.63,
+      "time_since_minutes": 162,
+      "time_since_hours": 2.7,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2759,8 +2806,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 176,
-      "time_since_hours": 2.93,
+      "time_since_minutes": 180,
+      "time_since_hours": 3.0,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2835,8 +2882,8 @@
       "duration_minutes": 186,
       "duration_hours": 3.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 187,
-      "time_since_hours": 3.12,
+      "time_since_minutes": 192,
+      "time_since_hours": 3.2,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2912,8 +2959,8 @@
       "duration_minutes": 55,
       "duration_hours": 0.92,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 196,
-      "time_since_hours": 3.27,
+      "time_since_minutes": 200,
+      "time_since_hours": 3.33,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2997,8 +3044,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 208,
-      "time_since_hours": 3.47,
+      "time_since_minutes": 212,
+      "time_since_hours": 3.53,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3137,8 +3184,8 @@
       "duration_minutes": 219,
       "duration_hours": 3.65,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 220,
-      "time_since_hours": 3.67,
+      "time_since_minutes": 224,
+      "time_since_hours": 3.73,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3255,8 +3302,8 @@
       "duration_minutes": 291,
       "duration_hours": 4.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 292,
-      "time_since_hours": 4.87,
+      "time_since_minutes": 297,
+      "time_since_hours": 4.95,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3347,8 +3394,8 @@
       "duration_minutes": 305,
       "duration_hours": 5.08,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 306,
-      "time_since_hours": 5.1,
+      "time_since_minutes": 311,
+      "time_since_hours": 5.18,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3435,8 +3482,8 @@
       "duration_minutes": 317,
       "duration_hours": 5.28,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 319,
-      "time_since_hours": 5.32,
+      "time_since_minutes": 323,
+      "time_since_hours": 5.38,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3513,8 +3560,8 @@
       "duration_minutes": 330,
       "duration_hours": 5.5,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 331,
-      "time_since_hours": 5.52,
+      "time_since_minutes": 336,
+      "time_since_hours": 5.6,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3589,8 +3636,8 @@
       "duration_minutes": 196,
       "duration_hours": 3.27,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 377,
-      "time_since_hours": 6.28,
+      "time_since_minutes": 381,
+      "time_since_hours": 6.35,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3665,8 +3712,8 @@
       "duration_minutes": 176,
       "duration_hours": 2.93,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 407,
-      "time_since_hours": 6.78,
+      "time_since_minutes": 412,
+      "time_since_hours": 6.87,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3761,8 +3808,8 @@
       "duration_minutes": 171,
       "duration_hours": 2.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 442,
-      "time_since_hours": 7.37,
+      "time_since_minutes": 447,
+      "time_since_hours": 7.45,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
