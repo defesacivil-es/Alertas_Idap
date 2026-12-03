@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T02:01:37.855969+00:00",
+  "generated_at": "2026-12-03T02:06:30.229676+00:00",
   "total_alerts": 12,
   "features": [
     {
@@ -46150,129 +46150,6 @@
     {
       "type": "Feature",
       "properties": {
-        "identifier": "201920/2026",
-        "entry_id": "201920/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-02T22:04:47-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-02T22:04:47-03:00",
-        "expires": "2026-12-02T23:05:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
-        "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergência ligue 193.",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "Cachoeiro de Itapemirim/ES, Iúna/ES",
-        "polygon_raw": "-20.324,-41.832 -20.326,-41.834 -20.329,-41.834 -20.331,-41.831 -20.33,-41.83 -20.324,-41.832\n-20.678,-41.348 -20.679,-41.35 -20.683,-41.35 -20.684,-41.348 -20.681,-41.345 -20.679,-41.346 -20.678,-41.348",
-        "polygon_points": 13,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3201209",
-        "municipio_nome": "Cachoeiro de Itapemirim",
-        "municipio_slug": "cachoeiro-de-itapemirim",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3201209",
-            "municipio_nome": "Cachoeiro de Itapemirim",
-            "municipio_slug": "cachoeiro-de-itapemirim",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "02/12/2026 22:04",
-        "onset_label": "02/12/2026 22:04",
-        "expires_label": "02/12/2026 23:05"
-      },
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                -41.345,
-                -20.681
-              ],
-              [
-                -41.348,
-                -20.684
-              ],
-              [
-                -41.35,
-                -20.683
-              ],
-              [
-                -41.35,
-                -20.679
-              ],
-              [
-                -41.348,
-                -20.678
-              ],
-              [
-                -41.346,
-                -20.679
-              ],
-              [
-                -41.345,
-                -20.681
-              ]
-            ]
-          ],
-          [
-            [
-              [
-                -41.831,
-                -20.331
-              ],
-              [
-                -41.834,
-                -20.329
-              ],
-              [
-                -41.834,
-                -20.326
-              ],
-              [
-                -41.832,
-                -20.324
-              ],
-              [
-                -41.83,
-                -20.33
-              ],
-              [
-                -41.831,
-                -20.331
-              ]
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "identifier": "201922/2026",
         "entry_id": "201922/2026",
         "sender": "CENAD-SEDEC",
@@ -68822,6 +68699,95 @@
                 -41.523,
                 -20.348
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "201929/2026",
+        "entry_id": "201929/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-02T23:00:34-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-02T23:00:34-03:00",
+        "expires": "2026-12-03T00:00:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergencia ligue 193.",
+        "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergência ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Ibatiba/ES",
+        "polygon_raw": "-20.218,-41.515 -20.242,-41.52 -20.246,-41.504 -20.232,-41.486 -20.226,-41.491 -20.218,-41.515",
+        "polygon_points": 6,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3202454",
+        "municipio_nome": "Ibatiba",
+        "municipio_slug": "ibatiba",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3202454",
+            "municipio_nome": "Ibatiba",
+            "municipio_slug": "ibatiba",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "02/12/2026 23:00",
+        "onset_label": "02/12/2026 23:00",
+        "expires_label": "03/12/2026 00:00"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.491,
+              -20.226
+            ],
+            [
+              -41.486,
+              -20.232
+            ],
+            [
+              -41.504,
+              -20.246
+            ],
+            [
+              -41.52,
+              -20.242
+            ],
+            [
+              -41.515,
+              -20.218
+            ],
+            [
+              -41.491,
+              -20.226
             ]
           ]
         ]
