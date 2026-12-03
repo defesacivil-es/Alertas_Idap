@@ -2039,6 +2039,34 @@
       "description": "(ES) ALERTA de INUNDACAO em Iconha, nas proximas 5 horas. Procure local seguro. Proteja-se. Emergencia ligue 193.",
       "instruction": "Proteja-se. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202054/2026",
+      "entry_id": "202054/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T18:46:25-03:00",
+      "onset": "2026-12-03T18:46:25-03:00",
+      "expires": "2026-12-03T21:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200300",
+          "municipio_nome": "Alfredo Chaves",
+          "municipio_slug": "alfredo-chaves",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Alfredo Chaves/ES, Anchieta/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA PERSISTENTE em Alfredo Chaves. Risco de alagamentos nas proximas 2 horas. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA PERSISTENTE em Alfredo Chaves. Risco de alagamentos nas proximas 2 horas. Evite area de risco. Emergencia ligue 193.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
