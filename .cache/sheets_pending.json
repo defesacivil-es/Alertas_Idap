@@ -516,6 +516,57 @@
       "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na região do Caparaó nas próximas 04 horas. Proteja-se. Emergencia ligue 193.",
       "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "201916/2026",
+      "entry_id": "201916/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T21:32:44-03:00",
+      "onset": "2026-12-02T21:32:44-03:00",
+      "expires": "2026-12-02T22:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204302",
+          "municipio_nome": "Presidente Kennedy",
+          "municipio_slug": "presidente-kennedy",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 1513226.82
+        },
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 305072.57
+        },
+        {
+          "municipio_id": "3200706",
+          "municipio_nome": "Atilio Vivacqua",
+          "municipio_slug": "atilio-vivacqua",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 69089.81
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na próxima hora. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
     }
   ]
 }

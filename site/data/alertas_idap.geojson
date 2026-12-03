@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T00:34:51.636818+00:00",
-  "total_alerts": 6,
+  "generated_at": "2026-12-03T00:39:33.432269+00:00",
+  "total_alerts": 7,
   "features": [
     {
       "type": "Feature",
@@ -47725,6 +47725,176 @@
               [
                 -41.755,
                 -20.806
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "201916/2026",
+        "entry_id": "201916/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-02T21:32:44-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-02T21:32:44-03:00",
+        "expires": "2026-12-02T22:30:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+        "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na próxima hora. Proteja-se. Emergencia ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "ESPÍRITO SANTO/ES",
+        "polygon_raw": "-21.066,-41.239 -21.07,-41.241 -21.075,-41.238 -21.073,-41.236 -21.067,-41.237 -21.066,-41.239\n-21.017,-41.151 -21.018,-41.153 -21.019,-41.153 -21.019,-41.153 -21.019,-41.149 -21.018,-41.149 -21.017,-41.151\n-21.092,-41.054 -21.101,-41.054 -21.106,-41.043 -21.102,-41.037 -21.094,-41.047 -21.092,-41.054",
+        "polygon_points": 18,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3204302",
+        "municipio_nome": "Presidente Kennedy",
+        "municipio_slug": "presidente-kennedy",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3204302",
+            "municipio_nome": "Presidente Kennedy",
+            "municipio_slug": "presidente-kennedy",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 1513226.82
+          },
+          {
+            "municipio_id": "3203403",
+            "municipio_nome": "Mimoso do Sul",
+            "municipio_slug": "mimoso-do-sul",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 305072.57
+          },
+          {
+            "municipio_id": "3200706",
+            "municipio_nome": "Atilio Vivacqua",
+            "municipio_slug": "atilio-vivacqua",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 69089.81
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "02/12/2026 21:32",
+        "onset_label": "02/12/2026 21:32",
+        "expires_label": "02/12/2026 22:30"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -41.037,
+                -21.102
+              ],
+              [
+                -41.043,
+                -21.106
+              ],
+              [
+                -41.054,
+                -21.101
+              ],
+              [
+                -41.054,
+                -21.092
+              ],
+              [
+                -41.047,
+                -21.094
+              ],
+              [
+                -41.037,
+                -21.102
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.238,
+                -21.075
+              ],
+              [
+                -41.241,
+                -21.07
+              ],
+              [
+                -41.239,
+                -21.066
+              ],
+              [
+                -41.237,
+                -21.067
+              ],
+              [
+                -41.236,
+                -21.073
+              ],
+              [
+                -41.238,
+                -21.075
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.153,
+                -21.019
+              ],
+              [
+                -41.153,
+                -21.018
+              ],
+              [
+                -41.151,
+                -21.017
+              ],
+              [
+                -41.149,
+                -21.018
+              ],
+              [
+                -41.149,
+                -21.019
+              ],
+              [
+                -41.153,
+                -21.019
               ]
             ]
           ]

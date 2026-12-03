@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:34:55.210273-03:00",
+  "generated_at": "2026-12-02T21:39:36.655775-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "window_hours": 24,
@@ -1027,17 +1027,72 @@
     }
   ],
   "cards": {
-    "vigentes": 6,
-    "ultimas24h": 8,
+    "vigentes": 7,
+    "ultimas24h": 9,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 0,
-    "alertasSeverosExtremos": 0,
+    "alertasSeveros": 1,
+    "alertasSeverosExtremos": 1,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 20,
     "municipiosComAlertas": 20
   },
   "latest_alerts": [
+    {
+      "time": "21:32",
+      "date": "02/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Presidente Kennedy",
+      "uf": "ES",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "201916/2026",
+      "entry_id": "201916/2026",
+      "sent": "2026-12-02T21:32:44-03:00",
+      "onset": "2026-12-02T21:32:44-03:00",
+      "expires": "2026-12-02T22:30:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3204302",
+      "municipio_nome": "Presidente Kennedy",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204302",
+          "municipio_nome": "Presidente Kennedy",
+          "municipio_slug": "presidente-kennedy",
+          "intersection_area_m2": 1513226.82
+        },
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "intersection_area_m2": 305072.57
+        },
+        {
+          "municipio_id": "3200706",
+          "municipio_nome": "Atilio Vivacqua",
+          "municipio_slug": "atilio-vivacqua",
+          "intersection_area_m2": 69089.81
+        }
+      ],
+      "affected_municipio_ids": [
+        "3204302",
+        "3203403",
+        "3200706"
+      ],
+      "affected_municipio_names": [
+        "Presidente Kennedy",
+        "Mimoso do Sul",
+        "Atilio Vivacqua"
+      ]
+    },
     {
       "time": "21:20",
       "date": "02/12/2026",
@@ -1459,28 +1514,44 @@
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 8
+      "count": 9
     }
   ],
   "level_distribution": [
     {
       "label": "Médio",
       "count": 8
+    },
+    {
+      "label": "Severo",
+      "count": 1
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 8
+      "count": 9
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 8
+      "count": 9
     }
   ],
   "municipio_distribution": [
+    {
+      "municipio": "Presidente Kennedy",
+      "count": 2
+    },
+    {
+      "municipio": "Mimoso do Sul",
+      "count": 2
+    },
+    {
+      "municipio": "Atilio Vivacqua",
+      "count": 2
+    },
     {
       "municipio": "São José do Calçado",
       "count": 2
@@ -1534,23 +1605,11 @@
       "count": 1
     },
     {
-      "municipio": "Atilio Vivacqua",
-      "count": 1
-    },
-    {
       "municipio": "Cachoeiro de Itapemirim",
       "count": 1
     },
     {
       "municipio": "Muqui",
-      "count": 1
-    },
-    {
-      "municipio": "Presidente Kennedy",
-      "count": 1
-    },
-    {
-      "municipio": "Mimoso do Sul",
       "count": 1
     },
     {
@@ -1565,7 +1624,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 6
+      "count": 7
     },
     {
       "label": "expirado",
@@ -1575,13 +1634,17 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 8
+      "count": 9
     }
   ],
   "duration_distribution": [
     {
       "label": "2h a 6h",
       "count": 8
+    },
+    {
+      "label": "Até 2h",
+      "count": 1
     }
   ],
   "time_since_distribution": [
@@ -1590,21 +1653,108 @@
       "count": 5
     },
     {
-      "label": "3h a 6h",
+      "label": "Até 1h",
       "count": 2
     },
     {
-      "label": "Até 1h",
-      "count": 1
+      "label": "3h a 6h",
+      "count": 2
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 8
+      "count": 9
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "201916/2026",
+      "entry_id": "201916/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-02T21:32:44-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-02T21:32:44-03:00",
+      "expires": "2026-12-02T22:30:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na próxima hora. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "polygon_raw": "-21.066,-41.239 -21.07,-41.241 -21.075,-41.238 -21.073,-41.236 -21.067,-41.237 -21.066,-41.239\n-21.017,-41.151 -21.018,-41.153 -21.019,-41.153 -21.019,-41.153 -21.019,-41.149 -21.018,-41.149 -21.017,-41.151\n-21.092,-41.054 -21.101,-41.054 -21.106,-41.043 -21.102,-41.037 -21.094,-41.047 -21.092,-41.054",
+      "polygon_points": 18,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "MULTIPOLYGON (((-41.037 -21.102, -41.043 -21.106, -41.054 -21.101, -41.054 -21.092, -41.047 -21.094, -41.037 -21.102)), ((-41.238 -21.075, -41.241 -21.07, -41.239 -21.066, -41.237 -21.067, -41.236 -21.073, -41.238 -21.075)), ((-41.153 -21.019, -41.153 -21.018, -41.151 -21.017, -41.149 -21.018, -41.149 -21.019, -41.153 -21.019)))",
+      "municipio_id": "3204302",
+      "municipio_nome": "Presidente Kennedy",
+      "municipio_slug": "presidente-kennedy",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204302",
+          "municipio_nome": "Presidente Kennedy",
+          "municipio_slug": "presidente-kennedy",
+          "intersection_area_m2": 1513226.82
+        },
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "intersection_area_m2": 305072.57
+        },
+        {
+          "municipio_id": "3200706",
+          "municipio_nome": "Atilio Vivacqua",
+          "municipio_slug": "atilio-vivacqua",
+          "intersection_area_m2": 69089.81
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Presidente Kennedy",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "02/12/2026",
+      "time": "21:32",
+      "sent_br": "2026-12-02T21:32:44-03:00",
+      "onset_br": "2026-12-02T21:32:44-03:00",
+      "expires_br": "2026-12-02T22:30:00-03:00",
+      "duration_minutes": 57,
+      "duration_hours": 0.95,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 6,
+      "time_since_hours": 0.1,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3204302",
+        "3203403",
+        "3200706"
+      ],
+      "affected_municipio_names": [
+        "Presidente Kennedy",
+        "Mimoso do Sul",
+        "Atilio Vivacqua"
+      ],
+      "municipios_count": 3
+    },
     {
       "identifier": "201914/2026",
       "entry_id": "201914/2026",
@@ -1729,8 +1879,8 @@
       "duration_minutes": 219,
       "duration_hours": 3.65,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 14,
-      "time_since_hours": 0.23,
+      "time_since_minutes": 18,
+      "time_since_hours": 0.3,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1847,8 +1997,8 @@
       "duration_minutes": 291,
       "duration_hours": 4.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 86,
-      "time_since_hours": 1.43,
+      "time_since_minutes": 91,
+      "time_since_hours": 1.52,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1939,8 +2089,8 @@
       "duration_minutes": 305,
       "duration_hours": 5.08,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 100,
-      "time_since_hours": 1.67,
+      "time_since_minutes": 105,
+      "time_since_hours": 1.75,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2027,8 +2177,8 @@
       "duration_minutes": 317,
       "duration_hours": 5.28,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 112,
-      "time_since_hours": 1.87,
+      "time_since_minutes": 117,
+      "time_since_hours": 1.95,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2105,8 +2255,8 @@
       "duration_minutes": 330,
       "duration_hours": 5.5,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 125,
-      "time_since_hours": 2.08,
+      "time_since_minutes": 130,
+      "time_since_hours": 2.17,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2181,8 +2331,8 @@
       "duration_minutes": 196,
       "duration_hours": 3.27,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 171,
-      "time_since_hours": 2.85,
+      "time_since_minutes": 175,
+      "time_since_hours": 2.92,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2257,8 +2407,8 @@
       "duration_minutes": 176,
       "duration_hours": 2.93,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 201,
-      "time_since_hours": 3.35,
+      "time_since_minutes": 206,
+      "time_since_hours": 3.43,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2353,8 +2503,8 @@
       "duration_minutes": 171,
       "duration_hours": 2.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 236,
-      "time_since_hours": 3.93,
+      "time_since_minutes": 240,
+      "time_since_hours": 4.0,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
