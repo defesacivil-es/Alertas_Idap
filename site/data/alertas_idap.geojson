@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T01:34:26.472316+00:00",
-  "total_alerts": 10,
+  "generated_at": "2026-12-03T01:39:58.036043+00:00",
+  "total_alerts": 11,
   "features": [
     {
       "type": "Feature",
@@ -62326,6 +62326,291 @@
               [
                 -41.32,
                 -20.497
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "201924/2026",
+        "entry_id": "201924/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-02T22:31:32-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-02T22:31:32-03:00",
+        "expires": "2026-12-02T23:30:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergencia ligue 193.",
+        "description": "ES)  ALERTA de CHUVA E RAJADAS DE VENTO FORTES E RAIOS na proxima  hora. Proteja-se. Emergência ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "ESPÍRITO SANTO/ES",
+        "polygon_raw": "-20.585,-41.214 -20.65,-41.221 -20.659,-41.193 -20.595,-41.194 -20.585,-41.214\n-20.64,-41.019 -20.654,-41.031 -20.66,-41.029 -20.659,-41.013 -20.651,-41.014 -20.64,-41.019\n-20.665,-41.003 -20.675,-41.018 -20.68,-41.014 -20.675,-41.005 -20.667,-40.994 -20.663,-40.988 -20.665,-41.003\n-20.711,-41.019 -20.719,-41.016 -20.719,-41.009 -20.703,-41.01 -20.699,-41.016 -20.709,-41.037 -20.711,-41.019\n-20.35,-41.627 -20.333,-41.641 -20.342,-41.655 -20.355,-41.65 -20.35,-41.627\n-20.438,-41.403 -20.455,-41.406 -20.459,-41.409 -20.463,-41.407 -20.47,-41.404 -20.47,-41.415 -20.464,-41.423 -20.456,-41.422 -20.456,-41.417 -20.453,-41.408 -20.438,-41.403",
+        "polygon_points": 41,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3201407",
+        "municipio_nome": "Castelo",
+        "municipio_slug": "castelo",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3201407",
+            "municipio_nome": "Castelo",
+            "municipio_slug": "castelo",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 18200665.22
+          },
+          {
+            "municipio_id": "3205036",
+            "municipio_nome": "Vargem Alta",
+            "municipio_slug": "vargem-alta",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 7442287.91
+          },
+          {
+            "municipio_id": "3202652",
+            "municipio_nome": "Irupi",
+            "municipio_slug": "irupi",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 3980894.28
+          },
+          {
+            "municipio_id": "3203700",
+            "municipio_nome": "Muniz Freire",
+            "municipio_slug": "muniz-freire",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 2739778.44
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "02/12/2026 22:31",
+        "onset_label": "02/12/2026 22:31",
+        "expires_label": "02/12/2026 23:30"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -41.01,
+                -20.703
+              ],
+              [
+                -41.009,
+                -20.719
+              ],
+              [
+                -41.016,
+                -20.719
+              ],
+              [
+                -41.019,
+                -20.711
+              ],
+              [
+                -41.037,
+                -20.709
+              ],
+              [
+                -41.016,
+                -20.699
+              ],
+              [
+                -41.01,
+                -20.703
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.014,
+                -20.68
+              ],
+              [
+                -41.018,
+                -20.675
+              ],
+              [
+                -41.003,
+                -20.665
+              ],
+              [
+                -40.988,
+                -20.663
+              ],
+              [
+                -40.994,
+                -20.667
+              ],
+              [
+                -41.005,
+                -20.675
+              ],
+              [
+                -41.014,
+                -20.68
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.031,
+                -20.654
+              ],
+              [
+                -41.019,
+                -20.64
+              ],
+              [
+                -41.014,
+                -20.651
+              ],
+              [
+                -41.013,
+                -20.659
+              ],
+              [
+                -41.029,
+                -20.66
+              ],
+              [
+                -41.031,
+                -20.654
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.221,
+                -20.65
+              ],
+              [
+                -41.214,
+                -20.585
+              ],
+              [
+                -41.194,
+                -20.595
+              ],
+              [
+                -41.193,
+                -20.659
+              ],
+              [
+                -41.221,
+                -20.65
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.404,
+                -20.47
+              ],
+              [
+                -41.415,
+                -20.47
+              ],
+              [
+                -41.423,
+                -20.464
+              ],
+              [
+                -41.422,
+                -20.456
+              ],
+              [
+                -41.417,
+                -20.456
+              ],
+              [
+                -41.408,
+                -20.453
+              ],
+              [
+                -41.403,
+                -20.438
+              ],
+              [
+                -41.406,
+                -20.455
+              ],
+              [
+                -41.409,
+                -20.459
+              ],
+              [
+                -41.407,
+                -20.463
+              ],
+              [
+                -41.404,
+                -20.47
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.627,
+                -20.35
+              ],
+              [
+                -41.65,
+                -20.355
+              ],
+              [
+                -41.655,
+                -20.342
+              ],
+              [
+                -41.641,
+                -20.333
+              ],
+              [
+                -41.627,
+                -20.35
               ]
             ]
           ]
