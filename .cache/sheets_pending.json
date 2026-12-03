@@ -1563,6 +1563,84 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao do CAPARO nas proximas 5 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202018/2026",
+      "entry_id": "202018/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T15:26:49-03:00",
+      "onset": "2026-12-03T15:26:49-03:00",
+      "expires": "2026-12-03T20:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200508",
+          "municipio_nome": "Apiacá",
+          "municipio_slug": "apiaca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201100",
+          "municipio_nome": "Bom Jesus do Norte",
+          "municipio_slug": "bom-jesus-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203106",
+          "municipio_nome": "Jerônimo Monteiro",
+          "municipio_slug": "jeronimo-monteiro",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao SUL nas proximas 5 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na região SUL nas proximas 5 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
