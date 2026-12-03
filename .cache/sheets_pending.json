@@ -1945,6 +1945,44 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao SUL nas proximas 4 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202045/2026",
+      "entry_id": "202045/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T17:50:57-03:00",
+      "onset": "2026-12-03T17:50:57-03:00",
+      "expires": "2026-12-03T21:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201001",
+          "municipio_nome": "Boa Esperança",
+          "municipio_slug": "boa-esperanca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203304",
+          "municipio_nome": "Mantenópolis",
+          "municipio_slug": "mantenopolis",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Mantenópolis/ES, Boa Esperança/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao NOROESTE nas proximas 3 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao NOROESTE nas proximas 3 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
