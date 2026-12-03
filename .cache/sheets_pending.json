@@ -1983,6 +1983,34 @@
       "description": "(ES) ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO na regiao NOROESTE nas proximas 3 horas. Fique atento. Emergencia ligue 193.",
       "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
       "channel_list": "Google"
+    },
+    {
+      "identifier": "202049/2026",
+      "entry_id": "202049/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T18:21:26-03:00",
+      "onset": "2026-12-03T18:21:26-03:00",
+      "expires": "2026-12-03T21:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202603",
+          "municipio_nome": "Iconha",
+          "municipio_slug": "iconha",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": null,
+      "areaDesc": "Iconha/ES",
+      "event": "INUNDAÇÕES",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de INUNDACAO em Duas Barras e Santo Antonio, Iconha, imediato. Procure local seguro. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de INUNDACAO em Duas Barras e Santo Antonio, Iconha, imediato. Procure local seguro. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
     }
   ]
 }
