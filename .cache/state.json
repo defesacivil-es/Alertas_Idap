@@ -1,9 +1,9 @@
 {
-  "last_run_ts": "20261204_043745",
-  "last_run_iso": "2026-12-04T07:38:06.158018+00:00",
+  "last_run_ts": "20261204_044238",
+  "last_run_iso": "2026-12-04T07:42:58.942860+00:00",
   "last_counts": {
-    "entries": 46,
-    "feed_alerts": 12,
+    "entries": 45,
+    "feed_alerts": 11,
     "window_alerts": 25,
     "geojson_features": 1,
     "history_alerts": 53,
