@@ -75,6 +75,33 @@ class SyncTests(unittest.TestCase):
                     self.run_sync(client, [alert("2")])
                 self.assertEqual(client.calls, 0)
 
+    def test_ignores_existing_rows_from_other_senders(self):
+        national = row_values(alert("192115/2026"), NOW)
+        national[7] = "Defesa Civil Nacional"
+        existing = row_values(alert("state-existing"), NOW)
+        client = MemoryClient([list(HEADERS), national, existing])
+
+        result, remaining = self.run_sync(client, [alert("state-new")])
+
+        self.assertEqual(result["inserted"], 1)
+        self.assertEqual(result["already_present"], 0)
+        self.assertEqual(remaining, [])
+        self.assertEqual(len(client.rows), 4)
+
+    def test_national_es_id_already_in_sheet_is_not_appended_again(self):
+        national = alert("192115/2026", areaDesc="Guaçuí/ES")
+        national["senderName"] = "Defesa Civil Nacional"
+        existing = row_values(national, NOW)
+        existing[7] = "Defesa Civil Nacional"
+        client = MemoryClient([list(HEADERS), existing])
+
+        result, remaining = self.run_sync(client, [national])
+
+        self.assertEqual(result["already_present"], 1)
+        self.assertEqual(result["inserted"], 0)
+        self.assertEqual(remaining, [])
+        self.assertEqual(len(client.rows), 2)
+
     def test_oversized_message_does_not_block_other_records(self):
         result, remaining = self.run_sync(MemoryClient(), [alert("big", description="a" * 50001), alert("small")])
         self.assertEqual(result["inserted"], 1)

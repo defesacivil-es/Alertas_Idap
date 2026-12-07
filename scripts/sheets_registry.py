@@ -5,15 +5,16 @@ import logging
 import os
 import re
 import tempfile
-import unicodedata
 from copy import deepcopy
 from datetime import datetime
 from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from .alert_scope import MONITORED_SENDERS, STATE_SENDER, is_es_alert, normalize
+
 LOG = logging.getLogger(__name__)
-TARGET_SENDER = "Defesa Civil Estadual do Esp\u00edrito Santo"
+TARGET_SENDER = STATE_SENDER
 HEADERS = (
     "ID do alerta", "Emiss\u00e3o", "In\u00edcio da vig\u00eancia",
     "Fim da vig\u00eancia", "Munic\u00edpios atingidos", "Evento", "N\u00edvel",
@@ -22,14 +23,13 @@ HEADERS = (
 
 
 def normalized(value: str) -> str:
-    text = unicodedata.normalize("NFKD", str(value or ""))
-    return " ".join("".join(c for c in text if not unicodedata.combining(c)).casefold().split())
+    return normalize(value)
 
 
 def alert_key(alert: dict) -> tuple[str, str] | None:
-    sender = normalized(alert.get("senderName"))
-    if sender != normalized(TARGET_SENDER):
+    if not is_es_alert(alert):
         return None
+    sender = normalized(alert.get("senderName"))
     for field in ("identifier", "entry_id"):
         identifier = str(alert.get(field) or "").strip()
         if identifier and identifier.casefold() not in {"unknown", "null", "none"}:

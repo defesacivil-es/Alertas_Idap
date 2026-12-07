@@ -25,6 +25,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 from zoneinfo import ZoneInfo
 
+from .alert_scope import MONITORED_SENDERS, is_es_alert
+
 
 DEFAULT_HISTORY_PATH = ".cache/historico_alertas.json"
 DEFAULT_SITE_DIR = "site"
@@ -91,10 +93,6 @@ def normalize_text(value: Optional[str]) -> str:
     txt = unicodedata.normalize("NFKD", txt)
     txt = "".join(c for c in txt if not unicodedata.combining(c))
     return txt.upper()
-
-
-def same_sender_name(value: Optional[str], target: str) -> bool:
-    return normalize_text(value) == normalize_text(target)
 
 
 def short_event(value: Optional[str]) -> str:
@@ -475,7 +473,7 @@ def build_dashboard(history_path: Path, window_hours: int, municipalities_path: 
 
     filtered_history = [
         item for item in raw_history
-        if isinstance(item, dict) and same_sender_name(item.get("senderName"), target_sender_name)
+        if isinstance(item, dict) and is_es_alert(item)
     ]
     window_alerts = filter_window(filtered_history, window_hours, now_dt)
 
@@ -573,6 +571,7 @@ def build_dashboard(history_path: Path, window_hours: int, municipalities_path: 
         "generated_at": now_dt.isoformat(),
         "source": str(history_path),
         "target_senderName": target_sender_name,
+        "target_senderNames": list(MONITORED_SENDERS),
         "window_hours": window_hours,
         "geo": {
             "uf": "ES",

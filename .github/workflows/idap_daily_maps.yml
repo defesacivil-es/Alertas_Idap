@@ -57,7 +57,6 @@ jobs:
           TZ: "America/Sao_Paulo"
           RSS_URL: "https://idapfile.mdr.gov.br/idap/api/rss/cap"
           UF_GEOJSON_PATH: "site/data/geojs-es.json"
-          TARGET_SENDER_NAME: "Defesa Civil Estadual do Espírito Santo"
           OUT_DIR: "out"
           STATE_PATH: ".cache/state.json"
           HISTORY_PATH: ".cache/historico_alertas.json"
@@ -109,7 +108,7 @@ jobs:
           DASHBOARD_GEOJSON_TARGET: "site/data/geojs-es.json"
           TARGET_SENDER_NAME: "Defesa Civil Estadual do Espírito Santo"
         run: |
-          poetry run python scripts/build_dashboard.py
+          poetry run python -m scripts.build_dashboard
 
       - name: Validar arquivos mínimos do site
         run: |

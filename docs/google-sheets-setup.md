@@ -12,8 +12,10 @@ O titulo e resolvido pelo ID; renomear a aba nao altera o destino.
 
 ## Comportamento
 
-- Apenas o emissor Defesa Civil Estadual do Espirito Santo e aceito.
-- Uma linha por ID; todos os municipios conhecidos ficam em uma celula.
+- Sao aceitos Defesa Civil Estadual do Espirito Santo e Defesa Civil Nacional
+  quando `areaDesc` contem `/ES`; os demais emissores e alertas nacionais sem
+  essa referencia ficam fora da coleta.
+- Uma linha por emissor + ID; todos os municipios conhecidos ficam em uma celula.
 - Doze colunas: ID do alerta, Emissao, Inicio da vigencia, Fim da vigencia,
   Municipios atingidos, Evento, Nivel, Emissor, Titulo, Mensagem, Orientacoes,
   Registrado em. Os cabecalhos escritos pelo codigo tem acentuacao.
@@ -21,12 +23,14 @@ O titulo e resolvido pelo ID; renomear a aba nao altera o destino.
   mensagens sao texto RAW: formula recebida no RSS nao e executada.
 - Cabecalhos sao criados somente em aba inteiramente vazia. Estrutura diferente
   por adicao ou reordenacao de colunas e aceita por nome. Colunas obrigatorias
-  ausentes, titulos vazios/duplicados ou IDs duplicados bloqueiam o envio;
+  ausentes, titulos vazios/duplicados ou IDs duplicados do mesmo emissor bloqueiam o envio;
   nao sobrescrevemos dados existentes.
 - A coluna opcional Tipo de Envio segue a regra operacional aprovada: Severo e
   Extremo = Cell Broadcast; demais niveis = SMS/WhatsApp. Nao e comprovacao de entrega.
 - Linhas ja existentes sao preservadas mesmo que o RSS tenha alterado o conteudo.
   Ha aviso no log para divergencias; alertas com novo ID criam nova linha.
+- Linhas de emissores nao monitorados ja presentes na planilha sao preservadas,
+  ignoradas na deduplicacao e nao impedem a sincronizacao dos alertas elegiveis.
 - A primeira execucao captura o historico ainda disponivel e o feed; nao ha
   recuperacao completa de tudo que ja saiu do RSS/historico.
 - Expiracao ou ausencia de poligono nao impedem o registro.
