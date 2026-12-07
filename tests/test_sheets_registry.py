@@ -24,6 +24,15 @@ class RegistryTests(unittest.TestCase):
         self.assertIsNone(alert_key({"identifier": "UNKNOWN", "senderName": TARGET_SENDER}))
         self.assertIsNone(alert_key({"identifier": "1", "senderName": "Outro emissor"}))
 
+    def test_national_sender_requires_es_area_and_keeps_sender_in_key(self):
+        national = alert(areaDesc="Guarapari/ES")
+        national["senderName"] = "Defesa Civil Nacional"
+        outside_es = alert(areaDesc="Guarapari/MG")
+        outside_es["senderName"] = "Defesa Civil Nacional"
+        self.assertEqual(alert_key(national), ("defesa civil nacional", "123/2026"))
+        self.assertIsNone(alert_key(outside_es))
+        self.assertNotEqual(alert_key(alert()), alert_key(national))
+
     def test_twelve_columns_dates_municipalities_and_formula_text(self):
         a = alert(sent="2026-11-17T15:00:00Z", description="=1+1",
                   affected_municipios=[{"municipio_nome": "Serra"}, {"municipio_nome": "Vitória"},

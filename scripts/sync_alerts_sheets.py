@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
 
+from .alert_scope import MONITORED_SENDERS
 from .sheets_registry import HEADERS, alert_key, load_pending, merge_pending, normalized, row_values, save_pending
 
 LOG = logging.getLogger(__name__)
@@ -109,6 +110,7 @@ def existing_index(rows: list[list[str]]) -> dict:
         return {}
     positions = header_positions(rows[0])
     index = {}
+    monitored_senders = {normalized(name) for name in MONITORED_SENDERS}
     for raw in rows[1:]:
         if not any(raw):
             continue
@@ -116,8 +118,13 @@ def existing_index(rows: list[list[str]]) -> dict:
             raise SheetSchemaError("Data in a column without a title")
         padded = [*raw, *([""] * (len(rows[0]) - len(raw)))]
         row = [padded[positions[normalized(label)]] for label in HEADERS]
-        key = alert_key({"identifier": row[HEADERS.index("ID do alerta")], "senderName": row[HEADERS.index("Emissor")]})
-        if key is None or key in index:
+        sender = row[HEADERS.index("Emissor")].strip()
+        sender_key = normalized(sender)
+        if sender_key not in monitored_senders:
+            continue
+        identifier = row[HEADERS.index("ID do alerta")].strip()
+        key = (sender_key, identifier)
+        if not identifier or key in index:
             raise SheetSchemaError("Invalid or duplicate existing ID; manual reconciliation needed")
         index[key] = row
     return index

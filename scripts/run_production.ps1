@@ -45,16 +45,16 @@ Write-Host "[INFO] Tentativas: $env:RSS_RETRIES"
 
 if (Get-Command poetry -ErrorAction SilentlyContinue) {
     Write-Host "[INFO] Runtime: poetry"
-    Invoke-Checked { poetry run python scripts\idap_daily_maps.py } "Coleta CAP/IDAP oficial"
-    Invoke-Checked { poetry run python scripts\build_dashboard.py } "Geracao do dashboard"
+    Invoke-Checked { poetry run python -m scripts.idap_daily_maps } "Coleta CAP/IDAP oficial"
+    Invoke-Checked { poetry run python -m scripts.build_dashboard } "Geracao do dashboard"
 } elseif (Test-Path $venvPython) {
     Write-Host "[INFO] Runtime: .venv"
-    Invoke-Checked { & $venvPython scripts\idap_daily_maps.py } "Coleta CAP/IDAP oficial"
-    Invoke-Checked { & $venvPython scripts\build_dashboard.py } "Geracao do dashboard"
+    Invoke-Checked { & $venvPython -m scripts.idap_daily_maps } "Coleta CAP/IDAP oficial"
+    Invoke-Checked { & $venvPython -m scripts.build_dashboard } "Geracao do dashboard"
 } else {
     Write-Host "[INFO] Runtime: python do PATH"
-    Invoke-Checked { python scripts\idap_daily_maps.py } "Coleta CAP/IDAP oficial"
-    Invoke-Checked { python scripts\build_dashboard.py } "Geracao do dashboard"
+    Invoke-Checked { python -m scripts.idap_daily_maps } "Coleta CAP/IDAP oficial"
+    Invoke-Checked { python -m scripts.build_dashboard } "Geracao do dashboard"
 }
 
 Write-Host "[OK] Producao finalizada"

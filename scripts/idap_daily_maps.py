@@ -9,7 +9,7 @@ Saídas:
 - alerts_feed.json, alerts_24h.json, historico_alertas.json, errors.json, resumo.json, resumo.md
 
 Regras:
-- Monitora apenas TARGET_SENDER_NAME.
+- Monitora emissores elegíveis pela política compartilhada em alert_scope.py.
 - Mantém histórico local para preservar alertas além da janela curta do RSS.
 - Deduplica pelo atom:id do RSS.
 - Usa a malha municipal do Espírito Santo em site/data/geojs-es.json.
@@ -32,6 +32,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import geopandas as gpd
+from .alert_scope import MONITORED_SENDERS, is_es_alert, normalize as _normalize_sender
 from .sheets_registry import load_pending, merge_pending, save_pending
 from shapely.geometry import Polygon, MultiPolygon, box, mapping
 from shapely.geometry.base import BaseGeometry
@@ -50,7 +51,6 @@ DEFAULT_HISTORY_PATH = ".cache/historico_alertas.json"
 DEFAULT_ALERTS_GEOJSON_PATH = "site/data/alertas_idap.geojson"
 DEFAULT_WINDOW_HOURS = 24
 DEFAULT_RETENTION_HOURS = 72
-DEFAULT_TARGET_SENDER_NAME = "Defesa Civil Estadual do Espírito Santo"
 
 UF_TO_REGION = {"ES": "SE"}
 
@@ -289,10 +289,6 @@ def _slugify(s: Optional[str]) -> str:
     text = _normalize_text(s).lower()
     text = re.sub(r"[^a-z0-9]+", "-", text)
     return re.sub(r"-+", "-", text).strip("-")
-
-
-def _same_sender_name(value: Optional[str], target: str) -> bool:
-    return _normalize_text(value) == _normalize_text(target)
 
 
 def _parse_polygon_str(poly_str: str) -> Optional[BaseGeometry]:
@@ -586,17 +582,26 @@ def _parse_cap_from_entry(entry: ET.Element) -> Tuple[Optional[AlertRecord], Opt
             web = _safe_text(_first(info, "cap:web", CAP_NS))
             contact = _safe_text(_first(info, "cap:contact", CAP_NS))
             channel_list = _cap_get_parameter(info, "CHANNEL-LIST")
-            area = _first(info, "cap:area", CAP_NS)
-            if area is not None:
-                areaDesc = _safe_text(_first(area, "cap:areaDesc", CAP_NS))
-                polygon_values = [
+            areas = _all(info, "cap:area", CAP_NS)
+            if areas:
+                area_descs = [
                     value for value in (
-                        _safe_text(poly_elem) for poly_elem in _all(area, "cap:polygon", CAP_NS)
-                    )
-                    if value
+                        _safe_text(_first(area, "cap:areaDesc", CAP_NS)) for area in areas
+                    ) if value
+                ]
+                areaDesc = "; ".join(dict.fromkeys(area_descs)) or None
+                polygon_values = [
+                    _safe_text(poly_elem)
+                    for area in areas
+                    for poly_elem in _all(area, "cap:polygon", CAP_NS)
+                    if _safe_text(poly_elem)
                 ]
                 polygon_raw = "\n".join(polygon_values) if polygon_values else None
-                geocodes = _all(area, "cap:geocode", CAP_NS)
+                geocodes = [
+                    geocode
+                    for area in areas
+                    for geocode in _all(area, "cap:geocode", CAP_NS)
+                ]
                 has_geocode = len(geocodes) > 0
                 for geocode in geocodes:
                     value_name = _safe_text(_first(geocode, "cap:valueName", CAP_NS))
@@ -903,13 +908,15 @@ def _save_history(path: str, alerts: List[AlertRecord]) -> None:
 def _merge_history(existing: List[AlertRecord], new_alerts: List[AlertRecord]) -> Tuple[List[AlertRecord], int]:
     merged: Dict[str, AlertRecord] = {}
     for a in existing:
-        key = (a.entry_id or a.identifier or "").strip()
-        if key:
+        identifier = (a.entry_id or a.identifier or "").strip()
+        key = (_normalize_sender(a.senderName), identifier)
+        if key[0] and identifier:
             merged[key] = a
     added = 0
     for a in new_alerts:
-        key = (a.entry_id or a.identifier or "").strip()
-        if not key:
+        identifier = (a.entry_id or a.identifier or "").strip()
+        key = (_normalize_sender(a.senderName), identifier)
+        if not key[0] or not identifier:
             continue
         if key not in merged:
             added += 1
@@ -1040,7 +1047,6 @@ def main() -> int:
     retention_hours = int(os.getenv("RETENTION_HOURS", str(DEFAULT_RETENTION_HOURS)))
     rss_timeout = int(os.getenv("RSS_TIMEOUT_SECONDS", "45"))
     rss_retries = int(os.getenv("RSS_RETRIES", "4"))
-    target_sender_name = os.getenv("TARGET_SENDER_NAME", DEFAULT_TARGET_SENDER_NAME).strip()
     capture_enabled = os.getenv("SHEETS_CAPTURE_ENABLED", "false").lower() == "true"
     pending_path = Path(os.getenv("SHEETS_PENDING_PATH", ".cache/sheets_pending.json"))
     capture_failed = False
@@ -1063,7 +1069,7 @@ def main() -> int:
     print(f"[INFO] RETENTION_HOURS={retention_hours}")
     print(f"[INFO] RSS_TIMEOUT_SECONDS={rss_timeout}")
     print(f"[INFO] RSS_RETRIES={rss_retries}")
-    print(f"[INFO] TARGET_SENDER_NAME={target_sender_name}")
+    print(f"[INFO] Monitored senders={', '.join(MONITORED_SENDERS)}")
 
     run_ts = _now_sp().strftime("%Y%m%d_%H%M%S")
     run_dir = os.path.join(out_dir, f"run_{run_ts}")
@@ -1097,7 +1103,7 @@ def main() -> int:
         if a is None:
             errors.append({"error": err or "desconhecido"})
             continue
-        if not _same_sender_name(a.senderName, target_sender_name):
+        if not is_es_alert(asdict(a)):
             ignored_by_sender += 1
             continue
         feed_alerts.append(a)
@@ -1106,7 +1112,7 @@ def main() -> int:
 
     history_before = [
         a for a in _load_history(history_path)
-        if _same_sender_name(a.senderName, target_sender_name)
+        if is_es_alert(asdict(a))
     ]
     history_merged, added_count = _merge_history(history_before, feed_alerts)
     if capture_enabled:

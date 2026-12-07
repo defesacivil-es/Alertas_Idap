@@ -24,6 +24,8 @@ tests/*
 !tests/test_sheets_sync.py
 !tests/test_sheets_workflow.py
 !tests/test_persist_idap_state.py
+!tests/test_alert_scope.py
+!tests/test_alert_scope_integration.py
 
 gha-creds-*.json
 
