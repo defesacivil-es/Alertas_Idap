@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-07T10:45:02.466368-03:00",
+  "generated_at": "2026-12-07T10:53:59.007157-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
+  "target_senderNames": [
+    "Defesa Civil Estadual do Espírito Santo",
+    "Defesa Civil Nacional"
+  ],
   "window_hours": 24,
   "geo": {
     "uf": "ES",
