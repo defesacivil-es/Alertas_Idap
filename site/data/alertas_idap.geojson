@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-08T22:42:46.082623+00:00",
-  "total_alerts": 18,
+  "generated_at": "2026-12-08T22:48:30.507322+00:00",
+  "total_alerts": 19,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.711,
-                -20.185
-              ],
               [
                 -40.711,
                 -20.186
@@ -9367,6 +9363,10 @@
               [
                 -40.711,
                 -20.185
+              ],
+              [
+                -40.711,
+                -20.186
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.326,
-                -20.029
-              ],
-              [
                 -40.327,
                 -20.028
               ],
@@ -9405,6 +9401,10 @@
               [
                 -40.326,
                 -20.029
+              ],
+              [
+                -40.327,
+                -20.028
               ]
             ]
           ],
@@ -9412,10 +9412,6 @@
             [
               [
                 -40.391,
-                -20.014
-              ],
-              [
-                -40.391,
                 -20.013
               ],
               [
@@ -9429,6 +9425,10 @@
               [
                 -40.391,
                 -20.014
+              ],
+              [
+                -40.391,
+                -20.013
               ]
             ]
           ]
@@ -119229,6 +119229,137 @@
             [
               -41.166,
               -18.818
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "202616/2026",
+        "entry_id": "202616/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-08T19:45:21-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-08T19:45:21-03:00",
+        "expires": "2026-12-08T20:45:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em Santa Luzia do Azul e Santo Agostinho na proxima hora. Fique atento. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em Santa Luzia do Azul e Santo Agostinho na proxima hora. Fique atento. Emergencia ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Água Doce do Norte/ES",
+        "polygon_raw": "-18.41,-41.125 -18.421,-41.13 -18.426,-41.119 -18.422,-41.112 -18.416,-41.109 -18.41,-41.113 -18.41,-41.125\n-18.404,-41.038 -18.41,-41.043 -18.421,-41.042 -18.421,-41.03 -18.418,-41.024 -18.414,-41.021 -18.407,-41.027 -18.404,-41.038",
+        "polygon_points": 15,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3200169",
+        "municipio_nome": "Água Doce do Norte",
+        "municipio_slug": "agua-doce-do-norte",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3200169",
+            "municipio_nome": "Água Doce do Norte",
+            "municipio_slug": "agua-doce-do-norte",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "08/12/2026 19:45",
+        "onset_label": "08/12/2026 19:45",
+        "expires_label": "08/12/2026 20:45"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -41.109,
+                -18.416
+              ],
+              [
+                -41.112,
+                -18.422
+              ],
+              [
+                -41.119,
+                -18.426
+              ],
+              [
+                -41.13,
+                -18.421
+              ],
+              [
+                -41.125,
+                -18.41
+              ],
+              [
+                -41.113,
+                -18.41
+              ],
+              [
+                -41.109,
+                -18.416
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -41.021,
+                -18.414
+              ],
+              [
+                -41.024,
+                -18.418
+              ],
+              [
+                -41.03,
+                -18.421
+              ],
+              [
+                -41.042,
+                -18.421
+              ],
+              [
+                -41.043,
+                -18.41
+              ],
+              [
+                -41.038,
+                -18.404
+              ],
+              [
+                -41.027,
+                -18.407
+              ],
+              [
+                -41.021,
+                -18.414
+              ]
             ]
           ]
         ]

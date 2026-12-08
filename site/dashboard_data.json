@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:42:51.619603-03:00",
+  "generated_at": "2026-12-08T19:48:36.222200-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 17,
-    "ultimas24h": 24,
+    "vigentes": 18,
+    "ultimas24h": 25,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 5,
-    "alertasSeverosExtremos": 5,
+    "alertasSeveros": 6,
+    "alertasSeverosExtremos": 6,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 35,
     "municipiosComAlertas": 35
   },
   "latest_alerts": [
+    {
+      "time": "19:45",
+      "date": "08/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Água Doce do Norte",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em Santa Luzia do Azul e Santo Agostinho na proxima hora. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "202616/2026",
+      "entry_id": "202616/2026",
+      "sent": "2026-12-08T19:45:21-03:00",
+      "onset": "2026-12-08T19:45:21-03:00",
+      "expires": "2026-12-08T20:45:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3200169",
+      "municipio_nome": "Água Doce do Norte",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200169",
+          "municipio_nome": "Água Doce do Norte",
+          "municipio_slug": "agua-doce-do-norte",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3200169"
+      ],
+      "affected_municipio_names": [
+        "Água Doce do Norte"
+      ]
+    },
     {
       "time": "19:38",
       "date": "08/12/2026",
@@ -1456,52 +1495,13 @@
       "affected_municipio_names": [
         "Laranja da Terra"
       ]
-    },
-    {
-      "time": "17:23",
-      "date": "08/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "Venda Nova do Imigrante",
-      "uf": "ES",
-      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO em Venda Nova do Imigrante nas proximas 04 horas. Fique atento. Emergencia ligue 193.",
-      "status": "vigente",
-      "identifier": "202580/2026",
-      "entry_id": "202580/2026",
-      "sent": "2026-12-08T17:23:12-03:00",
-      "onset": "2026-12-08T17:23:12-03:00",
-      "expires": "2026-12-08T21:30:00-03:00",
-      "category": "Met",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Possible",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3205069",
-      "municipio_nome": "Venda Nova do Imigrante",
-      "affected_municipios": [
-        {
-          "municipio_id": "3205069",
-          "municipio_nome": "Venda Nova do Imigrante",
-          "municipio_slug": "venda-nova-do-imigrante",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3205069"
-      ],
-      "affected_municipio_names": [
-        "Venda Nova do Imigrante"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 24
+      "count": 25
     }
   ],
   "level_distribution": [
@@ -1511,19 +1511,19 @@
     },
     {
       "label": "Severo",
-      "count": 5
+      "count": 6
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 24
+      "count": 25
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 24
+      "count": 25
     }
   ],
   "municipio_distribution": [
@@ -1534,6 +1534,10 @@
     {
       "municipio": "Guaçuí",
       "count": 3
+    },
+    {
+      "municipio": "Água Doce do Norte",
+      "count": 2
     },
     {
       "municipio": "Mantenópolis",
@@ -1573,10 +1577,6 @@
     },
     {
       "municipio": "Iúna",
-      "count": 1
-    },
-    {
-      "municipio": "Água Doce do Norte",
       "count": 1
     },
     {
@@ -1671,7 +1671,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 17
+      "count": 18
     },
     {
       "label": "expirado",
@@ -1681,7 +1681,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 24
+      "count": 25
     }
   ],
   "duration_distribution": [
@@ -1691,13 +1691,13 @@
     },
     {
       "label": "Até 2h",
-      "count": 5
+      "count": 6
     }
   ],
   "time_since_distribution": [
     {
       "label": "1h a 3h",
-      "count": 9
+      "count": 10
     },
     {
       "label": "3h a 6h",
@@ -1715,10 +1715,81 @@
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 24
+      "count": 25
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "202616/2026",
+      "entry_id": "202616/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-08T19:45:21-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-08T19:45:21-03:00",
+      "expires": "2026-12-08T20:45:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em Santa Luzia do Azul e Santo Agostinho na proxima hora. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em Santa Luzia do Azul e Santo Agostinho na proxima hora. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Água Doce do Norte/ES",
+      "polygon_raw": "-18.41,-41.125 -18.421,-41.13 -18.426,-41.119 -18.422,-41.112 -18.416,-41.109 -18.41,-41.113 -18.41,-41.125\n-18.404,-41.038 -18.41,-41.043 -18.421,-41.042 -18.421,-41.03 -18.418,-41.024 -18.414,-41.021 -18.407,-41.027 -18.404,-41.038",
+      "polygon_points": 15,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "MULTIPOLYGON (((-41.109 -18.416, -41.112 -18.422, -41.119 -18.426, -41.13 -18.421, -41.125 -18.41, -41.113 -18.41, -41.109 -18.416)), ((-41.021 -18.414, -41.024 -18.418, -41.03 -18.421, -41.042 -18.421, -41.043 -18.41, -41.038 -18.404, -41.027 -18.407, -41.021 -18.414)))",
+      "municipio_id": "3200169",
+      "municipio_nome": "Água Doce do Norte",
+      "municipio_slug": "agua-doce-do-norte",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200169",
+          "municipio_nome": "Água Doce do Norte",
+          "municipio_slug": "agua-doce-do-norte",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Água Doce do Norte",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "08/12/2026",
+      "time": "19:45",
+      "sent_br": "2026-12-08T19:45:21-03:00",
+      "onset_br": "2026-12-08T19:45:21-03:00",
+      "expires_br": "2026-12-08T20:45:00-03:00",
+      "duration_minutes": 59,
+      "duration_hours": 0.98,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 3,
+      "time_since_hours": 0.05,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3200169"
+      ],
+      "affected_municipio_names": [
+        "Água Doce do Norte"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "202614/2026",
       "entry_id": "202614/2026",
@@ -1778,8 +1849,8 @@
       "duration_minutes": 61,
       "duration_hours": 1.02,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 4,
-      "time_since_hours": 0.07,
+      "time_since_minutes": 10,
+      "time_since_hours": 0.17,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1849,8 +1920,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 28,
-      "time_since_hours": 0.47,
+      "time_since_minutes": 33,
+      "time_since_hours": 0.55,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2005,8 +2076,8 @@
       "duration_minutes": 350,
       "duration_hours": 5.83,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 33,
-      "time_since_hours": 0.55,
+      "time_since_minutes": 39,
+      "time_since_hours": 0.65,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2092,9 +2163,9 @@
       "duration_minutes": 75,
       "duration_hours": 1.25,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 57,
-      "time_since_hours": 0.95,
-      "time_since_bucket": "Até 1h",
+      "time_since_minutes": 63,
+      "time_since_hours": 1.05,
+      "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
         "3202108"
@@ -2168,8 +2239,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 64,
-      "time_since_hours": 1.07,
+      "time_since_minutes": 70,
+      "time_since_hours": 1.17,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2244,8 +2315,8 @@
       "duration_minutes": 240,
       "duration_hours": 4.0,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 73,
-      "time_since_hours": 1.22,
+      "time_since_minutes": 79,
+      "time_since_hours": 1.32,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2320,8 +2391,8 @@
       "duration_minutes": 222,
       "duration_hours": 3.7,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 84,
-      "time_since_hours": 1.4,
+      "time_since_minutes": 90,
+      "time_since_hours": 1.5,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2396,8 +2467,8 @@
       "duration_minutes": 238,
       "duration_hours": 3.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 101,
-      "time_since_hours": 1.68,
+      "time_since_minutes": 107,
+      "time_since_hours": 1.78,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2472,8 +2543,8 @@
       "duration_minutes": 245,
       "duration_hours": 4.08,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 108,
-      "time_since_hours": 1.8,
+      "time_since_minutes": 114,
+      "time_since_hours": 1.9,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2548,8 +2619,8 @@
       "duration_minutes": 246,
       "duration_hours": 4.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 139,
-      "time_since_hours": 2.32,
+      "time_since_minutes": 145,
+      "time_since_hours": 2.42,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2624,8 +2695,8 @@
       "duration_minutes": 231,
       "duration_hours": 3.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 154,
-      "time_since_hours": 2.57,
+      "time_since_minutes": 159,
+      "time_since_hours": 2.65,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2710,8 +2781,8 @@
       "duration_minutes": 232,
       "duration_hours": 3.87,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 155,
-      "time_since_hours": 2.58,
+      "time_since_minutes": 160,
+      "time_since_hours": 2.67,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2798,8 +2869,8 @@
       "duration_minutes": 234,
       "duration_hours": 3.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 157,
-      "time_since_hours": 2.62,
+      "time_since_minutes": 163,
+      "time_since_hours": 2.72,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2896,8 +2967,8 @@
       "duration_minutes": 273,
       "duration_hours": 4.55,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 196,
-      "time_since_hours": 3.27,
+      "time_since_minutes": 202,
+      "time_since_hours": 3.37,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2971,8 +3042,8 @@
       "duration_minutes": 54,
       "duration_hours": 0.9,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 217,
-      "time_since_hours": 3.62,
+      "time_since_minutes": 223,
+      "time_since_hours": 3.72,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3047,8 +3118,8 @@
       "duration_minutes": 259,
       "duration_hours": 4.32,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 242,
-      "time_since_hours": 4.03,
+      "time_since_minutes": 247,
+      "time_since_hours": 4.12,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3133,8 +3204,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 244,
-      "time_since_hours": 4.07,
+      "time_since_minutes": 250,
+      "time_since_hours": 4.17,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3211,8 +3282,8 @@
       "duration_minutes": 263,
       "duration_hours": 4.38,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 246,
-      "time_since_hours": 4.1,
+      "time_since_minutes": 252,
+      "time_since_hours": 4.2,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3282,8 +3353,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 253,
-      "time_since_hours": 4.22,
+      "time_since_minutes": 259,
+      "time_since_hours": 4.32,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3358,8 +3429,8 @@
       "duration_minutes": 253,
       "duration_hours": 4.22,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 265,
-      "time_since_hours": 4.42,
+      "time_since_minutes": 271,
+      "time_since_hours": 4.52,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3434,8 +3505,8 @@
       "duration_minutes": 218,
       "duration_hours": 3.63,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 321,
-      "time_since_hours": 5.35,
+      "time_since_minutes": 327,
+      "time_since_hours": 5.45,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3530,8 +3601,8 @@
       "duration_minutes": 264,
       "duration_hours": 4.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 367,
-      "time_since_hours": 6.12,
+      "time_since_minutes": 372,
+      "time_since_hours": 6.2,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3610,8 +3681,8 @@
       "duration_minutes": 224,
       "duration_hours": 3.73,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 386,
-      "time_since_hours": 6.43,
+      "time_since_minutes": 392,
+      "time_since_hours": 6.53,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3706,8 +3777,8 @@
       "duration_minutes": 235,
       "duration_hours": 3.92,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 398,
-      "time_since_hours": 6.63,
+      "time_since_minutes": 404,
+      "time_since_hours": 6.73,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
