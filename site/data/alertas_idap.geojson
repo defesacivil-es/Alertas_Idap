@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-08T18:27:30.173834+00:00",
-  "total_alerts": 6,
+  "generated_at": "2026-12-08T18:32:32.226305+00:00",
+  "total_alerts": 7,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.674,
-                -20.196
-              ],
               [
                 -40.674,
                 -20.195
@@ -9367,6 +9363,10 @@
               [
                 -40.674,
                 -20.196
+              ],
+              [
+                -40.674,
+                -20.195
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.326,
-                -20.029
-              ],
-              [
                 -40.327,
                 -20.028
               ],
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.029
+              ],
+              [
+                -40.327,
+                -20.028
               ]
             ]
           ],
           [
             [
               [
-                -40.391,
-                -20.013
-              ],
-              [
                 -40.39,
                 -20.013
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.391,
+                -20.013
+              ],
+              [
+                -40.39,
                 -20.013
               ]
             ]
@@ -48358,6 +48358,99 @@
             [
               -41.724,
               -21.067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "202547/2026",
+        "entry_id": "202547/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-08T15:29:36-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-08T15:29:36-03:00",
+        "expires": "2026-12-08T16:30:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Guacui na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Guacui na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+        "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Guaçuí/ES",
+        "polygon_raw": "-20.75,-41.673 -20.781,-41.694 -20.795,-41.7 -20.8,-41.692 -20.799,-41.648 -20.78,-41.649 -20.75,-41.673",
+        "polygon_points": 7,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3202306",
+        "municipio_nome": "Guaçuí",
+        "municipio_slug": "guacui",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3202306",
+            "municipio_nome": "Guaçuí",
+            "municipio_slug": "guacui",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "08/12/2026 15:29",
+        "onset_label": "08/12/2026 15:29",
+        "expires_label": "08/12/2026 16:30"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.649,
+              -20.78
+            ],
+            [
+              -41.648,
+              -20.799
+            ],
+            [
+              -41.692,
+              -20.8
+            ],
+            [
+              -41.7,
+              -20.795
+            ],
+            [
+              -41.694,
+              -20.781
+            ],
+            [
+              -41.673,
+              -20.75
+            ],
+            [
+              -41.649,
+              -20.78
             ]
           ]
         ]

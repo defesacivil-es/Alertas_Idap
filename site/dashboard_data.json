@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:27:33.825735-03:00",
+  "generated_at": "2026-12-08T15:32:36.715161-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 5,
-    "ultimas24h": 5,
+    "vigentes": 6,
+    "ultimas24h": 6,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 0,
-    "alertasSeverosExtremos": 0,
+    "alertasSeveros": 1,
+    "alertasSeverosExtremos": 1,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 9,
     "municipiosComAlertas": 9
   },
   "latest_alerts": [
+    {
+      "time": "15:29",
+      "date": "08/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Guaçuí",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Guacui na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "202547/2026",
+      "entry_id": "202547/2026",
+      "sent": "2026-12-08T15:29:36-03:00",
+      "onset": "2026-12-08T15:29:36-03:00",
+      "expires": "2026-12-08T16:30:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3202306",
+      "municipio_nome": "Guaçuí",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3202306"
+      ],
+      "affected_municipio_names": [
+        "Guaçuí"
+      ]
+    },
     {
       "time": "15:16",
       "date": "08/12/2026",
@@ -1274,34 +1313,38 @@
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 5
+      "count": 6
     }
   ],
   "level_distribution": [
     {
       "label": "Médio",
       "count": 5
+    },
+    {
+      "label": "Severo",
+      "count": 1
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 5
+      "count": 6
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 5
+      "count": 6
     }
   ],
   "municipio_distribution": [
     {
-      "municipio": "São José do Calçado",
-      "count": 1
+      "municipio": "Guaçuí",
+      "count": 2
     },
     {
-      "municipio": "Guaçuí",
+      "municipio": "São José do Calçado",
       "count": 1
     },
     {
@@ -1336,19 +1379,23 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 5
+      "count": 6
     }
   ],
   "category_distribution": [
     {
       "label": "Met",
-      "count": 5
+      "count": 6
     }
   ],
   "duration_distribution": [
     {
       "label": "2h a 6h",
       "count": 5
+    },
+    {
+      "label": "Até 2h",
+      "count": 1
     }
   ],
   "time_since_distribution": [
@@ -1358,16 +1405,87 @@
     },
     {
       "label": "Até 1h",
-      "count": 1
+      "count": 2
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 5
+      "count": 6
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "202547/2026",
+      "entry_id": "202547/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-08T15:29:36-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Likely",
+      "onset": "2026-12-08T15:29:36-03:00",
+      "expires": "2026-12-08T16:30:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Guacui na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Guacui na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Guaçuí/ES",
+      "polygon_raw": "-20.75,-41.673 -20.781,-41.694 -20.795,-41.7 -20.8,-41.692 -20.799,-41.648 -20.78,-41.649 -20.75,-41.673",
+      "polygon_points": 7,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.649 -20.78, -41.648 -20.799, -41.692 -20.8, -41.7 -20.795, -41.694 -20.781, -41.673 -20.75, -41.649 -20.78))",
+      "municipio_id": "3202306",
+      "municipio_nome": "Guaçuí",
+      "municipio_slug": "guacui",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Guaçuí",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "08/12/2026",
+      "time": "15:29",
+      "sent_br": "2026-12-08T15:29:36-03:00",
+      "onset_br": "2026-12-08T15:29:36-03:00",
+      "expires_br": "2026-12-08T16:30:00-03:00",
+      "duration_minutes": 60,
+      "duration_hours": 1.0,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 3,
+      "time_since_hours": 0.05,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3202306"
+      ],
+      "affected_municipio_names": [
+        "Guaçuí"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "202544/2026",
       "entry_id": "202544/2026",
@@ -1432,8 +1550,8 @@
       "duration_minutes": 253,
       "duration_hours": 4.22,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 10,
-      "time_since_hours": 0.17,
+      "time_since_minutes": 15,
+      "time_since_hours": 0.25,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1508,8 +1626,8 @@
       "duration_minutes": 218,
       "duration_hours": 3.63,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 66,
-      "time_since_hours": 1.1,
+      "time_since_minutes": 71,
+      "time_since_hours": 1.18,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1604,8 +1722,8 @@
       "duration_minutes": 264,
       "duration_hours": 4.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 111,
-      "time_since_hours": 1.85,
+      "time_since_minutes": 116,
+      "time_since_hours": 1.93,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1684,8 +1802,8 @@
       "duration_minutes": 224,
       "duration_hours": 3.73,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 131,
-      "time_since_hours": 2.18,
+      "time_since_minutes": 136,
+      "time_since_hours": 2.27,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1780,8 +1898,8 @@
       "duration_minutes": 235,
       "duration_hours": 3.92,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 143,
-      "time_since_hours": 2.38,
+      "time_since_minutes": 148,
+      "time_since_hours": 2.47,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
