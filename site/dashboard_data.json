@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:42:32.506965-03:00",
+  "generated_at": "2026-12-08T18:48:31.506328-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 14,
-    "ultimas24h": 20,
+    "vigentes": 15,
+    "ultimas24h": 21,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 2,
-    "alertasSeverosExtremos": 2,
+    "alertasSeveros": 3,
+    "alertasSeverosExtremos": 3,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 27,
     "municipiosComAlertas": 27
   },
   "latest_alerts": [
+    {
+      "time": "18:45",
+      "date": "08/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Ecoporanga",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS e VENTO em Assentamento Miragem, Ecopo na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "202601/2026",
+      "entry_id": "202601/2026",
+      "sent": "2026-12-08T18:45:00-03:00",
+      "onset": "2026-12-08T18:45:00-03:00",
+      "expires": "2026-12-08T20:00:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3202108",
+      "municipio_nome": "Ecoporanga",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202108",
+          "municipio_nome": "Ecoporanga",
+          "municipio_slug": "ecoporanga",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3202108"
+      ],
+      "affected_municipio_names": [
+        "Ecoporanga"
+      ]
+    },
     {
       "time": "18:38",
       "date": "08/12/2026",
@@ -1408,68 +1447,13 @@
         "Alto Rio Novo",
         "Mantenópolis"
       ]
-    },
-    {
-      "time": "16:26",
-      "date": "08/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "Castelo",
-      "uf": "ES",
-      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO em Castelo, Muniz Freire e Jeronimo Monteiro nas proximas 04 horas. Fique atento. Emergencia ligue 193.",
-      "status": "vigente",
-      "identifier": "202563/2026",
-      "entry_id": "202563/2026",
-      "sent": "2026-12-08T16:26:18-03:00",
-      "onset": "2026-12-08T16:26:18-03:00",
-      "expires": "2026-12-08T21:00:00-03:00",
-      "category": "Met",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3201407",
-      "municipio_nome": "Castelo",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201407",
-          "municipio_nome": "Castelo",
-          "municipio_slug": "castelo",
-          "intersection_area_m2": null
-        },
-        {
-          "municipio_id": "3203106",
-          "municipio_nome": "Jerônimo Monteiro",
-          "municipio_slug": "jeronimo-monteiro",
-          "intersection_area_m2": null
-        },
-        {
-          "municipio_id": "3203700",
-          "municipio_nome": "Muniz Freire",
-          "municipio_slug": "muniz-freire",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3201407",
-        "3203106",
-        "3203700"
-      ],
-      "affected_municipio_names": [
-        "Castelo",
-        "Jerônimo Monteiro",
-        "Muniz Freire"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 20
+      "count": 21
     }
   ],
   "level_distribution": [
@@ -1479,22 +1463,26 @@
     },
     {
       "label": "Severo",
-      "count": 2
+      "count": 3
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 20
+      "count": 21
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 20
+      "count": 21
     }
   ],
   "municipio_distribution": [
+    {
+      "municipio": "Ecoporanga",
+      "count": 2
+    },
     {
       "municipio": "Muniz Freire",
       "count": 2
@@ -1509,10 +1497,6 @@
     },
     {
       "municipio": "Domingos Martins",
-      "count": 1
-    },
-    {
-      "municipio": "Ecoporanga",
       "count": 1
     },
     {
@@ -1607,7 +1591,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 14
+      "count": 15
     },
     {
       "label": "expirado",
@@ -1617,7 +1601,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 20
+      "count": 21
     }
   ],
   "duration_distribution": [
@@ -1627,7 +1611,7 @@
     },
     {
       "label": "Até 2h",
-      "count": 2
+      "count": 3
     }
   ],
   "time_since_distribution": [
@@ -1636,21 +1620,92 @@
       "count": 9
     },
     {
-      "label": "1h a 3h",
+      "label": "Até 1h",
       "count": 6
     },
     {
-      "label": "Até 1h",
-      "count": 5
+      "label": "1h a 3h",
+      "count": 6
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 20
+      "count": 21
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "202601/2026",
+      "entry_id": "202601/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-08T18:45:00-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Likely",
+      "onset": "2026-12-08T18:45:00-03:00",
+      "expires": "2026-12-08T20:00:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS e VENTO em Assentamento Miragem, Ecopo na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Assentamento Mirangem, Ecoporanga na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Ecoporanga/ES",
+      "polygon_raw": "-18.429,-40.815 -18.438,-40.758 -18.412,-40.754 -18.405,-40.808 -18.429,-40.815",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-40.808 -18.405, -40.754 -18.412, -40.758 -18.438, -40.815 -18.429, -40.808 -18.405))",
+      "municipio_id": "3202108",
+      "municipio_nome": "Ecoporanga",
+      "municipio_slug": "ecoporanga",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202108",
+          "municipio_nome": "Ecoporanga",
+          "municipio_slug": "ecoporanga",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Ecoporanga",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "08/12/2026",
+      "time": "18:45",
+      "sent_br": "2026-12-08T18:45:00-03:00",
+      "onset_br": "2026-12-08T18:45:00-03:00",
+      "expires_br": "2026-12-08T20:00:00-03:00",
+      "duration_minutes": 75,
+      "duration_hours": 1.25,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 3,
+      "time_since_hours": 0.05,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3202108"
+      ],
+      "affected_municipio_names": [
+        "Ecoporanga"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "202599/2026",
       "entry_id": "202599/2026",
@@ -1715,8 +1770,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 4,
-      "time_since_hours": 0.07,
+      "time_since_minutes": 10,
+      "time_since_hours": 0.17,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1791,8 +1846,8 @@
       "duration_minutes": 240,
       "duration_hours": 4.0,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 13,
-      "time_since_hours": 0.22,
+      "time_since_minutes": 19,
+      "time_since_hours": 0.32,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1867,8 +1922,8 @@
       "duration_minutes": 222,
       "duration_hours": 3.7,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 24,
-      "time_since_hours": 0.4,
+      "time_since_minutes": 30,
+      "time_since_hours": 0.5,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1943,8 +1998,8 @@
       "duration_minutes": 238,
       "duration_hours": 3.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 41,
-      "time_since_hours": 0.68,
+      "time_since_minutes": 47,
+      "time_since_hours": 0.78,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2019,8 +2074,8 @@
       "duration_minutes": 245,
       "duration_hours": 4.08,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 48,
-      "time_since_hours": 0.8,
+      "time_since_minutes": 54,
+      "time_since_hours": 0.9,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2095,8 +2150,8 @@
       "duration_minutes": 246,
       "duration_hours": 4.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 79,
-      "time_since_hours": 1.32,
+      "time_since_minutes": 85,
+      "time_since_hours": 1.42,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2171,8 +2226,8 @@
       "duration_minutes": 231,
       "duration_hours": 3.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 93,
-      "time_since_hours": 1.55,
+      "time_since_minutes": 99,
+      "time_since_hours": 1.65,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2257,8 +2312,8 @@
       "duration_minutes": 232,
       "duration_hours": 3.87,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 94,
-      "time_since_hours": 1.57,
+      "time_since_minutes": 100,
+      "time_since_hours": 1.67,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2345,8 +2400,8 @@
       "duration_minutes": 234,
       "duration_hours": 3.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 97,
-      "time_since_hours": 1.62,
+      "time_since_minutes": 103,
+      "time_since_hours": 1.72,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2443,8 +2498,8 @@
       "duration_minutes": 273,
       "duration_hours": 4.55,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 136,
-      "time_since_hours": 2.27,
+      "time_since_minutes": 142,
+      "time_since_hours": 2.37,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2518,8 +2573,8 @@
       "duration_minutes": 54,
       "duration_hours": 0.9,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 157,
-      "time_since_hours": 2.62,
+      "time_since_minutes": 163,
+      "time_since_hours": 2.72,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2594,8 +2649,8 @@
       "duration_minutes": 259,
       "duration_hours": 4.32,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 181,
-      "time_since_hours": 3.02,
+      "time_since_minutes": 187,
+      "time_since_hours": 3.12,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2680,8 +2735,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 184,
-      "time_since_hours": 3.07,
+      "time_since_minutes": 190,
+      "time_since_hours": 3.17,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2758,8 +2813,8 @@
       "duration_minutes": 263,
       "duration_hours": 4.38,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 186,
-      "time_since_hours": 3.1,
+      "time_since_minutes": 192,
+      "time_since_hours": 3.2,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2829,8 +2884,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 192,
-      "time_since_hours": 3.2,
+      "time_since_minutes": 198,
+      "time_since_hours": 3.3,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2905,8 +2960,8 @@
       "duration_minutes": 253,
       "duration_hours": 4.22,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 205,
-      "time_since_hours": 3.42,
+      "time_since_minutes": 211,
+      "time_since_hours": 3.52,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2981,8 +3036,8 @@
       "duration_minutes": 218,
       "duration_hours": 3.63,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 261,
-      "time_since_hours": 4.35,
+      "time_since_minutes": 267,
+      "time_since_hours": 4.45,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3077,8 +3132,8 @@
       "duration_minutes": 264,
       "duration_hours": 4.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 306,
-      "time_since_hours": 5.1,
+      "time_since_minutes": 312,
+      "time_since_hours": 5.2,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3157,8 +3212,8 @@
       "duration_minutes": 224,
       "duration_hours": 3.73,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 326,
-      "time_since_hours": 5.43,
+      "time_since_minutes": 332,
+      "time_since_hours": 5.53,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3253,8 +3308,8 @@
       "duration_minutes": 235,
       "duration_hours": 3.92,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 338,
-      "time_since_hours": 5.63,
+      "time_since_minutes": 344,
+      "time_since_hours": 5.73,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
