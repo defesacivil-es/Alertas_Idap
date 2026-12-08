@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-08T19:02:25.837252+00:00",
-  "total_alerts": 10,
+  "generated_at": "2026-12-08T19:08:16.677298+00:00",
+  "total_alerts": 11,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.679,
-                -20.192
-              ],
               [
                 -40.68,
                 -20.192
@@ -9367,6 +9363,10 @@
               [
                 -40.679,
                 -20.192
+              ],
+              [
+                -40.68,
+                -20.192
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.327,
-                -20.028
-              ],
-              [
                 -40.326,
                 -20.028
               ],
@@ -9405,6 +9401,10 @@
               [
                 -40.327,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.028
               ]
             ]
           ],
@@ -9412,10 +9412,6 @@
             [
               [
                 -40.391,
-                -20.014
-              ],
-              [
-                -40.391,
                 -20.013
               ],
               [
@@ -9429,6 +9425,10 @@
               [
                 -40.391,
                 -20.014
+              ],
+              [
+                -40.391,
+                -20.013
               ]
             ]
           ]
@@ -68741,6 +68741,91 @@
             [
               -41.624,
               -20.564
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "202558/2026",
+        "entry_id": "202558/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-08T16:05:03-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-08T16:05:03-03:00",
+        "expires": "2026-12-08T17:00:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Ararai, Alegre na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Ararai, Alegre na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+        "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Alegre/ES, Muniz Freire/ES",
+        "polygon_raw": "-20.574,-41.565 -20.602,-41.584 -20.62,-41.542 -20.587,-41.515 -20.574,-41.565",
+        "polygon_points": 5,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3203700",
+        "municipio_nome": "Muniz Freire",
+        "municipio_slug": "muniz-freire",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3203700",
+            "municipio_nome": "Muniz Freire",
+            "municipio_slug": "muniz-freire",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "08/12/2026 16:05",
+        "onset_label": "08/12/2026 16:05",
+        "expires_label": "08/12/2026 17:00"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.515,
+              -20.587
+            ],
+            [
+              -41.542,
+              -20.62
+            ],
+            [
+              -41.584,
+              -20.602
+            ],
+            [
+              -41.565,
+              -20.574
+            ],
+            [
+              -41.515,
+              -20.587
             ]
           ]
         ]

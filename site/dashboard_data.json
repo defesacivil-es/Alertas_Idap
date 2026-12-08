@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:02:28.898446-03:00",
+  "generated_at": "2026-12-08T16:08:20.896750-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 9,
-    "ultimas24h": 9,
+    "vigentes": 10,
+    "ultimas24h": 10,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 1,
-    "alertasSeverosExtremos": 1,
+    "alertasSeveros": 2,
+    "alertasSeverosExtremos": 2,
     "estadosComAlerta": 1,
-    "municipiosOuAreasComAlerta": 13,
-    "municipiosComAlertas": 13
+    "municipiosOuAreasComAlerta": 14,
+    "municipiosComAlertas": 14
   },
   "latest_alerts": [
+    {
+      "time": "16:05",
+      "date": "08/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Muniz Freire",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Ararai, Alegre na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "202558/2026",
+      "entry_id": "202558/2026",
+      "sent": "2026-12-08T16:05:03-03:00",
+      "onset": "2026-12-08T16:05:03-03:00",
+      "expires": "2026-12-08T17:00:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3203700",
+      "municipio_nome": "Muniz Freire",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3203700"
+      ],
+      "affected_municipio_names": [
+        "Muniz Freire"
+      ]
+    },
     {
       "time": "15:40",
       "date": "08/12/2026",
@@ -1438,7 +1477,7 @@
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 9
+      "count": 10
     }
   ],
   "level_distribution": [
@@ -1448,25 +1487,29 @@
     },
     {
       "label": "Severo",
-      "count": 1
+      "count": 2
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 9
+      "count": 10
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 9
+      "count": 10
     }
   ],
   "municipio_distribution": [
     {
       "municipio": "Guaçuí",
       "count": 2
+    },
+    {
+      "municipio": "Muniz Freire",
+      "count": 1
     },
     {
       "municipio": "Alegre",
@@ -1520,13 +1563,13 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 9
+      "count": 10
     }
   ],
   "category_distribution": [
     {
       "label": "Met",
-      "count": 9
+      "count": 10
     }
   ],
   "duration_distribution": [
@@ -1536,26 +1579,101 @@
     },
     {
       "label": "Até 2h",
-      "count": 1
+      "count": 2
     }
   ],
   "time_since_distribution": [
     {
       "label": "Até 1h",
-      "count": 5
+      "count": 6
     },
     {
       "label": "1h a 3h",
-      "count": 4
+      "count": 3
+    },
+    {
+      "label": "3h a 6h",
+      "count": 1
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 9
+      "count": 10
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "202558/2026",
+      "entry_id": "202558/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-08T16:05:03-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Likely",
+      "onset": "2026-12-08T16:05:03-03:00",
+      "expires": "2026-12-08T17:00:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Ararai, Alegre na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA INTENSA, RAIOS, VENTO e GRANIZO em Ararai, Alegre na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Alegre/ES, Muniz Freire/ES",
+      "polygon_raw": "-20.574,-41.565 -20.602,-41.584 -20.62,-41.542 -20.587,-41.515 -20.574,-41.565",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.515 -20.587, -41.542 -20.62, -41.584 -20.602, -41.565 -20.574, -41.515 -20.587))",
+      "municipio_id": "3203700",
+      "municipio_nome": "Muniz Freire",
+      "municipio_slug": "muniz-freire",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Muniz Freire",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "08/12/2026",
+      "time": "16:05",
+      "sent_br": "2026-12-08T16:05:03-03:00",
+      "onset_br": "2026-12-08T16:05:03-03:00",
+      "expires_br": "2026-12-08T17:00:00-03:00",
+      "duration_minutes": 54,
+      "duration_hours": 0.9,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 3,
+      "time_since_hours": 0.05,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3203700"
+      ],
+      "affected_municipio_names": [
+        "Muniz Freire"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "202552/2026",
       "entry_id": "202552/2026",
@@ -1620,8 +1738,8 @@
       "duration_minutes": 259,
       "duration_hours": 4.32,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 21,
-      "time_since_hours": 0.35,
+      "time_since_minutes": 27,
+      "time_since_hours": 0.45,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1706,8 +1824,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 24,
-      "time_since_hours": 0.4,
+      "time_since_minutes": 30,
+      "time_since_hours": 0.5,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1784,8 +1902,8 @@
       "duration_minutes": 263,
       "duration_hours": 4.38,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 26,
-      "time_since_hours": 0.43,
+      "time_since_minutes": 31,
+      "time_since_hours": 0.52,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1855,8 +1973,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 32,
-      "time_since_hours": 0.53,
+      "time_since_minutes": 38,
+      "time_since_hours": 0.63,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1931,8 +2049,8 @@
       "duration_minutes": 253,
       "duration_hours": 4.22,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 45,
-      "time_since_hours": 0.75,
+      "time_since_minutes": 51,
+      "time_since_hours": 0.85,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2007,8 +2125,8 @@
       "duration_minutes": 218,
       "duration_hours": 3.63,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 100,
-      "time_since_hours": 1.67,
+      "time_since_minutes": 106,
+      "time_since_hours": 1.77,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2103,8 +2221,8 @@
       "duration_minutes": 264,
       "duration_hours": 4.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 146,
-      "time_since_hours": 2.43,
+      "time_since_minutes": 152,
+      "time_since_hours": 2.53,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2183,8 +2301,8 @@
       "duration_minutes": 224,
       "duration_hours": 3.73,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 166,
-      "time_since_hours": 2.77,
+      "time_since_minutes": 172,
+      "time_since_hours": 2.87,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2279,9 +2397,9 @@
       "duration_minutes": 235,
       "duration_hours": 3.92,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 178,
-      "time_since_hours": 2.97,
-      "time_since_bucket": "1h a 3h",
+      "time_since_minutes": 184,
+      "time_since_hours": 3.07,
+      "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
         "3202207",
