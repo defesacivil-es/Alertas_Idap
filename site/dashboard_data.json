@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:18:40.464841-03:00",
+  "generated_at": "2026-12-08T17:22:39.967305-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1617,7 +1617,7 @@
   "time_since_distribution": [
     {
       "label": "1h a 3h",
-      "count": 7
+      "count": 6
     },
     {
       "label": "Até 1h",
@@ -1625,7 +1625,7 @@
     },
     {
       "label": "3h a 6h",
-      "count": 3
+      "count": 4
     }
   ],
   "channel_distribution": [
@@ -1699,8 +1699,8 @@
       "duration_minutes": 231,
       "duration_hours": 3.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 9,
-      "time_since_hours": 0.15,
+      "time_since_minutes": 13,
+      "time_since_hours": 0.22,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1785,8 +1785,8 @@
       "duration_minutes": 232,
       "duration_hours": 3.87,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 10,
-      "time_since_hours": 0.17,
+      "time_since_minutes": 14,
+      "time_since_hours": 0.23,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1873,8 +1873,8 @@
       "duration_minutes": 234,
       "duration_hours": 3.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 13,
-      "time_since_hours": 0.22,
+      "time_since_minutes": 17,
+      "time_since_hours": 0.28,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1971,8 +1971,8 @@
       "duration_minutes": 273,
       "duration_hours": 4.55,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 52,
-      "time_since_hours": 0.87,
+      "time_since_minutes": 56,
+      "time_since_hours": 0.93,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2046,8 +2046,8 @@
       "duration_minutes": 54,
       "duration_hours": 0.9,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 73,
-      "time_since_hours": 1.22,
+      "time_since_minutes": 77,
+      "time_since_hours": 1.28,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2122,8 +2122,8 @@
       "duration_minutes": 259,
       "duration_hours": 4.32,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 98,
-      "time_since_hours": 1.63,
+      "time_since_minutes": 102,
+      "time_since_hours": 1.7,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2208,8 +2208,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 100,
-      "time_since_hours": 1.67,
+      "time_since_minutes": 104,
+      "time_since_hours": 1.73,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2286,8 +2286,8 @@
       "duration_minutes": 263,
       "duration_hours": 4.38,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 102,
-      "time_since_hours": 1.7,
+      "time_since_minutes": 106,
+      "time_since_hours": 1.77,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2357,8 +2357,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 109,
-      "time_since_hours": 1.82,
+      "time_since_minutes": 113,
+      "time_since_hours": 1.88,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2433,8 +2433,8 @@
       "duration_minutes": 253,
       "duration_hours": 4.22,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 121,
-      "time_since_hours": 2.02,
+      "time_since_minutes": 125,
+      "time_since_hours": 2.08,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2509,9 +2509,9 @@
       "duration_minutes": 218,
       "duration_hours": 3.63,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 177,
-      "time_since_hours": 2.95,
-      "time_since_bucket": "1h a 3h",
+      "time_since_minutes": 181,
+      "time_since_hours": 3.02,
+      "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
         "3202306"
@@ -2605,8 +2605,8 @@
       "duration_minutes": 264,
       "duration_hours": 4.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 222,
-      "time_since_hours": 3.7,
+      "time_since_minutes": 226,
+      "time_since_hours": 3.77,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2685,8 +2685,8 @@
       "duration_minutes": 224,
       "duration_hours": 3.73,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 242,
-      "time_since_hours": 4.03,
+      "time_since_minutes": 246,
+      "time_since_hours": 4.1,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2781,8 +2781,8 @@
       "duration_minutes": 235,
       "duration_hours": 3.92,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 254,
-      "time_since_hours": 4.23,
+      "time_since_minutes": 258,
+      "time_since_hours": 4.3,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
