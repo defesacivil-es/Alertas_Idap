@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:02:27.554141-03:00",
+  "generated_at": "2026-12-08T21:07:45.159281-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 10,
-    "ultimas24h": 28,
+    "vigentes": 11,
+    "ultimas24h": 29,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 7,
-    "alertasSeverosExtremos": 7,
+    "alertasSeveros": 8,
+    "alertasSeverosExtremos": 8,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 38,
     "municipiosComAlertas": 38
   },
   "latest_alerts": [
+    {
+      "time": "21:00",
+      "date": "08/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Nova Venécia",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em CEDROLANDIA e GUARAREMA na proxima hora. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "202629/2026",
+      "entry_id": "202629/2026",
+      "sent": "2026-12-08T21:00:02-03:00",
+      "onset": "2026-12-08T21:00:02-03:00",
+      "expires": "2026-12-08T22:00:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3203908",
+      "municipio_nome": "Nova Venécia",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203908",
+          "municipio_nome": "Nova Venécia",
+          "municipio_slug": "nova-venecia",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3203908"
+      ],
+      "affected_municipio_names": [
+        "Nova Venécia"
+      ]
+    },
     {
       "time": "20:49",
       "date": "08/12/2026",
@@ -1472,52 +1511,13 @@
       "affected_municipio_names": [
         "Água Doce do Norte"
       ]
-    },
-    {
-      "time": "18:29",
-      "date": "08/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "Domingos Martins",
-      "uf": "ES",
-      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO em Domingos Martins nas proximas 04 horas. Fique atento. Emergencia ligue 193.",
-      "status": "vigente",
-      "identifier": "202597/2026",
-      "entry_id": "202597/2026",
-      "sent": "2026-12-08T18:29:25-03:00",
-      "onset": "2026-12-08T18:29:25-03:00",
-      "expires": "2026-12-08T22:30:00-03:00",
-      "category": "Met",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "certainty": "Possible",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3201902",
-      "municipio_nome": "Domingos Martins",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201902",
-          "municipio_nome": "Domingos Martins",
-          "municipio_slug": "domingos-martins",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3201902"
-      ],
-      "affected_municipio_names": [
-        "Domingos Martins"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 28
+      "count": 29
     }
   ],
   "level_distribution": [
@@ -1527,19 +1527,19 @@
     },
     {
       "label": "Severo",
-      "count": 7
+      "count": 8
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 28
+      "count": 29
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 28
+      "count": 29
     }
   ],
   "municipio_distribution": [
@@ -1550,6 +1550,10 @@
     {
       "municipio": "Guaçuí",
       "count": 3
+    },
+    {
+      "municipio": "Nova Venécia",
+      "count": 2
     },
     {
       "municipio": "Pancas",
@@ -1573,10 +1577,6 @@
     },
     {
       "municipio": "Águia Branca",
-      "count": 1
-    },
-    {
-      "municipio": "Nova Venécia",
       "count": 1
     },
     {
@@ -1699,7 +1699,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 10
+      "count": 11
     },
     {
       "label": "expirado",
@@ -1709,7 +1709,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 28
+      "count": 29
     }
   ],
   "duration_distribution": [
@@ -1719,7 +1719,7 @@
     },
     {
       "label": "Até 2h",
-      "count": 7
+      "count": 8
     }
   ],
   "time_since_distribution": [
@@ -1732,21 +1732,92 @@
       "count": 8
     },
     {
-      "label": "6h a 12h",
+      "label": "Até 1h",
       "count": 4
     },
     {
-      "label": "Até 1h",
-      "count": 3
+      "label": "6h a 12h",
+      "count": 4
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 28
+      "count": 29
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "202629/2026",
+      "entry_id": "202629/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-08T21:00:02-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-08T21:00:02-03:00",
+      "expires": "2026-12-08T22:00:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em CEDROLANDIA e GUARAREMA na proxima hora. Fique atento. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL em CEDROLANDIA e GUARAREMA na proxima hora. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Nova Venécia/ES",
+      "polygon_raw": "-18.798,-40.691 -18.822,-40.72 -18.833,-40.725 -18.849,-40.709 -18.839,-40.683 -18.824,-40.661 -18.803,-40.655 -18.798,-40.691",
+      "polygon_points": 8,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-40.655 -18.803, -40.661 -18.824, -40.683 -18.839, -40.709 -18.849, -40.725 -18.833, -40.72 -18.822, -40.691 -18.798, -40.655 -18.803))",
+      "municipio_id": "3203908",
+      "municipio_nome": "Nova Venécia",
+      "municipio_slug": "nova-venecia",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203908",
+          "municipio_nome": "Nova Venécia",
+          "municipio_slug": "nova-venecia",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Nova Venécia",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "08/12/2026",
+      "time": "21:00",
+      "sent_br": "2026-12-08T21:00:02-03:00",
+      "onset_br": "2026-12-08T21:00:02-03:00",
+      "expires_br": "2026-12-08T22:00:00-03:00",
+      "duration_minutes": 59,
+      "duration_hours": 0.98,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 7,
+      "time_since_hours": 0.12,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3203908"
+      ],
+      "affected_municipio_names": [
+        "Nova Venécia"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "202627/2026",
       "entry_id": "202627/2026",
@@ -1821,8 +1892,8 @@
       "duration_minutes": 255,
       "duration_hours": 4.25,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 13,
-      "time_since_hours": 0.22,
+      "time_since_minutes": 18,
+      "time_since_hours": 0.3,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1909,8 +1980,8 @@
       "duration_minutes": 258,
       "duration_hours": 4.3,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 20,
-      "time_since_hours": 0.33,
+      "time_since_minutes": 26,
+      "time_since_hours": 0.43,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1987,8 +2058,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 38,
-      "time_since_hours": 0.63,
+      "time_since_minutes": 43,
+      "time_since_hours": 0.72,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2058,8 +2129,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 77,
-      "time_since_hours": 1.28,
+      "time_since_minutes": 82,
+      "time_since_hours": 1.37,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2129,8 +2200,8 @@
       "duration_minutes": 61,
       "duration_hours": 1.02,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 84,
-      "time_since_hours": 1.4,
+      "time_since_minutes": 89,
+      "time_since_hours": 1.48,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2200,8 +2271,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 107,
-      "time_since_hours": 1.78,
+      "time_since_minutes": 113,
+      "time_since_hours": 1.88,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2356,8 +2427,8 @@
       "duration_minutes": 350,
       "duration_hours": 5.83,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 113,
-      "time_since_hours": 1.88,
+      "time_since_minutes": 118,
+      "time_since_hours": 1.97,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2443,8 +2514,8 @@
       "duration_minutes": 75,
       "duration_hours": 1.25,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 137,
-      "time_since_hours": 2.28,
+      "time_since_minutes": 142,
+      "time_since_hours": 2.37,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2519,8 +2590,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 144,
-      "time_since_hours": 2.4,
+      "time_since_minutes": 149,
+      "time_since_hours": 2.48,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2595,8 +2666,8 @@
       "duration_minutes": 240,
       "duration_hours": 4.0,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 153,
-      "time_since_hours": 2.55,
+      "time_since_minutes": 158,
+      "time_since_hours": 2.63,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2671,8 +2742,8 @@
       "duration_minutes": 222,
       "duration_hours": 3.7,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 164,
-      "time_since_hours": 2.73,
+      "time_since_minutes": 169,
+      "time_since_hours": 2.82,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2747,8 +2818,8 @@
       "duration_minutes": 238,
       "duration_hours": 3.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 181,
-      "time_since_hours": 3.02,
+      "time_since_minutes": 186,
+      "time_since_hours": 3.1,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2823,8 +2894,8 @@
       "duration_minutes": 245,
       "duration_hours": 4.08,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 188,
-      "time_since_hours": 3.13,
+      "time_since_minutes": 193,
+      "time_since_hours": 3.22,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2899,8 +2970,8 @@
       "duration_minutes": 246,
       "duration_hours": 4.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 219,
-      "time_since_hours": 3.65,
+      "time_since_minutes": 224,
+      "time_since_hours": 3.73,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2975,8 +3046,8 @@
       "duration_minutes": 231,
       "duration_hours": 3.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 233,
-      "time_since_hours": 3.88,
+      "time_since_minutes": 239,
+      "time_since_hours": 3.98,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3061,8 +3132,8 @@
       "duration_minutes": 232,
       "duration_hours": 3.87,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 234,
-      "time_since_hours": 3.9,
+      "time_since_minutes": 239,
+      "time_since_hours": 3.98,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3149,8 +3220,8 @@
       "duration_minutes": 234,
       "duration_hours": 3.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 237,
-      "time_since_hours": 3.95,
+      "time_since_minutes": 242,
+      "time_since_hours": 4.03,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3247,8 +3318,8 @@
       "duration_minutes": 273,
       "duration_hours": 4.55,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 276,
-      "time_since_hours": 4.6,
+      "time_since_minutes": 281,
+      "time_since_hours": 4.68,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3322,8 +3393,8 @@
       "duration_minutes": 54,
       "duration_hours": 0.9,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 297,
-      "time_since_hours": 4.95,
+      "time_since_minutes": 302,
+      "time_since_hours": 5.03,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3398,8 +3469,8 @@
       "duration_minutes": 259,
       "duration_hours": 4.32,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 321,
-      "time_since_hours": 5.35,
+      "time_since_minutes": 327,
+      "time_since_hours": 5.45,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3484,8 +3555,8 @@
       "duration_minutes": 261,
       "duration_hours": 4.35,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 324,
-      "time_since_hours": 5.4,
+      "time_since_minutes": 329,
+      "time_since_hours": 5.48,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3562,8 +3633,8 @@
       "duration_minutes": 263,
       "duration_hours": 4.38,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 326,
-      "time_since_hours": 5.43,
+      "time_since_minutes": 331,
+      "time_since_hours": 5.52,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3633,8 +3704,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 332,
-      "time_since_hours": 5.53,
+      "time_since_minutes": 338,
+      "time_since_hours": 5.63,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3709,8 +3780,8 @@
       "duration_minutes": 253,
       "duration_hours": 4.22,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 345,
-      "time_since_hours": 5.75,
+      "time_since_minutes": 350,
+      "time_since_hours": 5.83,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3785,8 +3856,8 @@
       "duration_minutes": 218,
       "duration_hours": 3.63,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 400,
-      "time_since_hours": 6.67,
+      "time_since_minutes": 406,
+      "time_since_hours": 6.77,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3881,8 +3952,8 @@
       "duration_minutes": 264,
       "duration_hours": 4.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 446,
-      "time_since_hours": 7.43,
+      "time_since_minutes": 452,
+      "time_since_hours": 7.53,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3961,8 +4032,8 @@
       "duration_minutes": 224,
       "duration_hours": 3.73,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 466,
-      "time_since_hours": 7.77,
+      "time_since_minutes": 471,
+      "time_since_hours": 7.85,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -4057,8 +4128,8 @@
       "duration_minutes": 235,
       "duration_hours": 3.92,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 478,
-      "time_since_hours": 7.97,
+      "time_since_minutes": 483,
+      "time_since_hours": 8.05,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
