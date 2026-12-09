@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-09T00:07:40.207517+00:00",
-  "total_alerts": 12,
+  "generated_at": "2026-12-09T00:12:09.688487+00:00",
+  "total_alerts": 13,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.724,
-                -20.184
-              ],
               [
                 -40.725,
                 -20.184
@@ -9367,6 +9363,10 @@
               [
                 -40.724,
                 -20.184
+              ],
+              [
+                -40.725,
+                -20.184
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
           [
             [
               [
-                -40.391,
-                -20.013
-              ],
-              [
                 -40.39,
                 -20.013
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.391,
+                -20.013
+              ],
+              [
+                -40.39,
                 -20.013
               ]
             ]
@@ -86447,6 +86447,95 @@
             [
               -40.655,
               -18.803
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "202631/2026",
+        "entry_id": "202631/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-08T21:04:48-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-08T21:04:48-03:00",
+        "expires": "2026-12-08T22:00:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL no distrito de AGUA LIMPA na proxima hora. Fique atento. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO PONTUAL no distrito de AGUA LIMPA na proxima hora. Fique atento. Emergencia ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Nova Venécia/ES",
+        "polygon_raw": "-18.851,-40.68 -18.879,-40.7 -18.896,-40.663 -18.875,-40.632 -18.854,-40.651 -18.851,-40.68",
+        "polygon_points": 6,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3203908",
+        "municipio_nome": "Nova Venécia",
+        "municipio_slug": "nova-venecia",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3203908",
+            "municipio_nome": "Nova Venécia",
+            "municipio_slug": "nova-venecia",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "08/12/2026 21:04",
+        "onset_label": "08/12/2026 21:04",
+        "expires_label": "08/12/2026 22:00"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.651,
+              -18.854
+            ],
+            [
+              -40.632,
+              -18.875
+            ],
+            [
+              -40.663,
+              -18.896
+            ],
+            [
+              -40.7,
+              -18.879
+            ],
+            [
+              -40.68,
+              -18.851
+            ],
+            [
+              -40.651,
+              -18.854
             ]
           ]
         ]
