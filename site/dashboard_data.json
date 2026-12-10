@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:08:44.558473-03:00",
+  "generated_at": "2026-12-10T16:13:05.882278-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1173,7 +1173,7 @@
       "has_geocode": false,
       "uf_hint": "ES",
       "region": "SE",
-      "geometry_wkt": "POLYGON ((-40.288 -19.626, -40.313 -19.639, -40.328 -19.625, -40.313 -19.618, -40.288 -19.626))",
+      "geometry_wkt": "POLYGON ((-40.313 -19.639, -40.328 -19.625, -40.313 -19.618, -40.288 -19.626, -40.313 -19.639))",
       "municipio_id": "3203205",
       "municipio_nome": "Linhares",
       "municipio_slug": "linhares",
@@ -1203,8 +1203,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 1427,
-      "time_since_hours": 23.78,
+      "time_since_minutes": 1431,
+      "time_since_hours": 23.85,
       "time_since_bucket": "Mais de 12h",
       "is_active": false,
       "affected_municipio_ids": [
