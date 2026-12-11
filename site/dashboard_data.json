@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:30:38.170335-03:00",
+  "generated_at": "2026-12-11T14:36:07.764137-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,111 @@
     }
   ],
   "cards": {
-    "vigentes": 1,
-    "ultimas24h": 1,
+    "vigentes": 3,
+    "ultimas24h": 3,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 0,
-    "alertasSeverosExtremos": 0,
+    "alertasSeveros": 2,
+    "alertasSeverosExtremos": 2,
     "estadosComAlerta": 1,
-    "municipiosOuAreasComAlerta": 5,
-    "municipiosComAlertas": 5
+    "municipiosOuAreasComAlerta": 6,
+    "municipiosComAlertas": 6
   },
   "latest_alerts": [
+    {
+      "time": "14:31",
+      "date": "11/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Mimoso do Sul",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "203179/2026",
+      "entry_id": "203179/2026",
+      "sent": "2026-12-11T14:31:21-03:00",
+      "onset": "2026-12-11T14:31:21-03:00",
+      "expires": "2026-12-11T15:30:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3203403",
+      "municipio_nome": "Mimoso do Sul",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "intersection_area_m2": 55737609.65
+        },
+        {
+          "municipio_id": "3200508",
+          "municipio_nome": "Apiacá",
+          "municipio_slug": "apiaca",
+          "intersection_area_m2": 22312103.38
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "intersection_area_m2": 6577466.61
+        }
+      ],
+      "affected_municipio_ids": [
+        "3203403",
+        "3200508",
+        "3203809"
+      ],
+      "affected_municipio_names": [
+        "Mimoso do Sul",
+        "Apiacá",
+        "Muqui"
+      ]
+    },
+    {
+      "time": "14:28",
+      "date": "11/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "São José do Calçado",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "203177/2026",
+      "entry_id": "203177/2026",
+      "sent": "2026-12-11T14:28:17-03:00",
+      "onset": "2026-12-11T14:28:17-03:00",
+      "expires": "2026-12-11T15:30:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3204807",
+      "municipio_nome": "São José do Calçado",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3204807"
+      ],
+      "affected_municipio_names": [
+        "São José do Calçado"
+      ]
+    },
     {
       "time": "14:01",
       "date": "11/12/2026",
@@ -1118,62 +1212,74 @@
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 1
+      "count": 3
     }
   ],
   "level_distribution": [
     {
       "label": "Médio",
       "count": 1
+    },
+    {
+      "label": "Severo",
+      "count": 2
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 1
+      "count": 3
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 1
+      "count": 3
     }
   ],
   "municipio_distribution": [
+    {
+      "municipio": "Mimoso do Sul",
+      "count": 2
+    },
+    {
+      "municipio": "Apiacá",
+      "count": 2
+    },
+    {
+      "municipio": "São José do Calçado",
+      "count": 2
+    },
+    {
+      "municipio": "Muqui",
+      "count": 1
+    },
     {
       "municipio": "Alegre",
       "count": 1
     },
     {
-      "municipio": "Apiacá",
-      "count": 1
-    },
-    {
       "municipio": "Guaçuí",
-      "count": 1
-    },
-    {
-      "municipio": "Mimoso do Sul",
-      "count": 1
-    },
-    {
-      "municipio": "São José do Calçado",
       "count": 1
     }
   ],
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 1
+      "count": 3
     }
   ],
   "category_distribution": [
     {
       "label": "Met",
-      "count": 1
+      "count": 3
     }
   ],
   "duration_distribution": [
+    {
+      "label": "Até 2h",
+      "count": 2
+    },
     {
       "label": "2h a 6h",
       "count": 1
@@ -1182,16 +1288,174 @@
   "time_since_distribution": [
     {
       "label": "Até 1h",
-      "count": 1
+      "count": 3
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 1
+      "count": 3
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "203179/2026",
+      "entry_id": "203179/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-11T14:31:21-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-11T14:31:21-03:00",
+      "expires": "2026-12-11T15:30:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "polygon_raw": "-20.938,-41.55 -21.013,-41.55 -21.015,-41.454 -20.941,-41.449 -20.938,-41.55",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.449 -20.941, -41.454 -21.015, -41.55 -21.013, -41.55 -20.938, -41.449 -20.941))",
+      "municipio_id": "3203403",
+      "municipio_nome": "Mimoso do Sul",
+      "municipio_slug": "mimoso-do-sul",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "intersection_area_m2": 55737609.65
+        },
+        {
+          "municipio_id": "3200508",
+          "municipio_nome": "Apiacá",
+          "municipio_slug": "apiaca",
+          "intersection_area_m2": 22312103.38
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "intersection_area_m2": 6577466.61
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Mimoso do Sul",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "11/12/2026",
+      "time": "14:31",
+      "sent_br": "2026-12-11T14:31:21-03:00",
+      "onset_br": "2026-12-11T14:31:21-03:00",
+      "expires_br": "2026-12-11T15:30:00-03:00",
+      "duration_minutes": 58,
+      "duration_hours": 0.97,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 4,
+      "time_since_hours": 0.07,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3203403",
+        "3200508",
+        "3203809"
+      ],
+      "affected_municipio_names": [
+        "Mimoso do Sul",
+        "Apiacá",
+        "Muqui"
+      ],
+      "municipios_count": 3
+    },
+    {
+      "identifier": "203177/2026",
+      "entry_id": "203177/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-11T14:28:17-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-11T14:28:17-03:00",
+      "expires": "2026-12-11T15:30:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Apiacá/ES, São José do Calçado/ES",
+      "polygon_raw": "-20.969,-41.58 -20.992,-41.58 -20.994,-41.533 -20.988,-41.527 -20.969,-41.58",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.527 -20.988, -41.533 -20.994, -41.58 -20.992, -41.58 -20.969, -41.527 -20.988))",
+      "municipio_id": "3204807",
+      "municipio_nome": "São José do Calçado",
+      "municipio_slug": "sao-jose-do-calcado",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "São José do Calçado",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "11/12/2026",
+      "time": "14:28",
+      "sent_br": "2026-12-11T14:28:17-03:00",
+      "onset_br": "2026-12-11T14:28:17-03:00",
+      "expires_br": "2026-12-11T15:30:00-03:00",
+      "duration_minutes": 61,
+      "duration_hours": 1.02,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 7,
+      "time_since_hours": 0.12,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3204807"
+      ],
+      "affected_municipio_names": [
+        "São José do Calçado"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "203164/2026",
       "entry_id": "203164/2026",
@@ -1296,8 +1560,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 29,
-      "time_since_hours": 0.48,
+      "time_since_minutes": 34,
+      "time_since_hours": 0.57,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
