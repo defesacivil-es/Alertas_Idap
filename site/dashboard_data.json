@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:26:38.578804-03:00",
+  "generated_at": "2026-12-11T15:31:40.856391-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,7 +1031,7 @@
     }
   ],
   "cards": {
-    "vigentes": 4,
+    "vigentes": 2,
     "ultimas24h": 4,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
@@ -1091,7 +1091,7 @@
       "location": "Mimoso do Sul",
       "uf": "ES",
       "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
-      "status": "vigente",
+      "status": "expirado",
       "identifier": "203179/2026",
       "entry_id": "203179/2026",
       "sent": "2026-12-11T14:31:21-03:00",
@@ -1146,7 +1146,7 @@
       "location": "São José do Calçado",
       "uf": "ES",
       "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na proxima hora. Proteja-se. Emergencia ligue 193.",
-      "status": "vigente",
+      "status": "expirado",
       "identifier": "203177/2026",
       "entry_id": "203177/2026",
       "sent": "2026-12-11T14:28:17-03:00",
@@ -1305,7 +1305,11 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 4
+      "count": 2
+    },
+    {
+      "label": "expirado",
+      "count": 2
     }
   ],
   "category_distribution": [
@@ -1327,11 +1331,11 @@
   "time_since_distribution": [
     {
       "label": "Até 1h",
-      "count": 3
+      "count": 2
     },
     {
       "label": "1h a 3h",
-      "count": 1
+      "count": 2
     }
   ],
   "channel_distribution": [
@@ -1405,8 +1409,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 45,
-      "time_since_hours": 0.75,
+      "time_since_minutes": 50,
+      "time_since_hours": 0.83,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1423,7 +1427,7 @@
       "sender": "CENAD-SEDEC",
       "senderName": "Defesa Civil Estadual do Espírito Santo",
       "sent": "2026-12-11T14:31:21-03:00",
-      "status": "vigente",
+      "status": "expirado",
       "msgType": "Alert",
       "category": "Met",
       "event": "CHUVAS INTENSAS",
@@ -1479,7 +1483,7 @@
       "uf": "ES",
       "location": "Mimoso do Sul",
       "event_short": "Chuvas Intensas",
-      "status_vigencia": "vigente",
+      "status_vigencia": "expirado",
       "date": "11/12/2026",
       "time": "14:31",
       "sent_br": "2026-12-11T14:31:21-03:00",
@@ -1488,10 +1492,10 @@
       "duration_minutes": 58,
       "duration_hours": 0.97,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 55,
-      "time_since_hours": 0.92,
+      "time_since_minutes": 60,
+      "time_since_hours": 1.0,
       "time_since_bucket": "Até 1h",
-      "is_active": true,
+      "is_active": false,
       "affected_municipio_ids": [
         "3203403",
         "3200508",
@@ -1510,7 +1514,7 @@
       "sender": "CENAD-SEDEC",
       "senderName": "Defesa Civil Estadual do Espírito Santo",
       "sent": "2026-12-11T14:28:17-03:00",
-      "status": "vigente",
+      "status": "expirado",
       "msgType": "Alert",
       "category": "Met",
       "event": "CHUVAS INTENSAS",
@@ -1554,7 +1558,7 @@
       "uf": "ES",
       "location": "São José do Calçado",
       "event_short": "Chuvas Intensas",
-      "status_vigencia": "vigente",
+      "status_vigencia": "expirado",
       "date": "11/12/2026",
       "time": "14:28",
       "sent_br": "2026-12-11T14:28:17-03:00",
@@ -1563,10 +1567,10 @@
       "duration_minutes": 61,
       "duration_hours": 1.02,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 58,
-      "time_since_hours": 0.97,
-      "time_since_bucket": "Até 1h",
-      "is_active": true,
+      "time_since_minutes": 63,
+      "time_since_hours": 1.05,
+      "time_since_bucket": "1h a 3h",
+      "is_active": false,
       "affected_municipio_ids": [
         "3204807"
       ],
@@ -1679,8 +1683,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 85,
-      "time_since_hours": 1.42,
+      "time_since_minutes": 90,
+      "time_since_hours": 1.5,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
