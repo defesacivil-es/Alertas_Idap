@@ -84,6 +84,10 @@ def _date_text(value) -> str:
         return ""
 
 
+def _event_text(value) -> str:
+    return " ".join(str(value or "").split()).title()
+
+
 def row_values(alert: dict, registered_at: datetime) -> list[str]:
     key = alert_key(alert)
     if key is None:
@@ -94,7 +98,7 @@ def row_values(alert: dict, registered_at: datetime) -> list[str]:
     return [
         key[1], _date_text(alert.get("sent")), _date_text(alert.get("onset")),
         _date_text(alert.get("expires")), "; ".join(names),
-        str(alert.get("event") or ""), str(alert.get("nivel") or ""),
+        _event_text(alert.get("event")), str(alert.get("nivel") or ""),
         str(alert.get("senderName") or ""), str(alert.get("headline") or ""),
         str(alert.get("description") or ""), str(alert.get("instruction") or ""),
         _date_text(registered_at),

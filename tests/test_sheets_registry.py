@@ -43,6 +43,10 @@ class RegistryTests(unittest.TestCase):
         self.assertEqual(row[9], "=1+1")
         self.assertEqual(row[11], "17/11/2026 13:00:00")
 
+    def test_event_is_normalized_to_title_case(self):
+        row = row_values(alert(event="CHUVAS INTENSAS"), datetime.now(timezone.utc))
+        self.assertEqual(row[5], "Chuvas Intensas")
+
     def test_queue_preserves_first_content_and_completes_municipalities(self):
         old = alert(description="first", expires="2001-01-01T00:00:00Z")
         new = alert(description="second", affected_municipios=[{"municipio_nome": "Serra"}])

@@ -45,11 +45,12 @@ class SyncTests(unittest.TestCase):
 
     def test_append_and_repeat_with_raw_formula_content(self):
         client = MemoryClient()
-        records = [alert(description="=1+1"), alert()]
+        records = [alert(description="=1+1", event="CHUVAS INTENSAS"), alert()]
         result, remaining = self.run_sync(client, records)
         self.assertEqual(result["inserted"], 1)
         self.assertEqual(remaining, [])
         self.assertEqual(client.rows[1][9], "=1+1")
+        self.assertEqual(client.rows[1][5], "Chuvas Intensas")
         result, _ = self.run_sync(client, records)
         self.assertEqual(client.calls, 1)
         self.assertEqual(result["already_present"], 1)
