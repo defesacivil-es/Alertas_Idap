@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-12T16:48:07.971633+00:00",
-  "total_alerts": 5,
+  "generated_at": "2026-12-12T16:52:34.142374+00:00",
+  "total_alerts": 6,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.368,
-                -20.037
-              ],
               [
                 -40.367,
                 -20.038
@@ -9367,6 +9363,10 @@
               [
                 -40.368,
                 -20.037
+              ],
+              [
+                -40.367,
+                -20.038
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
           [
             [
               [
-                -40.391,
-                -20.013
-              ],
-              [
                 -40.39,
                 -20.013
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.391,
+                -20.013
+              ],
+              [
+                -40.39,
                 -20.013
               ]
             ]
@@ -12883,6 +12883,91 @@
             [
               -41.141,
               -20.271
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "203368/2026",
+        "entry_id": "203368/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-12T13:49:02-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-12T13:49:02-03:00",
+        "expires": "2026-12-12T14:45:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO_PONTUAL nas regioes de Santa Maria de Marechal e Araguaia na proxima hora. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO_PONTUAL nas regioes de Santa Maria de Marechal e Araguaia na proxima hora.",
+        "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Alfredo Chaves/ES, Marechal Floriano/ES",
+        "polygon_raw": "-20.436,-40.797 -20.495,-40.78 -20.496,-40.766 -20.437,-40.769 -20.436,-40.797",
+        "polygon_points": 5,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3203346",
+        "municipio_nome": "Marechal Floriano",
+        "municipio_slug": "marechal-floriano",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3203346",
+            "municipio_nome": "Marechal Floriano",
+            "municipio_slug": "marechal-floriano",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "12/12/2026 13:49",
+        "onset_label": "12/12/2026 13:49",
+        "expires_label": "12/12/2026 14:45"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.769,
+              -20.437
+            ],
+            [
+              -40.766,
+              -20.496
+            ],
+            [
+              -40.78,
+              -20.495
+            ],
+            [
+              -40.797,
+              -20.436
+            ],
+            [
+              -40.769,
+              -20.437
             ]
           ]
         ]
