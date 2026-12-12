@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-12T23:43:23.639800+00:00",
-  "total_alerts": 7,
+  "generated_at": "2026-12-12T23:47:42.133640+00:00",
+  "total_alerts": 6,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.321,
-                -20.029
-              ],
               [
                 -40.32,
                 -20.029
@@ -9367,6 +9363,10 @@
               [
                 -40.321,
                 -20.029
+              ],
+              [
+                -40.32,
+                -20.029
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.327,
-                -20.028
-              ],
-              [
                 -40.326,
                 -20.028
               ],
@@ -9405,6 +9401,10 @@
               [
                 -40.327,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.028
               ]
             ]
           ],
@@ -9412,10 +9412,6 @@
             [
               [
                 -40.391,
-                -20.014
-              ],
-              [
-                -40.391,
                 -20.013
               ],
               [
@@ -9429,6 +9425,10 @@
               [
                 -40.391,
                 -20.014
+              ],
+              [
+                -40.391,
+                -20.013
               ]
             ]
           ]
@@ -39117,141 +39117,6 @@
               [
                 -40.571,
                 -20.787
-              ]
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "203451/2026",
-        "entry_id": "203451/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-12T18:50:06-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-12T18:50:06-03:00",
-        "expires": "2026-12-12T20:45:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:(ES) ALERTA de CHUVA e GRANIZO_PONTUAL na regiao de Castelo, Conceicao do Castelo nas proximas 2 horas. Evite area de risco. Emergencia ligue 193.",
-        "description": "(ES) ALERTA de CHUVA e GRANIZO_PONTUAL na regiao de Castelo e Conceicao do Castelo nas proximas 02 horas. Evite area de risco.",
-        "instruction": "Em casos de emergência ligue 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "ESPÍRITO SANTO/ES",
-        "polygon_raw": "-20.331,-41.281 -20.391,-41.286 -20.4,-41.225 -20.363,-41.204 -20.336,-41.231 -20.331,-41.281\n-20.545,-41.258 -20.555,-41.326 -20.579,-41.357 -20.598,-41.341 -20.613,-41.303 -20.627,-41.203 -20.623,-41.183 -20.589,-41.181 -20.546,-41.198 -20.545,-41.258",
-        "polygon_points": 16,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3201704",
-        "municipio_nome": "Conceição do Castelo",
-        "municipio_slug": "conceicao-do-castelo",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3201704",
-            "municipio_nome": "Conceição do Castelo",
-            "municipio_slug": "conceicao-do-castelo",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "12/12/2026 18:50",
-        "onset_label": "12/12/2026 18:50",
-        "expires_label": "12/12/2026 20:45"
-      },
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                -41.181,
-                -20.589
-              ],
-              [
-                -41.183,
-                -20.623
-              ],
-              [
-                -41.203,
-                -20.627
-              ],
-              [
-                -41.303,
-                -20.613
-              ],
-              [
-                -41.341,
-                -20.598
-              ],
-              [
-                -41.357,
-                -20.579
-              ],
-              [
-                -41.326,
-                -20.555
-              ],
-              [
-                -41.258,
-                -20.545
-              ],
-              [
-                -41.198,
-                -20.546
-              ],
-              [
-                -41.181,
-                -20.589
-              ]
-            ]
-          ],
-          [
-            [
-              [
-                -41.204,
-                -20.363
-              ],
-              [
-                -41.225,
-                -20.4
-              ],
-              [
-                -41.286,
-                -20.391
-              ],
-              [
-                -41.281,
-                -20.331
-              ],
-              [
-                -41.231,
-                -20.336
-              ],
-              [
-                -41.204,
-                -20.363
               ]
             ]
           ]
