@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:58:31.001045-03:00",
+  "generated_at": "2026-12-12T02:04:15.414431-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,7 +1031,7 @@
     }
   ],
   "cards": {
-    "vigentes": 1,
+    "vigentes": 0,
     "ultimas24h": 7,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
@@ -1052,7 +1052,7 @@
       "location": "Mimoso do Sul",
       "uf": "ES",
       "headline": "Defesa Civil:(ES) ALERTA de CHUVA e VENTO em Mimoso do Sul nas proximas 03 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
-      "status": "vigente",
+      "status": "expirado",
       "identifier": "203305/2026",
       "entry_id": "203305/2026",
       "sent": "2026-12-11T23:05:10-03:00",
@@ -1425,12 +1425,8 @@
   ],
   "status_distribution": [
     {
-      "label": "vigente",
-      "count": 1
-    },
-    {
       "label": "expirado",
-      "count": 6
+      "count": 7
     }
   ],
   "category_distribution": [
@@ -1452,7 +1448,7 @@
   "time_since_distribution": [
     {
       "label": "6h a 12h",
-      "count": 5
+      "count": 4
     },
     {
       "label": "1h a 3h",
@@ -1460,6 +1456,10 @@
     },
     {
       "label": "3h a 6h",
+      "count": 1
+    },
+    {
+      "label": "Mais de 12h",
       "count": 1
     }
   ],
@@ -1476,7 +1476,7 @@
       "sender": "CENAD-SEDEC",
       "senderName": "Defesa Civil Estadual do Espírito Santo",
       "sent": "2026-12-11T23:05:10-03:00",
-      "status": "vigente",
+      "status": "expirado",
       "msgType": "Alert",
       "category": "Met",
       "event": "CHUVAS INTENSAS",
@@ -1525,7 +1525,7 @@
       "uf": "ES",
       "location": "Mimoso do Sul",
       "event_short": "Chuvas Intensas",
-      "status_vigencia": "vigente",
+      "status_vigencia": "expirado",
       "date": "11/12/2026",
       "time": "23:05",
       "sent_br": "2026-12-11T23:05:10-03:00",
@@ -1534,10 +1534,10 @@
       "duration_minutes": 174,
       "duration_hours": 2.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 173,
-      "time_since_hours": 2.88,
+      "time_since_minutes": 179,
+      "time_since_hours": 2.98,
       "time_since_bucket": "1h a 3h",
-      "is_active": true,
+      "is_active": false,
       "affected_municipio_ids": [
         "3203403"
       ],
@@ -1610,8 +1610,8 @@
       "duration_minutes": 170,
       "duration_hours": 2.83,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 349,
-      "time_since_hours": 5.82,
+      "time_since_minutes": 355,
+      "time_since_hours": 5.92,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1686,8 +1686,8 @@
       "duration_minutes": 179,
       "duration_hours": 2.98,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 493,
-      "time_since_hours": 8.22,
+      "time_since_minutes": 499,
+      "time_since_hours": 8.32,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1762,8 +1762,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 677,
-      "time_since_hours": 11.28,
+      "time_since_minutes": 683,
+      "time_since_hours": 11.38,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1845,8 +1845,8 @@
       "duration_minutes": 58,
       "duration_hours": 0.97,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 687,
-      "time_since_hours": 11.45,
+      "time_since_minutes": 692,
+      "time_since_hours": 11.53,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1920,8 +1920,8 @@
       "duration_minutes": 61,
       "duration_hours": 1.02,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 690,
-      "time_since_hours": 11.5,
+      "time_since_minutes": 695,
+      "time_since_hours": 11.58,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2036,9 +2036,9 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 717,
-      "time_since_hours": 11.95,
-      "time_since_bucket": "6h a 12h",
+      "time_since_minutes": 722,
+      "time_since_hours": 12.03,
+      "time_since_bucket": "Mais de 12h",
       "is_active": false,
       "affected_municipio_ids": [
         "3200201",
