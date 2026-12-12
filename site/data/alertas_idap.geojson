@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-12T22:58:15.726761+00:00",
-  "total_alerts": 15,
+  "generated_at": "2026-12-12T23:02:34.317190+00:00",
+  "total_alerts": 14,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.327,
-                -20.03
-              ],
               [
                 -40.327,
                 -20.029
@@ -9367,6 +9363,10 @@
               [
                 -40.327,
                 -20.03
+              ],
+              [
+                -40.327,
+                -20.029
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.327,
-                -20.028
-              ],
-              [
                 -40.326,
                 -20.028
               ],
@@ -9405,16 +9401,16 @@
               [
                 -40.327,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.028
               ]
             ]
           ],
           [
             [
               [
-                -40.39,
-                -20.014
-              ],
-              [
                 -40.391,
                 -20.014
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.39,
+                -20.014
+              ],
+              [
+                -40.391,
                 -20.014
               ]
             ]
@@ -37718,99 +37718,6 @@
                 -41.647,
                 -21.142
               ]
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "203441/2026",
-        "entry_id": "203441/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-12T18:04:26-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Immediate",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-12T18:04:26-03:00",
-        "expires": "2026-12-12T20:00:00-03:00",
-        "nivel": "Extremo",
-        "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, VENTO, CHUVA e GRANIZO_PONTUAL na regiao de Guacui nas proximas 02 horas. Evite area de risco. Emergencia ligue 193.",
-        "description": "(ES) ALERTA de RAIOS, VENTO, CHUVA e GRANIZO_PONTUAL na regiao de Guacui nas proximas 02 horas. Evite area de risco.",
-        "instruction": "Em casos de emergência ligue 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "Guaçuí/ES",
-        "polygon_raw": "-20.75,-41.673 -20.781,-41.694 -20.795,-41.7 -20.8,-41.692 -20.799,-41.648 -20.78,-41.649 -20.75,-41.673",
-        "polygon_points": 7,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3202306",
-        "municipio_nome": "Guaçuí",
-        "municipio_slug": "guacui",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3202306",
-            "municipio_nome": "Guaçuí",
-            "municipio_slug": "guacui",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#6a0dad",
-        "sent_label": "12/12/2026 18:04",
-        "onset_label": "12/12/2026 18:04",
-        "expires_label": "12/12/2026 20:00"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -41.649,
-              -20.78
-            ],
-            [
-              -41.648,
-              -20.799
-            ],
-            [
-              -41.692,
-              -20.8
-            ],
-            [
-              -41.7,
-              -20.795
-            ],
-            [
-              -41.694,
-              -20.781
-            ],
-            [
-              -41.673,
-              -20.75
-            ],
-            [
-              -41.649,
-              -20.78
             ]
           ]
         ]
