@@ -1,14 +1,14 @@
 {
-  "last_run_ts": "20261213_170812",
-  "last_run_iso": "2026-12-13T20:09:14.955695+00:00",
+  "last_run_ts": "20261213_172038",
+  "last_run_iso": "2026-12-13T20:21:52.497144+00:00",
   "last_counts": {
-    "entries": 88,
-    "feed_alerts": 13,
-    "window_alerts": 44,
-    "geojson_features": 5,
-    "history_alerts": 68,
+    "entries": 91,
+    "feed_alerts": 14,
+    "window_alerts": 43,
+    "geojson_features": 6,
+    "history_alerts": 69,
     "errors": 0,
-    "ignored_by_sender": 75
+    "ignored_by_sender": 77
   },
   "history_path": ".cache/historico_alertas.json",
   "window_hours": 24,

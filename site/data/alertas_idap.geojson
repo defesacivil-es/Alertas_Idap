@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-13T20:09:14.938122+00:00",
-  "total_alerts": 5,
+  "generated_at": "2026-12-13T20:21:52.467924+00:00",
+  "total_alerts": 6,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.195,
-                -20.035
-              ],
               [
                 -40.194,
                 -20.035
@@ -9367,6 +9363,10 @@
               [
                 -40.195,
                 -20.035
+              ],
+              [
+                -40.194,
+                -20.035
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.326,
-                -20.029
-              ],
-              [
                 -40.327,
                 -20.028
               ],
@@ -9405,6 +9401,10 @@
               [
                 -40.326,
                 -20.029
+              ],
+              [
+                -40.327,
+                -20.028
               ]
             ]
           ],
@@ -9412,10 +9412,6 @@
             [
               [
                 -40.391,
-                -20.014
-              ],
-              [
-                -40.391,
                 -20.013
               ],
               [
@@ -9429,6 +9425,10 @@
               [
                 -40.391,
                 -20.014
+              ],
+              [
+                -40.391,
+                -20.013
               ]
             ]
           ]
@@ -31991,6 +31991,103 @@
                 -40.047,
                 -18.983
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "203593/2026",
+        "entry_id": "203593/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-13T17:16:20-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-13T17:16:20-03:00",
+        "expires": "2026-12-13T18:30:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO em Vila Valerio na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA, RAIOS, VENTO e GRANIZO em Vila Valerio na proxima hora. Evite area de risco. Proteja-se. Emergencia ligue 193.",
+        "instruction": "Fique atento. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Vila Valério/ES",
+        "polygon_raw": "-18.979,-40.382 -18.99,-40.377 -18.997,-40.38 -19.007,-40.378 -19.008,-40.394 -18.992,-40.399 -18.99,-40.389 -18.979,-40.382",
+        "polygon_points": 8,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3205176",
+        "municipio_nome": "Vila Valério",
+        "municipio_slug": "vila-valerio",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3205176",
+            "municipio_nome": "Vila Valério",
+            "municipio_slug": "vila-valerio",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "13/12/2026 17:16",
+        "onset_label": "13/12/2026 17:16",
+        "expires_label": "13/12/2026 18:30"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.377,
+              -18.99
+            ],
+            [
+              -40.38,
+              -18.997
+            ],
+            [
+              -40.378,
+              -19.007
+            ],
+            [
+              -40.394,
+              -19.008
+            ],
+            [
+              -40.399,
+              -18.992
+            ],
+            [
+              -40.389,
+              -18.99
+            ],
+            [
+              -40.382,
+              -18.979
+            ],
+            [
+              -40.377,
+              -18.99
             ]
           ]
         ]
