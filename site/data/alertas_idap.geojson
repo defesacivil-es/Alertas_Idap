@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-13T01:47:51.037394+00:00",
-  "total_alerts": 10,
+  "generated_at": "2026-12-13T01:53:51.564184+00:00",
+  "total_alerts": 11,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.302,
-                -20.025
-              ],
               [
                 -40.302,
                 -20.024
@@ -9367,6 +9363,10 @@
               [
                 -40.302,
                 -20.025
+              ],
+              [
+                -40.302,
+                -20.024
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
           [
             [
               [
-                -40.391,
-                -20.013
-              ],
-              [
                 -40.39,
                 -20.013
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.391,
+                -20.013
+              ],
+              [
+                -40.39,
                 -20.013
               ]
             ]
@@ -103663,6 +103663,175 @@
             [
               -40.948,
               -18.99
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "203489/2026",
+        "entry_id": "203489/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-12T22:46:17-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-12T22:46:17-03:00",
+        "expires": "2026-12-12T23:40:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO  na proxima  hora. Proteja-se! Emergencia ligue 193.",
+        "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO  na proxima  hora. Proteja-se! Emergencia ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Colatina/ES",
+        "polygon_raw": "-19.477,-40.664 -19.483,-40.68 -19.497,-40.673 -19.51,-40.662 -19.51,-40.669 -19.514,-40.672 -19.525,-40.676 -19.513,-40.704 -19.522,-40.711 -19.537,-40.706 -19.551,-40.679 -19.557,-40.644 -19.552,-40.613 -19.533,-40.616 -19.521,-40.61 -19.521,-40.599 -19.529,-40.574 -19.517,-40.571 -19.504,-40.599 -19.496,-40.617 -19.503,-40.626 -19.5,-40.643 -19.497,-40.65 -19.489,-40.648 -19.483,-40.649 -19.477,-40.664",
+        "polygon_points": 26,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3201506",
+        "municipio_nome": "Colatina",
+        "municipio_slug": "colatina",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3201506",
+            "municipio_nome": "Colatina",
+            "municipio_slug": "colatina",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "12/12/2026 22:46",
+        "onset_label": "12/12/2026 22:46",
+        "expires_label": "12/12/2026 23:40"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.649,
+              -19.483
+            ],
+            [
+              -40.648,
+              -19.489
+            ],
+            [
+              -40.65,
+              -19.497
+            ],
+            [
+              -40.643,
+              -19.5
+            ],
+            [
+              -40.626,
+              -19.503
+            ],
+            [
+              -40.617,
+              -19.496
+            ],
+            [
+              -40.599,
+              -19.504
+            ],
+            [
+              -40.571,
+              -19.517
+            ],
+            [
+              -40.574,
+              -19.529
+            ],
+            [
+              -40.599,
+              -19.521
+            ],
+            [
+              -40.61,
+              -19.521
+            ],
+            [
+              -40.616,
+              -19.533
+            ],
+            [
+              -40.613,
+              -19.552
+            ],
+            [
+              -40.644,
+              -19.557
+            ],
+            [
+              -40.679,
+              -19.551
+            ],
+            [
+              -40.706,
+              -19.537
+            ],
+            [
+              -40.711,
+              -19.522
+            ],
+            [
+              -40.704,
+              -19.513
+            ],
+            [
+              -40.676,
+              -19.525
+            ],
+            [
+              -40.672,
+              -19.514
+            ],
+            [
+              -40.669,
+              -19.51
+            ],
+            [
+              -40.662,
+              -19.51
+            ],
+            [
+              -40.673,
+              -19.497
+            ],
+            [
+              -40.68,
+              -19.483
+            ],
+            [
+              -40.664,
+              -19.477
+            ],
+            [
+              -40.649,
+              -19.483
             ]
           ]
         ]
