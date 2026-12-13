@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-13T04:38:46.172334+00:00",
-  "total_alerts": 9,
+  "generated_at": "2026-12-13T04:42:40.160981+00:00",
+  "total_alerts": 8,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.283,
-                -20.029
-              ],
               [
                 -40.283,
                 -20.03
@@ -9367,6 +9363,10 @@
               [
                 -40.283,
                 -20.029
+              ],
+              [
+                -40.283,
+                -20.03
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.326,
-                -20.029
-              ],
-              [
                 -40.327,
                 -20.028
               ],
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.029
+              ],
+              [
+                -40.327,
+                -20.028
               ]
             ]
           ],
           [
             [
               [
-                -40.39,
-                -20.014
-              ],
-              [
                 -40.391,
                 -20.014
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.39,
+                -20.014
+              ],
+              [
+                -40.391,
                 -20.014
               ]
             ]
@@ -82794,99 +82794,6 @@
                 -40.94,
                 -18.692
               ]
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "203499/2026",
-        "entry_id": "203499/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-13T00:41:33-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-13T00:41:33-03:00",
-        "expires": "2026-12-13T01:40:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO  na proxima hora. Proteja-se! Emergencia ligue 193.",
-        "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO  na proxima hora. Proteja-se! Emergencia ligue 193.",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "Água Doce do Norte/ES",
-        "polygon_raw": "-18.545,-40.992 -18.551,-40.992 -18.556,-40.984 -18.554,-40.973 -18.543,-40.972 -18.537,-40.985 -18.545,-40.992",
-        "polygon_points": 7,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3200169",
-        "municipio_nome": "Água Doce do Norte",
-        "municipio_slug": "agua-doce-do-norte",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3200169",
-            "municipio_nome": "Água Doce do Norte",
-            "municipio_slug": "agua-doce-do-norte",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "13/12/2026 00:41",
-        "onset_label": "13/12/2026 00:41",
-        "expires_label": "13/12/2026 01:40"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -40.985,
-              -18.537
-            ],
-            [
-              -40.972,
-              -18.543
-            ],
-            [
-              -40.973,
-              -18.554
-            ],
-            [
-              -40.984,
-              -18.556
-            ],
-            [
-              -40.992,
-              -18.551
-            ],
-            [
-              -40.992,
-              -18.545
-            ],
-            [
-              -40.985,
-              -18.537
             ]
           ]
         ]
