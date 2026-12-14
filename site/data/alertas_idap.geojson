@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-14T15:53:13.752501+00:00",
-  "total_alerts": 1,
+  "generated_at": "2026-12-14T15:58:45.186679+00:00",
+  "total_alerts": 2,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.197,
-                -20.208
-              ],
               [
                 -40.198,
                 -20.208
@@ -9367,6 +9363,10 @@
               [
                 -40.197,
                 -20.208
+              ],
+              [
+                -40.198,
+                -20.208
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,6 +9401,10 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
@@ -9412,10 +9412,6 @@
             [
               [
                 -40.391,
-                -20.014
-              ],
-              [
-                -40.391,
                 -20.013
               ],
               [
@@ -9429,7 +9425,96 @@
               [
                 -40.391,
                 -20.014
+              ],
+              [
+                -40.391,
+                -20.013
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "203745/2026",
+        "entry_id": "203745/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-14T12:53:44-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "certainty": "Observed",
+        "onset": "2026-12-14T12:53:44-03:00",
+        "expires": "2026-12-14T15:00:00-03:00",
+        "nivel": "Médio",
+        "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA E VENTO em CONCEICAO DO MUQUI nas proximas 02 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "description": "(ES)  ALERTA de CHUVA INTENSA E VENTO em CONCEICAO DO MUQUI nas proximas 02 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "instruction": "Fique atento. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Apiacá/ES, Mimoso do Sul/ES",
+        "polygon_raw": "-20.961,-41.511 -20.97,-41.525 -20.979,-41.515 -20.974,-41.49 -20.961,-41.511",
+        "polygon_points": 5,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3203403",
+        "municipio_nome": "Mimoso do Sul",
+        "municipio_slug": "mimoso-do-sul",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3203403",
+            "municipio_nome": "Mimoso do Sul",
+            "municipio_slug": "mimoso-do-sul",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#ffd92f",
+        "sent_label": "14/12/2026 12:53",
+        "onset_label": "14/12/2026 12:53",
+        "expires_label": "14/12/2026 15:00"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.49,
+              -20.974
+            ],
+            [
+              -41.515,
+              -20.979
+            ],
+            [
+              -41.525,
+              -20.97
+            ],
+            [
+              -41.511,
+              -20.961
+            ],
+            [
+              -41.49,
+              -20.974
             ]
           ]
         ]
