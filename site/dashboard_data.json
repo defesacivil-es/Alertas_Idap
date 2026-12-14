@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:32:33.687742-03:00",
+  "generated_at": "2026-12-14T18:38:20.340188-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1320,8 +1320,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 127,
-      "time_since_hours": 2.12,
+      "time_since_minutes": 133,
+      "time_since_hours": 2.22,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1393,8 +1393,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 302,
-      "time_since_hours": 5.03,
+      "time_since_minutes": 308,
+      "time_since_hours": 5.13,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1464,8 +1464,8 @@
       "duration_minutes": 126,
       "duration_hours": 2.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 338,
-      "time_since_hours": 5.63,
+      "time_since_minutes": 344,
+      "time_since_hours": 5.73,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
