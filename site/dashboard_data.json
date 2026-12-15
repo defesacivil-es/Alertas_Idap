@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:53:19.897440-03:00",
+  "generated_at": "2026-12-15T00:58:42.843185-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1232,7 +1232,11 @@
   "time_since_distribution": [
     {
       "label": "6h a 12h",
-      "count": 3
+      "count": 2
+    },
+    {
+      "label": "Mais de 12h",
+      "count": 1
     }
   ],
   "channel_distribution": [
@@ -1316,8 +1320,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 508,
-      "time_since_hours": 8.47,
+      "time_since_minutes": 513,
+      "time_since_hours": 8.55,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1389,8 +1393,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 683,
-      "time_since_hours": 11.38,
+      "time_since_minutes": 688,
+      "time_since_hours": 11.47,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1430,7 +1434,7 @@
       "has_geocode": false,
       "uf_hint": "ES",
       "region": "SE",
-      "geometry_wkt": "POLYGON ((-41.49 -20.974, -41.515 -20.979, -41.525 -20.97, -41.511 -20.961, -41.49 -20.974))",
+      "geometry_wkt": "POLYGON ((-41.515 -20.979, -41.525 -20.97, -41.511 -20.961, -41.49 -20.974, -41.515 -20.979))",
       "municipio_id": "3203403",
       "municipio_nome": "Mimoso do Sul",
       "municipio_slug": "mimoso-do-sul",
@@ -1460,9 +1464,9 @@
       "duration_minutes": 126,
       "duration_hours": 2.1,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 719,
-      "time_since_hours": 11.98,
-      "time_since_bucket": "6h a 12h",
+      "time_since_minutes": 724,
+      "time_since_hours": 12.07,
+      "time_since_bucket": "Mais de 12h",
       "is_active": false,
       "affected_municipio_ids": [
         "3203403"
