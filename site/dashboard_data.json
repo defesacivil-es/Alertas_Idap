@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:28:35.020313-03:00",
+  "generated_at": "2026-12-16T16:32:41.202383-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 11,
-    "ultimas24h": 12,
+    "vigentes": 12,
+    "ultimas24h": 13,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 4,
-    "alertasSeverosExtremos": 4,
+    "alertasSeveros": 5,
+    "alertasSeverosExtremos": 5,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 16,
     "municipiosComAlertas": 16
   },
   "latest_alerts": [
+    {
+      "time": "16:26",
+      "date": "16/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Vargem Alta",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "204207/2026",
+      "entry_id": "204207/2026",
+      "sent": "2026-12-16T16:26:21-03:00",
+      "onset": "2026-12-16T16:26:21-03:00",
+      "expires": "2026-12-16T17:25:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3205036",
+      "municipio_nome": "Vargem Alta",
+      "affected_municipios": [
+        {
+          "municipio_id": "3205036",
+          "municipio_nome": "Vargem Alta",
+          "municipio_slug": "vargem-alta",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3205036"
+      ],
+      "affected_municipio_names": [
+        "Vargem Alta"
+      ]
+    },
     {
       "time": "16:09",
       "date": "16/12/2026",
@@ -1432,60 +1471,13 @@
       "affected_municipio_names": [
         "Vargem Alta"
       ]
-    },
-    {
-      "time": "14:06",
-      "date": "16/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "Dores do Rio Preto",
-      "uf": "ES",
-      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS, VENTO e GRANIZO na regiao o caparao nas proximas 06 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
-      "status": "vigente",
-      "identifier": "204143/2026",
-      "entry_id": "204143/2026",
-      "sent": "2026-12-16T14:06:00-03:00",
-      "onset": "2026-12-16T14:06:00-03:00",
-      "expires": "2026-12-16T20:00:00-03:00",
-      "category": "Met",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3202009",
-      "municipio_nome": "Dores do Rio Preto",
-      "affected_municipios": [
-        {
-          "municipio_id": "3202009",
-          "municipio_nome": "Dores do Rio Preto",
-          "municipio_slug": "dores-do-rio-preto",
-          "intersection_area_m2": null
-        },
-        {
-          "municipio_id": "3202306",
-          "municipio_nome": "Guaçuí",
-          "municipio_slug": "guacui",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3202009",
-        "3202306"
-      ],
-      "affected_municipio_names": [
-        "Dores do Rio Preto",
-        "Guaçuí"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 12
+      "count": 13
     }
   ],
   "level_distribution": [
@@ -1495,13 +1487,13 @@
     },
     {
       "label": "Severo",
-      "count": 4
+      "count": 5
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 11
+      "count": 12
     },
     {
       "label": "Alagamentos",
@@ -1511,13 +1503,17 @@
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 12
+      "count": 13
     }
   ],
   "municipio_distribution": [
     {
       "municipio": "Cachoeiro de Itapemirim",
       "count": 3
+    },
+    {
+      "municipio": "Vargem Alta",
+      "count": 2
     },
     {
       "municipio": "Alegre",
@@ -1556,10 +1552,6 @@
       "count": 1
     },
     {
-      "municipio": "Vargem Alta",
-      "count": 1
-    },
-    {
       "municipio": "Dores do Rio Preto",
       "count": 1
     },
@@ -1583,7 +1575,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 11
+      "count": 12
     },
     {
       "label": "expirado",
@@ -1593,7 +1585,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 12
+      "count": 13
     }
   ],
   "duration_distribution": [
@@ -1603,7 +1595,7 @@
     },
     {
       "label": "Até 2h",
-      "count": 4
+      "count": 5
     },
     {
       "label": "6h a 12h",
@@ -1612,12 +1604,12 @@
   ],
   "time_since_distribution": [
     {
-      "label": "1h a 3h",
+      "label": "Até 1h",
       "count": 6
     },
     {
-      "label": "Até 1h",
-      "count": 5
+      "label": "1h a 3h",
+      "count": 6
     },
     {
       "label": "3h a 6h",
@@ -1627,10 +1619,81 @@
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 12
+      "count": 13
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "204207/2026",
+      "entry_id": "204207/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-16T16:26:21-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-16T16:26:21-03:00",
+      "expires": "2026-12-16T17:25:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Vargem Alta/ES",
+      "polygon_raw": "-20.648,-41.055 -20.672,-41.068 -20.678,-41.034 -20.649,-41.028 -20.648,-41.055\n-20.661,-41.013 -20.677,-41.025 -20.689,-41.005 -20.67,-40.986 -20.656,-41.003 -20.661,-41.013",
+      "polygon_points": 11,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "MULTIPOLYGON (((-40.986 -20.67, -41.005 -20.689, -41.025 -20.677, -41.013 -20.661, -41.003 -20.656, -40.986 -20.67)), ((-41.034 -20.678, -41.068 -20.672, -41.055 -20.648, -41.028 -20.649, -41.034 -20.678)))",
+      "municipio_id": "3205036",
+      "municipio_nome": "Vargem Alta",
+      "municipio_slug": "vargem-alta",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3205036",
+          "municipio_nome": "Vargem Alta",
+          "municipio_slug": "vargem-alta",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Vargem Alta",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "16/12/2026",
+      "time": "16:26",
+      "sent_br": "2026-12-16T16:26:21-03:00",
+      "onset_br": "2026-12-16T16:26:21-03:00",
+      "expires_br": "2026-12-16T17:25:00-03:00",
+      "duration_minutes": 58,
+      "duration_hours": 0.97,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 6,
+      "time_since_hours": 0.1,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3205036"
+      ],
+      "affected_municipio_names": [
+        "Vargem Alta"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "204202/2026",
       "entry_id": "204202/2026",
@@ -1735,8 +1798,8 @@
       "duration_minutes": 230,
       "duration_hours": 3.83,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 19,
-      "time_since_hours": 0.32,
+      "time_since_minutes": 23,
+      "time_since_hours": 0.38,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1814,8 +1877,8 @@
       "duration_minutes": 52,
       "duration_hours": 0.87,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 21,
-      "time_since_hours": 0.35,
+      "time_since_minutes": 25,
+      "time_since_hours": 0.42,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1885,8 +1948,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 28,
-      "time_since_hours": 0.47,
+      "time_since_minutes": 32,
+      "time_since_hours": 0.53,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1956,8 +2019,8 @@
       "duration_minutes": 64,
       "duration_hours": 1.07,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 32,
-      "time_since_hours": 0.53,
+      "time_since_minutes": 36,
+      "time_since_hours": 0.6,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2042,8 +2105,8 @@
       "duration_minutes": 254,
       "duration_hours": 4.23,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 43,
-      "time_since_hours": 0.72,
+      "time_since_minutes": 47,
+      "time_since_hours": 0.78,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2120,8 +2183,8 @@
       "duration_minutes": 274,
       "duration_hours": 4.57,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 63,
-      "time_since_hours": 1.05,
+      "time_since_minutes": 67,
+      "time_since_hours": 1.12,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2196,8 +2259,8 @@
       "duration_minutes": 293,
       "duration_hours": 4.88,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 82,
-      "time_since_hours": 1.37,
+      "time_since_minutes": 86,
+      "time_since_hours": 1.43,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2272,8 +2335,8 @@
       "duration_minutes": 342,
       "duration_hours": 5.7,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 130,
-      "time_since_hours": 2.17,
+      "time_since_minutes": 134,
+      "time_since_hours": 2.23,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2348,8 +2411,8 @@
       "duration_minutes": 351,
       "duration_hours": 5.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 140,
-      "time_since_hours": 2.33,
+      "time_since_minutes": 144,
+      "time_since_hours": 2.4,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2434,8 +2497,8 @@
       "duration_minutes": 354,
       "duration_hours": 5.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 142,
-      "time_since_hours": 2.37,
+      "time_since_minutes": 146,
+      "time_since_hours": 2.43,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2507,8 +2570,8 @@
       "duration_minutes": 55,
       "duration_hours": 0.92,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 144,
-      "time_since_hours": 2.4,
+      "time_since_minutes": 148,
+      "time_since_hours": 2.47,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2603,8 +2666,8 @@
       "duration_minutes": 406,
       "duration_hours": 6.77,
       "duration_bucket": "6h a 12h",
-      "time_since_minutes": 194,
-      "time_since_hours": 3.23,
+      "time_since_minutes": 198,
+      "time_since_hours": 3.3,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
