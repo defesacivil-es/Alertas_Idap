@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:00:24.653233-03:00",
+  "generated_at": "2026-12-16T16:05:47.656091-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,95 @@
     }
   ],
   "cards": {
-    "vigentes": 7,
-    "ultimas24h": 8,
+    "vigentes": 9,
+    "ultimas24h": 10,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 1,
-    "alertasSeverosExtremos": 1,
+    "alertasSeveros": 3,
+    "alertasSeverosExtremos": 3,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 11,
     "municipiosComAlertas": 11
   },
   "latest_alerts": [
+    {
+      "time": "16:00",
+      "date": "16/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Cachoeiro de Itapemirim",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS,  VENTO e GRANIZO PONTUAL na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "204197/2026",
+      "entry_id": "204197/2026",
+      "sent": "2026-12-16T16:00:26-03:00",
+      "onset": "2026-12-16T16:00:26-03:00",
+      "expires": "2026-12-16T17:00:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3201209",
+      "municipio_nome": "Cachoeiro de Itapemirim",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3201209"
+      ],
+      "affected_municipio_names": [
+        "Cachoeiro de Itapemirim"
+      ]
+    },
+    {
+      "time": "15:56",
+      "date": "16/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Alagamentos",
+      "nivel": "Severo",
+      "location": "Alegre",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de Alagamentos em Alegre na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "204194/2026",
+      "entry_id": "204194/2026",
+      "sent": "2026-12-16T15:56:00-03:00",
+      "onset": "2026-12-16T15:56:00-03:00",
+      "expires": "2026-12-16T17:00:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3200201",
+      "municipio_nome": "Alegre",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3200201"
+      ],
+      "affected_municipio_names": [
+        "Alegre"
+      ]
+    },
     {
       "time": "15:45",
       "date": "16/12/2026",
@@ -1391,7 +1469,7 @@
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 8
+      "count": 10
     }
   ],
   "level_distribution": [
@@ -1401,29 +1479,37 @@
     },
     {
       "label": "Severo",
-      "count": 1
+      "count": 3
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 8
+      "count": 9
+    },
+    {
+      "label": "Alagamentos",
+      "count": 1
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 8
+      "count": 10
     }
   ],
   "municipio_distribution": [
     {
-      "municipio": "Mimoso do Sul",
+      "municipio": "Cachoeiro de Itapemirim",
       "count": 2
     },
     {
-      "municipio": "Cachoeiro de Itapemirim",
-      "count": 1
+      "municipio": "Alegre",
+      "count": 2
+    },
+    {
+      "municipio": "Mimoso do Sul",
+      "count": 2
     },
     {
       "municipio": "Presidente Kennedy",
@@ -1431,10 +1517,6 @@
     },
     {
       "municipio": "Jerônimo Monteiro",
-      "count": 1
-    },
-    {
-      "municipio": "Alegre",
       "count": 1
     },
     {
@@ -1465,7 +1547,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 7
+      "count": 9
     },
     {
       "label": "expirado",
@@ -1475,7 +1557,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 8
+      "count": 10
     }
   ],
   "duration_distribution": [
@@ -1485,7 +1567,7 @@
     },
     {
       "label": "Até 2h",
-      "count": 1
+      "count": 3
     },
     {
       "label": "6h a 12h",
@@ -1494,21 +1576,163 @@
   ],
   "time_since_distribution": [
     {
-      "label": "1h a 3h",
+      "label": "Até 1h",
       "count": 5
     },
     {
-      "label": "Até 1h",
-      "count": 3
+      "label": "1h a 3h",
+      "count": 5
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 8
+      "count": 10
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "204197/2026",
+      "entry_id": "204197/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-16T16:00:26-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-16T16:00:26-03:00",
+      "expires": "2026-12-16T17:00:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS,  VENTO e GRANIZO PONTUAL na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS,  VENTO e GRANIZO PONTUAL na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Cachoeiro de Itapemirim/ES",
+      "polygon_raw": "-20.757,-41.276 -20.769,-41.285 -20.773,-41.255 -20.759,-41.259 -20.757,-41.276",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.259 -20.759, -41.255 -20.773, -41.285 -20.769, -41.276 -20.757, -41.259 -20.759))",
+      "municipio_id": "3201209",
+      "municipio_nome": "Cachoeiro de Itapemirim",
+      "municipio_slug": "cachoeiro-de-itapemirim",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Cachoeiro de Itapemirim",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "16/12/2026",
+      "time": "16:00",
+      "sent_br": "2026-12-16T16:00:26-03:00",
+      "onset_br": "2026-12-16T16:00:26-03:00",
+      "expires_br": "2026-12-16T17:00:00-03:00",
+      "duration_minutes": 59,
+      "duration_hours": 0.98,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 5,
+      "time_since_hours": 0.08,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3201209"
+      ],
+      "affected_municipio_names": [
+        "Cachoeiro de Itapemirim"
+      ],
+      "municipios_count": 1
+    },
+    {
+      "identifier": "204194/2026",
+      "entry_id": "204194/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-16T15:56:00-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "ALAGAMENTOS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-16T15:56:00-03:00",
+      "expires": "2026-12-16T17:00:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de Alagamentos em Alegre na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de Alagamentos em Alegre na próxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Alegre/ES",
+      "polygon_raw": "-20.746,-41.559 -20.791,-41.565 -20.794,-41.503 -20.743,-41.5 -20.746,-41.559",
+      "polygon_points": 5,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.5 -20.743, -41.503 -20.794, -41.565 -20.791, -41.559 -20.746, -41.5 -20.743))",
+      "municipio_id": "3200201",
+      "municipio_nome": "Alegre",
+      "municipio_slug": "alegre",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Alegre",
+      "event_short": "Alagamentos",
+      "status_vigencia": "vigente",
+      "date": "16/12/2026",
+      "time": "15:56",
+      "sent_br": "2026-12-16T15:56:00-03:00",
+      "onset_br": "2026-12-16T15:56:00-03:00",
+      "expires_br": "2026-12-16T17:00:00-03:00",
+      "duration_minutes": 64,
+      "duration_hours": 1.07,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 9,
+      "time_since_hours": 0.15,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3200201"
+      ],
+      "affected_municipio_names": [
+        "Alegre"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "204190/2026",
       "entry_id": "204190/2026",
@@ -1583,8 +1807,8 @@
       "duration_minutes": 254,
       "duration_hours": 4.23,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 15,
-      "time_since_hours": 0.25,
+      "time_since_minutes": 20,
+      "time_since_hours": 0.33,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1661,8 +1885,8 @@
       "duration_minutes": 274,
       "duration_hours": 4.57,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 35,
-      "time_since_hours": 0.58,
+      "time_since_minutes": 40,
+      "time_since_hours": 0.67,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1737,8 +1961,8 @@
       "duration_minutes": 293,
       "duration_hours": 4.88,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 54,
-      "time_since_hours": 0.9,
+      "time_since_minutes": 59,
+      "time_since_hours": 0.98,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1813,8 +2037,8 @@
       "duration_minutes": 342,
       "duration_hours": 5.7,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 102,
-      "time_since_hours": 1.7,
+      "time_since_minutes": 107,
+      "time_since_hours": 1.78,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1889,8 +2113,8 @@
       "duration_minutes": 351,
       "duration_hours": 5.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 111,
-      "time_since_hours": 1.85,
+      "time_since_minutes": 117,
+      "time_since_hours": 1.95,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1975,8 +2199,8 @@
       "duration_minutes": 354,
       "duration_hours": 5.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 114,
-      "time_since_hours": 1.9,
+      "time_since_minutes": 119,
+      "time_since_hours": 1.98,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2048,8 +2272,8 @@
       "duration_minutes": 55,
       "duration_hours": 0.92,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 115,
-      "time_since_hours": 1.92,
+      "time_since_minutes": 121,
+      "time_since_hours": 2.02,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2144,8 +2368,8 @@
       "duration_minutes": 406,
       "duration_hours": 6.77,
       "duration_bucket": "6h a 12h",
-      "time_since_minutes": 166,
-      "time_since_hours": 2.77,
+      "time_since_minutes": 171,
+      "time_since_hours": 2.85,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
