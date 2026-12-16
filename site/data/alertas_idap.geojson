@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-16T20:53:01.395388+00:00",
-  "total_alerts": 17,
+  "generated_at": "2026-12-16T20:59:08.654831+00:00",
+  "total_alerts": 15,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.657,
-                -20.216
-              ],
               [
                 -40.658,
                 -20.216
@@ -9367,6 +9363,10 @@
               [
                 -40.657,
                 -20.216
+              ],
+              [
+                -40.658,
+                -20.216
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
           [
             [
               [
-                -40.391,
-                -20.013
-              ],
-              [
                 -40.39,
                 -20.013
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.391,
+                -20.013
+              ],
+              [
+                -40.39,
                 -20.013
               ]
             ]
@@ -89910,218 +89910,6 @@
             [
               -40.761,
               -20.788
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "204217/2026",
-        "entry_id": "204217/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-16T16:54:29-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-16T16:54:29-03:00",
-        "expires": "2026-12-16T17:55:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO  na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
-        "description": "(ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO  na próxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "Iconha/ES",
-        "polygon_raw": "-20.781,-40.812 -20.784,-40.824 -20.793,-40.82 -20.802,-40.809 -20.794,-40.803 -20.79,-40.797 -20.786,-40.792 -20.781,-40.812",
-        "polygon_points": 8,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3202603",
-        "municipio_nome": "Iconha",
-        "municipio_slug": "iconha",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3202603",
-            "municipio_nome": "Iconha",
-            "municipio_slug": "iconha",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "16/12/2026 16:54",
-        "onset_label": "16/12/2026 16:54",
-        "expires_label": "16/12/2026 17:55"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -40.792,
-              -20.786
-            ],
-            [
-              -40.797,
-              -20.79
-            ],
-            [
-              -40.803,
-              -20.794
-            ],
-            [
-              -40.809,
-              -20.802
-            ],
-            [
-              -40.82,
-              -20.793
-            ],
-            [
-              -40.824,
-              -20.784
-            ],
-            [
-              -40.812,
-              -20.781
-            ],
-            [
-              -40.792,
-              -20.786
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "204219/2026",
-        "entry_id": "204219/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-16T16:56:08-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-16T16:56:08-03:00",
-        "expires": "2026-12-16T17:55:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO  nas regioes de Princesa e Rio Novo do Sul na proxima hora. Evite area de risco. Fique atento. Emerge",
-        "description": "ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO  nas regiões de Princesa e Rio Novo do Sul na próxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "ESPÍRITO SANTO/ES",
-        "polygon_raw": "-20.841,-40.94 -20.873,-40.963 -20.896,-40.909 -20.857,-40.891 -20.841,-40.94\n-20.693,-40.934 -20.709,-40.945 -20.716,-40.92 -20.696,-40.906 -20.687,-40.927 -20.693,-40.934",
-        "polygon_points": 11,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3204401",
-        "municipio_nome": "Rio Novo do Sul",
-        "municipio_slug": "rio-novo-do-sul",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3204401",
-            "municipio_nome": "Rio Novo do Sul",
-            "municipio_slug": "rio-novo-do-sul",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "16/12/2026 16:56",
-        "onset_label": "16/12/2026 16:56",
-        "expires_label": "16/12/2026 17:55"
-      },
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                -40.909,
-                -20.896
-              ],
-              [
-                -40.963,
-                -20.873
-              ],
-              [
-                -40.94,
-                -20.841
-              ],
-              [
-                -40.891,
-                -20.857
-              ],
-              [
-                -40.909,
-                -20.896
-              ]
-            ]
-          ],
-          [
-            [
-              [
-                -40.906,
-                -20.696
-              ],
-              [
-                -40.92,
-                -20.716
-              ],
-              [
-                -40.945,
-                -20.709
-              ],
-              [
-                -40.934,
-                -20.693
-              ],
-              [
-                -40.927,
-                -20.687
-              ],
-              [
-                -40.906,
-                -20.696
-              ]
             ]
           ]
         ]
