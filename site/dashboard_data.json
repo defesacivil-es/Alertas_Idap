@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:49:25.351188-03:00",
+  "generated_at": "2026-12-16T17:53:04.623395-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 15,
-    "ultimas24h": 20,
+    "vigentes": 16,
+    "ultimas24h": 21,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 8,
-    "alertasSeverosExtremos": 8,
+    "alertasSeveros": 9,
+    "alertasSeverosExtremos": 9,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 29,
     "municipiosComAlertas": 29
   },
   "latest_alerts": [
+    {
+      "time": "17:45",
+      "date": "16/12/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Brejetuba",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Brejetuba na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "204236/2026",
+      "entry_id": "204236/2026",
+      "sent": "2026-12-16T17:45:28-03:00",
+      "onset": "2026-12-16T17:45:28-03:00",
+      "expires": "2026-12-16T18:45:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Observed",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3201159",
+      "municipio_nome": "Brejetuba",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201159",
+          "municipio_nome": "Brejetuba",
+          "municipio_slug": "brejetuba",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3201159"
+      ],
+      "affected_municipio_names": [
+        "Brejetuba"
+      ]
+    },
     {
       "time": "17:35",
       "date": "16/12/2026",
@@ -1504,52 +1543,13 @@
         "Irupi",
         "Iúna"
       ]
-    },
-    {
-      "time": "16:07",
-      "date": "16/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Severo",
-      "location": "Cachoeiro de Itapemirim",
-      "uf": "ES",
-      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSAS, RAIOS E VENTO  na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
-      "status": "expirado",
-      "identifier": "204201/2026",
-      "entry_id": "204201/2026",
-      "sent": "2026-12-16T16:07:24-03:00",
-      "onset": "2026-12-16T16:07:24-03:00",
-      "expires": "2026-12-16T17:00:00-03:00",
-      "category": "Met",
-      "severity": "Extreme",
-      "urgency": "Expected",
-      "certainty": "Observed",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3201209",
-      "municipio_nome": "Cachoeiro de Itapemirim",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201209",
-          "municipio_nome": "Cachoeiro de Itapemirim",
-          "municipio_slug": "cachoeiro-de-itapemirim",
-          "intersection_area_m2": null
-        }
-      ],
-      "affected_municipio_ids": [
-        "3201209"
-      ],
-      "affected_municipio_names": [
-        "Cachoeiro de Itapemirim"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 20
+      "count": 21
     }
   ],
   "level_distribution": [
@@ -1559,13 +1559,13 @@
     },
     {
       "label": "Severo",
-      "count": 8
+      "count": 9
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 19
+      "count": 20
     },
     {
       "label": "Alagamentos",
@@ -1575,13 +1575,17 @@
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 20
+      "count": 21
     }
   ],
   "municipio_distribution": [
     {
       "municipio": "Cachoeiro de Itapemirim",
       "count": 3
+    },
+    {
+      "municipio": "Brejetuba",
+      "count": 2
     },
     {
       "municipio": "Anchieta",
@@ -1610,10 +1614,6 @@
     {
       "municipio": "Mimoso do Sul",
       "count": 2
-    },
-    {
-      "municipio": "Brejetuba",
-      "count": 1
     },
     {
       "municipio": "Conceição do Castelo",
@@ -1699,7 +1699,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 15
+      "count": 16
     },
     {
       "label": "expirado",
@@ -1709,7 +1709,7 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 20
+      "count": 21
     }
   ],
   "duration_distribution": [
@@ -1719,7 +1719,7 @@
     },
     {
       "label": "Até 2h",
-      "count": 8
+      "count": 9
     },
     {
       "label": "6h a 12h",
@@ -1733,7 +1733,7 @@
     },
     {
       "label": "Até 1h",
-      "count": 5
+      "count": 6
     },
     {
       "label": "3h a 6h",
@@ -1743,10 +1743,81 @@
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 20
+      "count": 21
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "204236/2026",
+      "entry_id": "204236/2026",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-16T17:45:28-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Observed",
+      "onset": "2026-12-16T17:45:28-03:00",
+      "expires": "2026-12-16T18:45:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Brejetuba na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Brejetuba na proxima hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Brejetuba/ES",
+      "polygon_raw": "-20.134,-41.286 -20.149,-41.296 -20.158,-41.294 -20.17,-41.286 -20.176,-41.277 -20.168,-41.275 -20.155,-41.285 -20.149,-41.287 -20.139,-41.282 -20.134,-41.286",
+      "polygon_points": 10,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.282 -20.139, -41.287 -20.149, -41.285 -20.155, -41.275 -20.168, -41.277 -20.176, -41.286 -20.17, -41.294 -20.158, -41.296 -20.149, -41.286 -20.134, -41.282 -20.139))",
+      "municipio_id": "3201159",
+      "municipio_nome": "Brejetuba",
+      "municipio_slug": "brejetuba",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201159",
+          "municipio_nome": "Brejetuba",
+          "municipio_slug": "brejetuba",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Brejetuba",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "16/12/2026",
+      "time": "17:45",
+      "sent_br": "2026-12-16T17:45:28-03:00",
+      "onset_br": "2026-12-16T17:45:28-03:00",
+      "expires_br": "2026-12-16T18:45:00-03:00",
+      "duration_minutes": 59,
+      "duration_hours": 0.98,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 7,
+      "time_since_hours": 0.12,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3201159"
+      ],
+      "affected_municipio_names": [
+        "Brejetuba"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "204232/2026",
       "entry_id": "204232/2026",
@@ -1841,8 +1912,8 @@
       "duration_minutes": 144,
       "duration_hours": 2.4,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 14,
-      "time_since_hours": 0.23,
+      "time_since_minutes": 18,
+      "time_since_hours": 0.3,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -1933,8 +2004,8 @@
       "duration_minutes": 176,
       "duration_hours": 2.93,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 45,
-      "time_since_hours": 0.75,
+      "time_since_minutes": 49,
+      "time_since_hours": 0.82,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2018,8 +2089,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 47,
-      "time_since_hours": 0.78,
+      "time_since_minutes": 50,
+      "time_since_hours": 0.83,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2093,8 +2164,8 @@
       "duration_minutes": 58,
       "duration_hours": 0.97,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 53,
-      "time_since_hours": 0.88,
+      "time_since_minutes": 56,
+      "time_since_hours": 0.93,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2164,8 +2235,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 54,
-      "time_since_hours": 0.9,
+      "time_since_minutes": 58,
+      "time_since_hours": 0.97,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2260,8 +2331,8 @@
       "duration_minutes": 198,
       "duration_hours": 3.3,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 67,
-      "time_since_hours": 1.12,
+      "time_since_minutes": 71,
+      "time_since_hours": 1.18,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2360,8 +2431,8 @@
       "duration_minutes": 205,
       "duration_hours": 3.42,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 75,
-      "time_since_hours": 1.25,
+      "time_since_minutes": 78,
+      "time_since_hours": 1.3,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2435,8 +2506,8 @@
       "duration_minutes": 58,
       "duration_hours": 0.97,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 83,
-      "time_since_hours": 1.38,
+      "time_since_minutes": 86,
+      "time_since_hours": 1.43,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2551,8 +2622,8 @@
       "duration_minutes": 230,
       "duration_hours": 3.83,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 99,
-      "time_since_hours": 1.65,
+      "time_since_minutes": 103,
+      "time_since_hours": 1.72,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2630,8 +2701,8 @@
       "duration_minutes": 52,
       "duration_hours": 0.87,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 102,
-      "time_since_hours": 1.7,
+      "time_since_minutes": 105,
+      "time_since_hours": 1.75,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2701,8 +2772,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 108,
-      "time_since_hours": 1.8,
+      "time_since_minutes": 112,
+      "time_since_hours": 1.87,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2772,8 +2843,8 @@
       "duration_minutes": 64,
       "duration_hours": 1.07,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 113,
-      "time_since_hours": 1.88,
+      "time_since_minutes": 117,
+      "time_since_hours": 1.95,
       "time_since_bucket": "1h a 3h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2858,8 +2929,8 @@
       "duration_minutes": 254,
       "duration_hours": 4.23,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 124,
-      "time_since_hours": 2.07,
+      "time_since_minutes": 127,
+      "time_since_hours": 2.12,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2936,8 +3007,8 @@
       "duration_minutes": 274,
       "duration_hours": 4.57,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 144,
-      "time_since_hours": 2.4,
+      "time_since_minutes": 148,
+      "time_since_hours": 2.47,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3012,8 +3083,8 @@
       "duration_minutes": 293,
       "duration_hours": 4.88,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 163,
-      "time_since_hours": 2.72,
+      "time_since_minutes": 166,
+      "time_since_hours": 2.77,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3088,8 +3159,8 @@
       "duration_minutes": 342,
       "duration_hours": 5.7,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 211,
-      "time_since_hours": 3.52,
+      "time_since_minutes": 215,
+      "time_since_hours": 3.58,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3164,8 +3235,8 @@
       "duration_minutes": 351,
       "duration_hours": 5.85,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 220,
-      "time_since_hours": 3.67,
+      "time_since_minutes": 224,
+      "time_since_hours": 3.73,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3250,8 +3321,8 @@
       "duration_minutes": 354,
       "duration_hours": 5.9,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 223,
-      "time_since_hours": 3.72,
+      "time_since_minutes": 227,
+      "time_since_hours": 3.78,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -3323,8 +3394,8 @@
       "duration_minutes": 55,
       "duration_hours": 0.92,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 224,
-      "time_since_hours": 3.73,
+      "time_since_minutes": 228,
+      "time_since_hours": 3.8,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3419,8 +3490,8 @@
       "duration_minutes": 406,
       "duration_hours": 6.77,
       "duration_bucket": "6h a 12h",
-      "time_since_minutes": 275,
-      "time_since_hours": 4.58,
+      "time_since_minutes": 279,
+      "time_since_hours": 4.65,
       "time_since_bucket": "3h a 6h",
       "is_active": true,
       "affected_municipio_ids": [
