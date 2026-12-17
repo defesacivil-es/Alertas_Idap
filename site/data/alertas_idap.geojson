@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-17T23:24:56.068021+00:00",
-  "total_alerts": 6,
+  "generated_at": "2026-12-17T23:30:26.598350+00:00",
+  "total_alerts": 7,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.68,
-                -20.121
-              ],
               [
                 -40.68,
                 -20.12
@@ -9367,6 +9363,10 @@
               [
                 -40.68,
                 -20.121
+              ],
+              [
+                -40.68,
+                -20.12
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
           [
             [
               [
-                -40.39,
-                -20.014
-              ],
-              [
                 -40.391,
                 -20.014
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.39,
+                -20.014
+              ],
+              [
+                -40.391,
                 -20.014
               ]
             ]
@@ -36265,6 +36265,95 @@
             [
               -41.589,
               -21.006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "204425/2026",
+        "entry_id": "204425/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-17T20:22:58-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "ALAGAMENTOS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-17T20:22:58-03:00",
+        "expires": "2026-12-17T21:20:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES)  ALERTA de RAIOS e CHUVA INTENSA em ESTRELA DO NORTE na proxima 01 hora com risco de alagamentos. Evite area de risco.Emergencia ligue 193.",
+        "description": "(ES)  ALERTA de RAIOS e CHUVA INTENSA em ESTRELA DO NORTE no MUNICIPIO DE CASTELO na proxima 01 hora com risco de alagamentos. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Cachoeiro de Itapemirim/ES, Castelo/ES",
+        "polygon_raw": "-20.571,-41.339 -20.659,-41.276 -20.625,-41.13 -20.532,-41.146 -20.525,-41.278 -20.571,-41.339",
+        "polygon_points": 6,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3201209",
+        "municipio_nome": "Cachoeiro de Itapemirim",
+        "municipio_slug": "cachoeiro-de-itapemirim",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3201209",
+            "municipio_nome": "Cachoeiro de Itapemirim",
+            "municipio_slug": "cachoeiro-de-itapemirim",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "17/12/2026 20:22",
+        "onset_label": "17/12/2026 20:22",
+        "expires_label": "17/12/2026 21:20"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.278,
+              -20.525
+            ],
+            [
+              -41.146,
+              -20.532
+            ],
+            [
+              -41.13,
+              -20.625
+            ],
+            [
+              -41.276,
+              -20.659
+            ],
+            [
+              -41.339,
+              -20.571
+            ],
+            [
+              -41.278,
+              -20.525
             ]
           ]
         ]
