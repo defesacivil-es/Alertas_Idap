@@ -1,12 +1,12 @@
 {
-  "last_run_ts": "20261217_060817",
-  "last_run_iso": "2026-12-17T09:09:35.492695+00:00",
+  "last_run_ts": "20261217_061251",
+  "last_run_iso": "2026-12-17T09:13:51.519165+00:00",
   "last_counts": {
-    "entries": 83,
-    "feed_alerts": 19,
-    "window_alerts": 40,
+    "entries": 84,
+    "feed_alerts": 20,
+    "window_alerts": 41,
     "geojson_features": 11,
-    "history_alerts": 44,
+    "history_alerts": 45,
     "errors": 0,
     "ignored_by_sender": 64
   },
