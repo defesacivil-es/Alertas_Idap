@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-17T08:59:33.866561+00:00",
+  "generated_at": "2026-12-17T09:04:32.538820+00:00",
   "total_alerts": 11,
   "features": [
     {
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.738,
-                -20.188
-              ],
               [
                 -40.739,
                 -20.188
@@ -9367,6 +9363,10 @@
               [
                 -40.738,
                 -20.188
+              ],
+              [
+                -40.739,
+                -20.188
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.326,
-                -20.029
-              ],
-              [
                 -40.327,
                 -20.028
               ],
@@ -9405,16 +9401,16 @@
               [
                 -40.326,
                 -20.029
+              ],
+              [
+                -40.327,
+                -20.028
               ]
             ]
           ],
           [
             [
               [
-                -40.39,
-                -20.014
-              ],
-              [
                 -40.391,
                 -20.014
               ],
@@ -9428,97 +9424,12 @@
               ],
               [
                 -40.39,
+                -20.014
+              ],
+              [
+                -40.391,
                 -20.014
               ]
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "204308/2026",
-        "entry_id": "204308/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-17T04:57:51-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-17T04:57:51-03:00",
-        "expires": "2026-12-17T06:00:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em IBATIBA. Fique atento, Evite area de risco. Emergencia ligue 193",
-        "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em IBATIBA. Fique atento, Evite area de risco. Emergencia ligue 193",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "Ibatiba/ES",
-        "polygon_raw": "-20.218,-41.515 -20.242,-41.52 -20.246,-41.504 -20.232,-41.486 -20.226,-41.491 -20.218,-41.515",
-        "polygon_points": 6,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3202454",
-        "municipio_nome": "Ibatiba",
-        "municipio_slug": "ibatiba",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3202454",
-            "municipio_nome": "Ibatiba",
-            "municipio_slug": "ibatiba",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "17/12/2026 04:57",
-        "onset_label": "17/12/2026 04:57",
-        "expires_label": "17/12/2026 06:00"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -41.491,
-              -20.226
-            ],
-            [
-              -41.486,
-              -20.232
-            ],
-            [
-              -41.504,
-              -20.246
-            ],
-            [
-              -41.52,
-              -20.242
-            ],
-            [
-              -41.515,
-              -20.218
-            ],
-            [
-              -41.491,
-              -20.226
             ]
           ]
         ]
@@ -85803,6 +85714,99 @@
                 -41.716,
                 -21.102
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "204318/2026",
+        "entry_id": "204318/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-17T05:57:39-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Observed",
+        "onset": "2026-12-17T05:57:39-03:00",
+        "expires": "2026-12-17T06:55:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Itarana e Santa Maria.Fique atento. Evite area de risco. Emergencia ligue 193",
+        "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Itarana e Santa Maria.Fique atento. Evite area de risco. Emergencia ligue 193",
+        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Itarana/ES, Santa Maria de Jetibá/ES",
+        "polygon_raw": "-19.974,-40.935 -20.131,-40.93 -20.136,-40.818 -20.032,-40.695 -19.989,-40.808 -19.95,-40.866 -19.974,-40.935",
+        "polygon_points": 7,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3204559",
+        "municipio_nome": "Santa Maria de Jetibá",
+        "municipio_slug": "santa-maria-de-jetiba",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3204559",
+            "municipio_nome": "Santa Maria de Jetibá",
+            "municipio_slug": "santa-maria-de-jetiba",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "17/12/2026 05:57",
+        "onset_label": "17/12/2026 05:57",
+        "expires_label": "17/12/2026 06:55"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.866,
+              -19.95
+            ],
+            [
+              -40.808,
+              -19.989
+            ],
+            [
+              -40.695,
+              -20.032
+            ],
+            [
+              -40.818,
+              -20.136
+            ],
+            [
+              -40.93,
+              -20.131
+            ],
+            [
+              -40.935,
+              -19.974
+            ],
+            [
+              -40.866,
+              -19.95
             ]
           ]
         ]
