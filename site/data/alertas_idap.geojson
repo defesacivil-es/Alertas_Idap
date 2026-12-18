@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-18T01:12:31.845448+00:00",
-  "total_alerts": 17,
+  "generated_at": "2026-12-18T01:17:48.438837+00:00",
+  "total_alerts": 16,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.677,
-                -20.108
-              ],
               [
                 -40.678,
                 -20.107
@@ -9367,6 +9363,10 @@
               [
                 -40.677,
                 -20.108
+              ],
+              [
+                -40.678,
+                -20.107
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.327,
-                -20.028
-              ],
-              [
                 -40.326,
                 -20.028
               ],
@@ -9405,16 +9401,16 @@
               [
                 -40.327,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.028
               ]
             ]
           ],
           [
             [
               [
-                -40.39,
-                -20.014
-              ],
-              [
                 -40.391,
                 -20.014
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.39,
+                -20.014
+              ],
+              [
+                -40.391,
                 -20.014
               ]
             ]
@@ -50593,95 +50593,6 @@
             [
               -40.925,
               -18.441
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "204433/2026",
-        "entry_id": "204433/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-17T21:14:46-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "ALAGAMENTOS",
-        "responseType": "Execute",
-        "urgency": "Expected",
-        "severity": "Extreme",
-        "certainty": "Likely",
-        "onset": "2026-12-17T21:14:46-03:00",
-        "expires": "2026-12-17T22:15:00-03:00",
-        "nivel": "Severo",
-        "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em LARANJA DA TERRA com risco de alagamento na proxima 01 hora. Evite area de risco. Emergencia 193.",
-        "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em LARANJA DA TERRA com risco de alagamento na proxima 01 hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
-        "instruction": "Fique atento. Em casos de emergência ligue 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "Laranja da Terra/ES",
-        "polygon_raw": "-19.889,-41.057 -19.9,-41.073 -19.927,-41.053 -19.912,-41.024 -19.892,-41.021 -19.889,-41.057",
-        "polygon_points": 6,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3203163",
-        "municipio_nome": "Laranja da Terra",
-        "municipio_slug": "laranja-da-terra",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3203163",
-            "municipio_nome": "Laranja da Terra",
-            "municipio_slug": "laranja-da-terra",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": ""
-          }
-        ],
-        "geocode_values": null,
-        "color": "#d62728",
-        "sent_label": "17/12/2026 21:14",
-        "onset_label": "17/12/2026 21:14",
-        "expires_label": "17/12/2026 22:15"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -41.021,
-              -19.892
-            ],
-            [
-              -41.024,
-              -19.912
-            ],
-            [
-              -41.053,
-              -19.927
-            ],
-            [
-              -41.073,
-              -19.9
-            ],
-            [
-              -41.057,
-              -19.889
-            ],
-            [
-              -41.021,
-              -19.892
             ]
           ]
         ]
