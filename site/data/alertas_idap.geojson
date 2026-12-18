@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-18T01:50:12.629133+00:00",
-  "total_alerts": 15,
+  "generated_at": "2026-12-18T01:54:54.628679+00:00",
+  "total_alerts": 16,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.674,
-                -20.103
-              ],
               [
                 -40.674,
                 -20.102
@@ -9367,6 +9363,10 @@
               [
                 -40.674,
                 -20.103
+              ],
+              [
+                -40.674,
+                -20.102
               ]
             ],
             [
@@ -9392,10 +9392,6 @@
             [
               [
                 -40.326,
-                -20.028
-              ],
-              [
-                -40.326,
                 -20.029
               ],
               [
@@ -9405,6 +9401,10 @@
               [
                 -40.326,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.029
               ]
             ]
           ],
@@ -9412,10 +9412,6 @@
             [
               [
                 -40.39,
-                -20.013
-              ],
-              [
-                -40.39,
                 -20.014
               ],
               [
@@ -9429,6 +9425,10 @@
               [
                 -40.39,
                 -20.013
+              ],
+              [
+                -40.39,
+                -20.014
               ]
             ]
           ]
@@ -103535,6 +103535,119 @@
                 -40.637,
                 -19.828
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "204461/2026",
+        "entry_id": "204461/2026",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2026-12-17T22:51:10-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "ALAGAMENTOS",
+        "responseType": "Execute",
+        "urgency": "Expected",
+        "severity": "Extreme",
+        "certainty": "Likely",
+        "onset": "2026-12-17T22:51:10-03:00",
+        "expires": "2026-12-17T23:50:00-03:00",
+        "nivel": "Severo",
+        "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em SANTA TEREZA na proxima 01 hora com risco de alagamento. Evite area de risco.Emergencia ligue 193",
+        "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em SANTA TEREZA na proxima 01 hora com risco de alagamento. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "instruction": "Fique atento. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "Santa Teresa/ES",
+        "polygon_raw": "-19.813,-40.615 -19.79,-40.618 -19.775,-40.622 -19.767,-40.615 -19.773,-40.59 -19.809,-40.585 -19.93,-40.544 -19.954,-40.587 -19.949,-40.627 -19.919,-40.627 -19.889,-40.611 -19.813,-40.615",
+        "polygon_points": 12,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3204609",
+        "municipio_nome": "Santa Teresa",
+        "municipio_slug": "santa-teresa",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3204609",
+            "municipio_nome": "Santa Teresa",
+            "municipio_slug": "santa-teresa",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": ""
+          }
+        ],
+        "geocode_values": null,
+        "color": "#d62728",
+        "sent_label": "17/12/2026 22:51",
+        "onset_label": "17/12/2026 22:51",
+        "expires_label": "17/12/2026 23:50"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.618,
+              -19.79
+            ],
+            [
+              -40.622,
+              -19.775
+            ],
+            [
+              -40.615,
+              -19.767
+            ],
+            [
+              -40.59,
+              -19.773
+            ],
+            [
+              -40.585,
+              -19.809
+            ],
+            [
+              -40.544,
+              -19.93
+            ],
+            [
+              -40.587,
+              -19.954
+            ],
+            [
+              -40.627,
+              -19.949
+            ],
+            [
+              -40.627,
+              -19.919
+            ],
+            [
+              -40.611,
+              -19.889
+            ],
+            [
+              -40.615,
+              -19.813
+            ],
+            [
+              -40.618,
+              -19.79
             ]
           ]
         ]
