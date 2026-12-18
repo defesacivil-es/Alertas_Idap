@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-18T05:26:16.527822+00:00",
-  "total_alerts": 9,
+  "generated_at": "2026-12-18T05:31:02.834647+00:00",
+  "total_alerts": 8,
   "features": [
     {
       "type": "Feature",
@@ -84,10 +84,6 @@
         "coordinates": [
           [
             [
-              [
-                -40.657,
-                -20.09
-              ],
               [
                 -40.656,
                 -20.091
@@ -9367,6 +9363,10 @@
               [
                 -40.657,
                 -20.09
+              ],
+              [
+                -40.656,
+                -20.091
               ]
             ],
             [
@@ -9391,10 +9391,6 @@
           [
             [
               [
-                -40.327,
-                -20.028
-              ],
-              [
                 -40.326,
                 -20.028
               ],
@@ -9405,16 +9401,16 @@
               [
                 -40.327,
                 -20.028
+              ],
+              [
+                -40.326,
+                -20.028
               ]
             ]
           ],
           [
             [
               [
-                -40.39,
-                -20.014
-              ],
-              [
                 -40.391,
                 -20.014
               ],
@@ -9428,6 +9424,10 @@
               ],
               [
                 -40.39,
+                -20.014
+              ],
+              [
+                -40.391,
                 -20.014
               ]
             ]
@@ -85281,171 +85281,6 @@
               [
                 -40.39,
                 -20.014
-              ]
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "identifier": "204489/2026",
-        "entry_id": "204489/2026",
-        "sender": "CENAD-SEDEC",
-        "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2026-12-18T01:36:27-03:00",
-        "status": "Actual",
-        "msgType": "Alert",
-        "category": "Met",
-        "event": "CHUVAS INTENSAS",
-        "responseType": "Execute",
-        "urgency": "Immediate",
-        "severity": "Extreme",
-        "certainty": "Observed",
-        "onset": "2026-12-18T01:36:27-03:00",
-        "expires": "2026-12-18T02:30:00-03:00",
-        "nivel": "Extremo",
-        "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
-        "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-        "contact": "+55 61 2034-4660",
-        "channel_list": "Google",
-        "areaDesc": "ESPÍRITO SANTO/ES",
-        "polygon_raw": "-20.812,-41.178 -20.877,-41.177 -20.881,-40.997 -20.812,-41.178\n-20.452,-41.432 -20.467,-41.434 -20.467,-41.4 -20.454,-41.4 -20.452,-41.432\n-20.577,-41.335 -20.589,-41.333 -20.59,-41.295 -20.576,-41.295 -20.577,-41.335",
-        "polygon_points": 14,
-        "has_geocode": false,
-        "uf_hint": "ES",
-        "region": "SE",
-        "municipio_id": "3201209",
-        "municipio_nome": "Cachoeiro de Itapemirim",
-        "municipio_slug": "cachoeiro-de-itapemirim",
-        "municipio_area_km2": null,
-        "microrregiao_nome": "",
-        "mesorregiao_nome": "",
-        "regiao_imediata_nome": "",
-        "regiao_intermediaria_nome": "",
-        "affected_municipios": [
-          {
-            "municipio_id": "3201209",
-            "municipio_nome": "Cachoeiro de Itapemirim",
-            "municipio_slug": "cachoeiro-de-itapemirim",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": "",
-            "intersection_area_m2": 62803791.75
-          },
-          {
-            "municipio_id": "3201407",
-            "municipio_nome": "Castelo",
-            "municipio_slug": "castelo",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": "",
-            "intersection_area_m2": 5855686.73
-          },
-          {
-            "municipio_id": "3203700",
-            "municipio_nome": "Muniz Freire",
-            "municipio_slug": "muniz-freire",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": "",
-            "intersection_area_m2": 5352481.69
-          },
-          {
-            "municipio_id": "3202801",
-            "municipio_nome": "Itapemirim",
-            "municipio_slug": "itapemirim",
-            "municipio_area_km2": null,
-            "microrregiao_nome": "",
-            "mesorregiao_nome": "",
-            "regiao_imediata_nome": "",
-            "regiao_intermediaria_nome": "",
-            "intersection_area_m2": 4591478.18
-          }
-        ],
-        "geocode_values": null,
-        "color": "#6a0dad",
-        "sent_label": "18/12/2026 01:36",
-        "onset_label": "18/12/2026 01:36",
-        "expires_label": "18/12/2026 02:30"
-      },
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                -41.177,
-                -20.877
-              ],
-              [
-                -41.178,
-                -20.812
-              ],
-              [
-                -40.997,
-                -20.881
-              ],
-              [
-                -41.177,
-                -20.877
-              ]
-            ]
-          ],
-          [
-            [
-              [
-                -41.333,
-                -20.589
-              ],
-              [
-                -41.335,
-                -20.577
-              ],
-              [
-                -41.295,
-                -20.576
-              ],
-              [
-                -41.295,
-                -20.59
-              ],
-              [
-                -41.333,
-                -20.589
-              ]
-            ]
-          ],
-          [
-            [
-              [
-                -41.434,
-                -20.467
-              ],
-              [
-                -41.432,
-                -20.452
-              ],
-              [
-                -41.4,
-                -20.454
-              ],
-              [
-                -41.4,
-                -20.467
-              ],
-              [
-                -41.434,
-                -20.467
               ]
             ]
           ]
