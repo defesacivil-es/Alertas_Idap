@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:32:13.179314-03:00",
+  "generated_at": "2026-12-19T01:38:31.855297-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1032,14 +1032,14 @@
   ],
   "cards": {
     "vigentes": 0,
-    "ultimas24h": 2,
+    "ultimas24h": 1,
     "autoridadesAtivas": 1,
-    "alertasExtremos": 1,
+    "alertasExtremos": 0,
     "alertasSeveros": 1,
-    "alertasSeverosExtremos": 2,
+    "alertasSeverosExtremos": 1,
     "estadosComAlerta": 1,
-    "municipiosOuAreasComAlerta": 5,
-    "municipiosComAlertas": 5
+    "municipiosOuAreasComAlerta": 1,
+    "municipiosComAlertas": 1
   },
   "latest_alerts": [
     {
@@ -1080,150 +1080,67 @@
       "affected_municipio_names": [
         "Vargem Alta"
       ]
-    },
-    {
-      "time": "01:36",
-      "date": "18/12/2026",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "senderNameShort": "DC Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Extremo",
-      "location": "Cachoeiro de Itapemirim",
-      "uf": "ES",
-      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
-      "status": "expirado",
-      "identifier": "204489/2026",
-      "entry_id": "204489/2026",
-      "sent": "2026-12-18T01:36:27-03:00",
-      "onset": "2026-12-18T01:36:27-03:00",
-      "expires": "2026-12-18T02:30:00-03:00",
-      "category": "Met",
-      "severity": "Extreme",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "responseType": "Execute",
-      "channel_list": "Google",
-      "municipio_id": "3201209",
-      "municipio_nome": "Cachoeiro de Itapemirim",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201209",
-          "municipio_nome": "Cachoeiro de Itapemirim",
-          "municipio_slug": "cachoeiro-de-itapemirim",
-          "intersection_area_m2": 62803791.75
-        },
-        {
-          "municipio_id": "3201407",
-          "municipio_nome": "Castelo",
-          "municipio_slug": "castelo",
-          "intersection_area_m2": 5855686.73
-        },
-        {
-          "municipio_id": "3203700",
-          "municipio_nome": "Muniz Freire",
-          "municipio_slug": "muniz-freire",
-          "intersection_area_m2": 5352481.69
-        },
-        {
-          "municipio_id": "3202801",
-          "municipio_nome": "Itapemirim",
-          "municipio_slug": "itapemirim",
-          "intersection_area_m2": 4591478.18
-        }
-      ],
-      "affected_municipio_ids": [
-        "3201209",
-        "3201407",
-        "3203700",
-        "3202801"
-      ],
-      "affected_municipio_names": [
-        "Cachoeiro de Itapemirim",
-        "Castelo",
-        "Muniz Freire",
-        "Itapemirim"
-      ]
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 2
+      "count": 1
     }
   ],
   "level_distribution": [
     {
       "label": "Severo",
       "count": 1
-    },
-    {
-      "label": "Extremo",
-      "count": 1
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 2
+      "count": 1
     }
   ],
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 2
+      "count": 1
     }
   ],
   "municipio_distribution": [
     {
       "municipio": "Vargem Alta",
       "count": 1
-    },
-    {
-      "municipio": "Cachoeiro de Itapemirim",
-      "count": 1
-    },
-    {
-      "municipio": "Castelo",
-      "count": 1
-    },
-    {
-      "municipio": "Muniz Freire",
-      "count": 1
-    },
-    {
-      "municipio": "Itapemirim",
-      "count": 1
     }
   ],
   "status_distribution": [
     {
       "label": "expirado",
-      "count": 2
+      "count": 1
     }
   ],
   "category_distribution": [
     {
       "label": "Met",
-      "count": 2
+      "count": 1
     }
   ],
   "duration_distribution": [
     {
       "label": "Até 2h",
-      "count": 2
+      "count": 1
     }
   ],
   "time_since_distribution": [
     {
       "label": "Mais de 12h",
-      "count": 2
+      "count": 1
     }
   ],
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 2
+      "count": 1
     }
   ],
   "all_alerts": [
@@ -1256,7 +1173,7 @@
       "has_geocode": false,
       "uf_hint": "ES",
       "region": "SE",
-      "geometry_wkt": "MULTIPOLYGON (((-41.009 -20.719, -41.016 -20.719, -41.019 -20.711, -41.037 -20.709, -41.016 -20.699, -41.01 -20.703, -41.009 -20.719)), ((-41.018 -20.675, -41.003 -20.665, -40.988 -20.663, -40.994 -20.667, -41.005 -20.675, -41.014 -20.68, -41.018 -20.675)), ((-41.013 -20.659, -41.029 -20.66, -41.031 -20.654, -41.019 -20.64, -41.014 -20.651, -41.013 -20.659)))",
+      "geometry_wkt": "MULTIPOLYGON (((-41.016 -20.719, -41.019 -20.711, -41.037 -20.709, -41.016 -20.699, -41.01 -20.703, -41.009 -20.719, -41.016 -20.719)), ((-41.003 -20.665, -40.988 -20.663, -40.994 -20.667, -41.005 -20.675, -41.014 -20.68, -41.018 -20.675, -41.003 -20.665)), ((-41.029 -20.66, -41.031 -20.654, -41.019 -20.64, -41.014 -20.651, -41.013 -20.659, -41.029 -20.66)))",
       "municipio_id": "3205036",
       "municipio_nome": "Vargem Alta",
       "municipio_slug": "vargem-alta",
@@ -1286,8 +1203,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 1420,
-      "time_since_hours": 23.67,
+      "time_since_minutes": 1426,
+      "time_since_hours": 23.77,
       "time_since_bucket": "Mais de 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1297,101 +1214,6 @@
         "Vargem Alta"
       ],
       "municipios_count": 1
-    },
-    {
-      "identifier": "204489/2026",
-      "entry_id": "204489/2026",
-      "sender": "CENAD-SEDEC",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "sent": "2026-12-18T01:36:27-03:00",
-      "status": "expirado",
-      "msgType": "Alert",
-      "category": "Met",
-      "event": "CHUVAS INTENSAS",
-      "responseType": "Execute",
-      "urgency": "Immediate",
-      "severity": "Extreme",
-      "certainty": "Observed",
-      "onset": "2026-12-18T01:36:27-03:00",
-      "expires": "2026-12-18T02:30:00-03:00",
-      "nivel": "Extremo",
-      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
-      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
-      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
-      "contact": "+55 61 2034-4660",
-      "channel_list": "Google",
-      "areaDesc": "ESPÍRITO SANTO/ES",
-      "polygon_raw": "-20.812,-41.178 -20.877,-41.177 -20.881,-40.997 -20.812,-41.178\n-20.452,-41.432 -20.467,-41.434 -20.467,-41.4 -20.454,-41.4 -20.452,-41.432\n-20.577,-41.335 -20.589,-41.333 -20.59,-41.295 -20.576,-41.295 -20.577,-41.335",
-      "polygon_points": 14,
-      "has_geocode": false,
-      "uf_hint": "ES",
-      "region": "SE",
-      "geometry_wkt": "MULTIPOLYGON (((-40.997 -20.881, -41.177 -20.877, -41.178 -20.812, -40.997 -20.881)), ((-41.335 -20.577, -41.295 -20.576, -41.295 -20.59, -41.333 -20.589, -41.335 -20.577)), ((-41.432 -20.452, -41.4 -20.454, -41.4 -20.467, -41.434 -20.467, -41.432 -20.452)))",
-      "municipio_id": "3201209",
-      "municipio_nome": "Cachoeiro de Itapemirim",
-      "municipio_slug": "cachoeiro-de-itapemirim",
-      "municipio_area_km2": null,
-      "microrregiao_nome": "",
-      "mesorregiao_nome": "",
-      "regiao_imediata_nome": "",
-      "regiao_intermediaria_nome": "",
-      "affected_municipios": [
-        {
-          "municipio_id": "3201209",
-          "municipio_nome": "Cachoeiro de Itapemirim",
-          "municipio_slug": "cachoeiro-de-itapemirim",
-          "intersection_area_m2": 62803791.75
-        },
-        {
-          "municipio_id": "3201407",
-          "municipio_nome": "Castelo",
-          "municipio_slug": "castelo",
-          "intersection_area_m2": 5855686.73
-        },
-        {
-          "municipio_id": "3203700",
-          "municipio_nome": "Muniz Freire",
-          "municipio_slug": "muniz-freire",
-          "intersection_area_m2": 5352481.69
-        },
-        {
-          "municipio_id": "3202801",
-          "municipio_nome": "Itapemirim",
-          "municipio_slug": "itapemirim",
-          "intersection_area_m2": 4591478.18
-        }
-      ],
-      "geocode_values": null,
-      "uf": "ES",
-      "location": "Cachoeiro de Itapemirim",
-      "event_short": "Chuvas Intensas",
-      "status_vigencia": "expirado",
-      "date": "18/12/2026",
-      "time": "01:36",
-      "sent_br": "2026-12-18T01:36:27-03:00",
-      "onset_br": "2026-12-18T01:36:27-03:00",
-      "expires_br": "2026-12-18T02:30:00-03:00",
-      "duration_minutes": 53,
-      "duration_hours": 0.88,
-      "duration_bucket": "Até 2h",
-      "time_since_minutes": 1435,
-      "time_since_hours": 23.92,
-      "time_since_bucket": "Mais de 12h",
-      "is_active": false,
-      "affected_municipio_ids": [
-        "3201209",
-        "3201407",
-        "3203700",
-        "3202801"
-      ],
-      "affected_municipio_names": [
-        "Cachoeiro de Itapemirim",
-        "Castelo",
-        "Muniz Freire",
-        "Itapemirim"
-      ],
-      "municipios_count": 4
     }
   ]
 }
