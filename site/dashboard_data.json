@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:38:31.855297-03:00",
+  "generated_at": "2026-12-19T01:43:38.611296-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1173,7 +1173,7 @@
       "has_geocode": false,
       "uf_hint": "ES",
       "region": "SE",
-      "geometry_wkt": "MULTIPOLYGON (((-41.016 -20.719, -41.019 -20.711, -41.037 -20.709, -41.016 -20.699, -41.01 -20.703, -41.009 -20.719, -41.016 -20.719)), ((-41.003 -20.665, -40.988 -20.663, -40.994 -20.667, -41.005 -20.675, -41.014 -20.68, -41.018 -20.675, -41.003 -20.665)), ((-41.029 -20.66, -41.031 -20.654, -41.019 -20.64, -41.014 -20.651, -41.013 -20.659, -41.029 -20.66)))",
+      "geometry_wkt": "MULTIPOLYGON (((-41.019 -20.711, -41.037 -20.709, -41.016 -20.699, -41.01 -20.703, -41.009 -20.719, -41.016 -20.719, -41.019 -20.711)), ((-40.988 -20.663, -40.994 -20.667, -41.005 -20.675, -41.014 -20.68, -41.018 -20.675, -41.003 -20.665, -40.988 -20.663)), ((-41.031 -20.654, -41.019 -20.64, -41.014 -20.651, -41.013 -20.659, -41.029 -20.66, -41.031 -20.654)))",
       "municipio_id": "3205036",
       "municipio_nome": "Vargem Alta",
       "municipio_slug": "vargem-alta",
@@ -1203,8 +1203,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 1426,
-      "time_since_hours": 23.77,
+      "time_since_minutes": 1431,
+      "time_since_hours": 23.85,
       "time_since_bucket": "Mais de 12h",
       "is_active": false,
       "affected_municipio_ids": [
