@@ -1,4 +1,2882 @@
 {
   "version": 1,
-  "alerts": []
+  "alerts": [
+    {
+      "identifier": "201987/2026",
+      "entry_id": "201987/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-03T13:28:14-03:00",
+      "onset": "2026-12-03T13:28:14-03:00",
+      "expires": "2026-12-20T20:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204500",
+          "municipio_nome": "Santa Leopoldina",
+          "municipio_slug": "santa-leopoldina",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205002",
+          "municipio_nome": "Serra",
+          "municipio_slug": "serra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Leopoldina",
+      "areaDesc": "Santa Leopoldina/ES, Serra/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Santa Leopoldina e Serra nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e RAJADAS_DE_VENTO em Santa Leopoldina e Serra nas proximas 6 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204303/2026",
+      "entry_id": "204303/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T04:20:47-03:00",
+      "onset": "2026-12-17T04:20:47-03:00",
+      "expires": "2026-12-17T05:15:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 1469682.6
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 711416.04
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 167759.23
+        }
+      ],
+      "municipio_nome": "Irupi",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao do CAPARAO. Fique atento, evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao do CAPARAO. Fique atento, evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204308/2026",
+      "entry_id": "204308/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T04:57:51-03:00",
+      "onset": "2026-12-17T04:57:51-03:00",
+      "expires": "2026-12-17T06:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202454",
+          "municipio_nome": "Ibatiba",
+          "municipio_slug": "ibatiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Ibatiba",
+      "areaDesc": "Ibatiba/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em IBATIBA. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em IBATIBA. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204309/2026",
+      "entry_id": "204309/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:00:41-03:00",
+      "onset": "2026-12-17T05:00:41-03:00",
+      "expires": "2026-12-17T08:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200102",
+          "municipio_nome": "Afonso Cláudio",
+          "municipio_slug": "afonso-claudio",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201159",
+          "municipio_nome": "Brejetuba",
+          "municipio_slug": "brejetuba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Afonso Cláudio",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao Serrana. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao Serrana. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204310/2026",
+      "entry_id": "204310/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:04:33-03:00",
+      "onset": "2026-12-17T05:04:33-03:00",
+      "expires": "2026-12-17T08:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201803",
+          "municipio_nome": "Divino de São Lourenço",
+          "municipio_slug": "divino-de-sao-lourenco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202454",
+          "municipio_nome": "Ibatiba",
+          "municipio_slug": "ibatiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Alegre",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao do Caparao. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao do Caparao. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204311/2026",
+      "entry_id": "204311/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:08:12-03:00",
+      "onset": "2026-12-17T05:08:12-03:00",
+      "expires": "2026-12-17T06:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201159",
+          "municipio_nome": "Brejetuba",
+          "municipio_slug": "brejetuba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Brejetuba",
+      "areaDesc": "Brejetuba/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para Brejetuba. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para Brejetuba. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204312/2026",
+      "entry_id": "204312/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:14:07-03:00",
+      "onset": "2026-12-17T05:14:07-03:00",
+      "expires": "2026-12-17T08:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201407",
+          "municipio_nome": "Castelo",
+          "municipio_slug": "castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201704",
+          "municipio_nome": "Conceição do Castelo",
+          "municipio_slug": "conceicao-do-castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205069",
+          "municipio_nome": "Venda Nova do Imigrante",
+          "municipio_slug": "venda-nova-do-imigrante",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Castelo",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao Serrana. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao Serrana. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204313/2026",
+      "entry_id": "204313/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:23:31-03:00",
+      "onset": "2026-12-17T05:23:31-03:00",
+      "expires": "2026-12-17T06:25:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200102",
+          "municipio_nome": "Afonso Cláudio",
+          "municipio_slug": "afonso-claudio",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Afonso Cláudio",
+      "areaDesc": "Afonso Cláudio/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para Afonso Claudio. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para Afonso Claudio. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204314/2026",
+      "entry_id": "204314/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:31:08-03:00",
+      "onset": "2026-12-17T05:31:08-03:00",
+      "expires": "2026-12-17T06:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Muniz Freire",
+      "areaDesc": "Muniz Freire/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para Muniz Freire. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para Muniz Freire. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204315/2026",
+      "entry_id": "204315/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:32:44-03:00",
+      "onset": "2026-12-17T05:32:44-03:00",
+      "expires": "2026-12-17T06:35:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201704",
+          "municipio_nome": "Conceição do Castelo",
+          "municipio_slug": "conceicao-do-castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Conceição do Castelo",
+      "areaDesc": "Conceição do Castelo/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para Conceicao do Castelo. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para Conceicao do Castelo. Fique atento, Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204316/2026",
+      "entry_id": "204316/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:34:43-03:00",
+      "onset": "2026-12-17T05:34:43-03:00",
+      "expires": "2026-12-17T09:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200805",
+          "municipio_nome": "Baixo Guandu",
+          "municipio_slug": "baixo-guandu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201902",
+          "municipio_nome": "Domingos Martins",
+          "municipio_slug": "domingos-martins",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202702",
+          "municipio_nome": "Itaguaçu",
+          "municipio_slug": "itaguacu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202900",
+          "municipio_nome": "Itarana",
+          "municipio_slug": "itarana",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204559",
+          "municipio_nome": "Santa Maria de Jetibá",
+          "municipio_slug": "santa-maria-de-jetiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Baixo Guandu",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao Serrana nas proximas 04hrs. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO para a regiao Serrana nas proximas 04hrs. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204317/2026",
+      "entry_id": "204317/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:52:59-03:00",
+      "onset": "2026-12-17T05:52:59-03:00",
+      "expires": "2026-12-17T09:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200508",
+          "municipio_nome": "Apiacá",
+          "municipio_slug": "apiaca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201100",
+          "municipio_nome": "Bom Jesus do Norte",
+          "municipio_slug": "bom-jesus-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203106",
+          "municipio_nome": "Jerônimo Monteiro",
+          "municipio_slug": "jeronimo-monteiro",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Apiacá",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao sul nas proximas 04 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao sul nas proximas 04 horas. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204318/2026",
+      "entry_id": "204318/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T05:57:39-03:00",
+      "onset": "2026-12-17T05:57:39-03:00",
+      "expires": "2026-12-17T06:55:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204559",
+          "municipio_nome": "Santa Maria de Jetibá",
+          "municipio_slug": "santa-maria-de-jetiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Maria de Jetibá",
+      "areaDesc": "Itarana/ES, Santa Maria de Jetibá/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Itarana e Santa Maria.Fique atento. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Itarana e Santa Maria.Fique atento. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204320/2026",
+      "entry_id": "204320/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T06:07:25-03:00",
+      "onset": "2026-12-17T06:07:25-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204609",
+          "municipio_nome": "Santa Teresa",
+          "municipio_slug": "santa-teresa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204955",
+          "municipio_nome": "São Roque do Canaã",
+          "municipio_slug": "sao-roque-do-canaa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Teresa",
+      "areaDesc": "Santa Teresa/ES, São Roque do Canaã/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao serrana nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao serrana nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204321/2026",
+      "entry_id": "204321/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T06:18:50-03:00",
+      "onset": "2026-12-17T06:18:50-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203346",
+          "municipio_nome": "Marechal Floriano",
+          "municipio_slug": "marechal-floriano",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205036",
+          "municipio_nome": "Vargem Alta",
+          "municipio_slug": "vargem-alta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Cachoeiro de Itapemirim",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao sul e serrana nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao sul e serrana nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204322/2026",
+      "entry_id": "204322/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T06:25:00-03:00",
+      "onset": "2026-12-17T06:25:00-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201506",
+          "municipio_nome": "Colatina",
+          "municipio_slug": "colatina",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Colatina",
+      "areaDesc": "Colatina/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Colatina nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Colatina nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204324/2026",
+      "entry_id": "204324/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T06:34:01-03:00",
+      "onset": "2026-12-17T06:34:01-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200300",
+          "municipio_nome": "Alfredo Chaves",
+          "municipio_slug": "alfredo-chaves",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202207",
+          "municipio_nome": "Fundão",
+          "municipio_slug": "fundao",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202504",
+          "municipio_nome": "Ibiraçu",
+          "municipio_slug": "ibiracu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202603",
+          "municipio_nome": "Iconha",
+          "municipio_slug": "iconha",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203130",
+          "municipio_nome": "João Neiva",
+          "municipio_slug": "joao-neiva",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204401",
+          "municipio_nome": "Rio Novo do Sul",
+          "municipio_slug": "rio-novo-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205101",
+          "municipio_nome": "Viana",
+          "municipio_slug": "viana",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Alfredo Chaves",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao central metropolitana nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao central metropolitana nas proximas 05 horas. Evite area de risco. Emergencia ligue 193",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204325/2026",
+      "entry_id": "204325/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T06:59:48-03:00",
+      "onset": "2026-12-17T06:59:48-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201308",
+          "municipio_nome": "Cariacica",
+          "municipio_slug": "cariacica",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205002",
+          "municipio_nome": "Serra",
+          "municipio_slug": "serra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205200",
+          "municipio_nome": "Vila Velha",
+          "municipio_slug": "vila-velha",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205309",
+          "municipio_nome": "Vitória",
+          "municipio_slug": "vitoria",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Cariacica",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO nas regioes de Cariacica, Serra, Vitoria e Vila Velha nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e VENTO nas regioes de Cariacica, Serra, Vitória e Vila Velha nas proximas 05 horas.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204326/2026",
+      "entry_id": "204326/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T07:08:19-03:00",
+      "onset": "2026-12-17T07:08:19-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200706",
+          "municipio_nome": "Atilio Vivacqua",
+          "municipio_slug": "atilio-vivacqua",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Atilio Vivacqua",
+      "areaDesc": "Atilio Vivacqua/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao de Atilio Vivacqua nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao de Atilio Vivacqua nas proximas 05 horas.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204329/2026",
+      "entry_id": "204329/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T07:25:25-03:00",
+      "onset": "2026-12-17T07:25:25-03:00",
+      "expires": "2026-12-17T12:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200409",
+          "municipio_nome": "Anchieta",
+          "municipio_slug": "anchieta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202405",
+          "municipio_nome": "Guarapari",
+          "municipio_slug": "guarapari",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202801",
+          "municipio_nome": "Itapemirim",
+          "municipio_slug": "itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203320",
+          "municipio_nome": "Marataízes",
+          "municipio_slug": "marataizes",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204203",
+          "municipio_nome": "Piúma",
+          "municipio_slug": "piuma",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204302",
+          "municipio_nome": "Presidente Kennedy",
+          "municipio_slug": "presidente-kennedy",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Anchieta",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao LITORAL SUL nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao LITORAL SUL nas proximas 05 horas.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204331/2026",
+      "entry_id": "204331/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T07:39:56-03:00",
+      "onset": "2026-12-17T07:39:56-03:00",
+      "expires": "2026-12-17T12:35:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200607",
+          "municipio_nome": "Aracruz",
+          "municipio_slug": "aracruz",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Aracruz",
+      "areaDesc": "Aracruz/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao de Aracruz nas proximas 05 horas. Proteja-se. Emergencia ligue 193.",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao de Aracruz nas proximas 05 horas.",
+      "instruction": "Proteja-se. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204399/2026",
+      "entry_id": "204399/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T17:49:34-03:00",
+      "onset": "2026-12-17T17:49:34-03:00",
+      "expires": "2026-12-17T22:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201803",
+          "municipio_nome": "Divino de São Lourenço",
+          "municipio_slug": "divino-de-sao-lourenco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Divino de São Lourenço",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao do CAPARAO nas proximas 04 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193",
+      "description": "(ES) ALERTA de CHUVA, RAIOS e VENTO na regiao do CAPARAÓ nas proximas 04 horas.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204409/2026",
+      "entry_id": "204409/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T18:51:56-03:00",
+      "onset": "2026-12-17T18:51:56-03:00",
+      "expires": "2026-12-17T22:50:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202454",
+          "municipio_nome": "Ibatiba",
+          "municipio_slug": "ibatiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Ibatiba",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE na regiao do CAPARAO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE na regiao do CAPARAO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204412/2026",
+      "entry_id": "204412/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T19:00:42-03:00",
+      "onset": "2026-12-17T19:00:42-03:00",
+      "expires": "2026-12-17T23:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Alegre",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE em ALEGRE nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE em ALEGRE nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204414/2026",
+      "entry_id": "204414/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T19:06:49-03:00",
+      "onset": "2026-12-17T19:06:49-03:00",
+      "expires": "2026-12-17T23:05:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203304",
+          "municipio_nome": "Mantenópolis",
+          "municipio_slug": "mantenopolis",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Mantenópolis",
+      "areaDesc": "Mantenópolis/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE em MANTENOPOLIS nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE em MANTENOPOLIS nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204417/2026",
+      "entry_id": "204417/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T19:12:11-03:00",
+      "onset": "2026-12-17T19:12:11-03:00",
+      "expires": "2026-12-17T23:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201100",
+          "municipio_nome": "Bom Jesus do Norte",
+          "municipio_slug": "bom-jesus-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203106",
+          "municipio_nome": "Jerônimo Monteiro",
+          "municipio_slug": "jeronimo-monteiro",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Alegre",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE na regiao do CAPARAO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA e VENTO FORTE na regiao do CAPARAO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204425/2026",
+      "entry_id": "204425/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T20:22:58-03:00",
+      "onset": "2026-12-17T20:22:58-03:00",
+      "expires": "2026-12-17T21:20:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Cachoeiro de Itapemirim",
+      "areaDesc": "Cachoeiro de Itapemirim/ES, Castelo/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS e CHUVA INTENSA em ESTRELA DO NORTE na proxima 01 hora com risco de alagamentos. Evite area de risco.Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS e CHUVA INTENSA em ESTRELA DO NORTE no MUNICIPIO DE CASTELO na proxima 01 hora com risco de alagamentos. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204428/2026",
+      "entry_id": "204428/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T20:30:30-03:00",
+      "onset": "2026-12-17T20:30:30-03:00",
+      "expires": "2026-12-17T21:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203304",
+          "municipio_nome": "Mantenópolis",
+          "municipio_slug": "mantenopolis",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Mantenópolis",
+      "areaDesc": "Mantenópolis/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS E CHUVA INTENSA no distrito de SAO GERALDO em MANTENOPOLIS na proxima 01 horas. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS E CHUVA INTENSA no distrito de SAO GERALDO em MANTENOPOLIS na proxima 01 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204430/2026",
+      "entry_id": "204430/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T20:44:07-03:00",
+      "onset": "2026-12-17T20:44:07-03:00",
+      "expires": "2026-12-18T00:45:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200102",
+          "municipio_nome": "Afonso Cláudio",
+          "municipio_slug": "afonso-claudio",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200805",
+          "municipio_nome": "Baixo Guandu",
+          "municipio_slug": "baixo-guandu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Afonso Cláudio",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, VENTOS E CHUVA INTENSA   na regiao CENTRO OESTE E SERRANA proximas 04 horas. Evite area de risco.  Emergencia 193.",
+      "description": "(ES)  ALERTA de RAIOS, VENTOS E CHUVA INTENSA   na regiao CENTRO OESTE E SERRANA proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204431/2026",
+      "entry_id": "204431/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:02:42-03:00",
+      "onset": "2026-12-17T21:02:42-03:00",
+      "expires": "2026-12-18T01:05:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200169",
+          "municipio_nome": "Água Doce do Norte",
+          "municipio_slug": "agua-doce-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202108",
+          "municipio_nome": "Ecoporanga",
+          "municipio_slug": "ecoporanga",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Água Doce do Norte",
+      "areaDesc": "Ecoporanga/ES, Água Doce do Norte/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, VENTO E CHUVA INTENSA  em ECOPORANGA e AGUA DOCE DO NORTE nas proximas 04 horas. Evite area de risco.  Emergencia ligue 193",
+      "description": "(ES)  ALERTA de RAIOS, VENTO E CHUVA INTENSA  em ECOPORANGA e AGUA DOCE DO NORTE nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204432/2026",
+      "entry_id": "204432/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:11:49-03:00",
+      "onset": "2026-12-17T21:11:49-03:00",
+      "expires": "2026-12-17T22:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200805",
+          "municipio_nome": "Baixo Guandu",
+          "municipio_slug": "baixo-guandu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Baixo Guandu",
+      "areaDesc": "Baixo Guandu/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS e CHUVA INTENSA no distrito de VILA NOVA DE  BANANAL com risco de alagamentos na proxima 01 hora. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS e CHUVA INTENSA no distrito de VILA NOVA DE  BANANAL com risco de alagamentos na proxima 01 hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204433/2026",
+      "entry_id": "204433/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:14:46-03:00",
+      "onset": "2026-12-17T21:14:46-03:00",
+      "expires": "2026-12-17T22:15:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Laranja da Terra",
+      "areaDesc": "Laranja da Terra/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em LARANJA DA TERRA com risco de alagamento na proxima 01 hora. Evite area de risco. Emergencia 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em LARANJA DA TERRA com risco de alagamento na proxima 01 hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204436/2026",
+      "entry_id": "204436/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:17:39-03:00",
+      "onset": "2026-12-17T21:17:39-03:00",
+      "expires": "2026-12-18T01:20:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3205036",
+          "municipio_nome": "Vargem Alta",
+          "municipio_slug": "vargem-alta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Vargem Alta",
+      "areaDesc": "Vargem Alta/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em VARGEM ALTA nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em VARGEM ALTA nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204438/2026",
+      "entry_id": "204438/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:32:29-03:00",
+      "onset": "2026-12-17T21:32:29-03:00",
+      "expires": "2026-12-18T01:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202702",
+          "municipio_nome": "Itaguaçu",
+          "municipio_slug": "itaguacu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202900",
+          "municipio_nome": "Itarana",
+          "municipio_slug": "itarana",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Itaguaçu",
+      "areaDesc": "Itarana/ES, Itaguaçu/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em ITARANA e ITAGUACU nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em ITARANA e ITAGUACU nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204441/2026",
+      "entry_id": "204441/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:41:46-03:00",
+      "onset": "2026-12-17T21:41:46-03:00",
+      "expires": "2026-12-17T22:45:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200805",
+          "municipio_nome": "Baixo Guandu",
+          "municipio_slug": "baixo-guandu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Baixo Guandu",
+      "areaDesc": "Baixo Guandu/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA  e VENTO em Baixo Guandu na proxima 01 hora com risco de alagamentos. Emergencia ligue 193",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA  e VENTO em Baixo Guandu na proxima 01 hora com risco de alagamentos. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204442/2026",
+      "entry_id": "204442/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:47:10-03:00",
+      "onset": "2026-12-17T21:47:10-03:00",
+      "expires": "2026-12-17T22:45:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202900",
+          "municipio_nome": "Itarana",
+          "municipio_slug": "itarana",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Itarana",
+      "areaDesc": "Itarana/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em ITARANA na proxima 01 hora com risco de alagamento. Evite area de risco.  Emergencia ligue 193",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em ITARANA na proxima 01 hora com risco de alagamento. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204443/2026",
+      "entry_id": "204443/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:51:35-03:00",
+      "onset": "2026-12-17T21:51:35-03:00",
+      "expires": "2026-12-17T22:50:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203163",
+          "municipio_nome": "Laranja da Terra",
+          "municipio_slug": "laranja-da-terra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Laranja da Terra",
+      "areaDesc": "Laranja da Terra/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Sobreiro - Itarana na proxima  hora. Fique atento as orientacoes da Defesa Civil. Emergencia lig",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Sobreiro - Itarana na próxima  hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204444/2026",
+      "entry_id": "204444/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:52:49-03:00",
+      "onset": "2026-12-17T21:52:49-03:00",
+      "expires": "2026-12-18T01:50:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200136",
+          "municipio_nome": "Águia Branca",
+          "municipio_slug": "aguia-branca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200359",
+          "municipio_nome": "Alto Rio Novo",
+          "municipio_slug": "alto-rio-novo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200904",
+          "municipio_nome": "Barra de São Francisco",
+          "municipio_slug": "barra-de-sao-francisco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201506",
+          "municipio_nome": "Colatina",
+          "municipio_slug": "colatina",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202256",
+          "municipio_nome": "Governador Lindenberg",
+          "municipio_slug": "governador-lindenberg",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203353",
+          "municipio_nome": "Marilândia",
+          "municipio_slug": "marilandia",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204005",
+          "municipio_nome": "Pancas",
+          "municipio_slug": "pancas",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204658",
+          "municipio_nome": "São Domingos do Norte",
+          "municipio_slug": "sao-domingos-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Águia Branca",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  nas regioes CENTRO OESTE e NOROESTE nas proximas 04 horas. Evite area de risco. Emergecia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em BARRA DE SAO FRANCISCO, PANCAS, ALTO RIO NOVO, COLATINA, MARILANDIA, AGUIA BRANCA, SAO DOMINGOS DO NORTE E GOVERNADOR LINDNBERG nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204445/2026",
+      "entry_id": "204445/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T21:54:35-03:00",
+      "onset": "2026-12-17T21:54:35-03:00",
+      "expires": "2026-12-17T22:55:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200805",
+          "municipio_nome": "Baixo Guandu",
+          "municipio_slug": "baixo-guandu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Baixo Guandu",
+      "areaDesc": "Baixo Guandu/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Ibituba na proxima  hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de Ibituba na próxima  hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204447/2026",
+      "entry_id": "204447/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:02:07-03:00",
+      "onset": "2026-12-17T22:02:07-03:00",
+      "expires": "2026-12-17T23:05:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202702",
+          "municipio_nome": "Itaguaçu",
+          "municipio_slug": "itaguacu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Itaguaçu",
+      "areaDesc": "Itaguaçu/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em ITAGUACU na proxima 01 hora com risco de alagamento. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em ITAGUACU na proxima 01 hora com risco de alagamento. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204448/2026",
+      "entry_id": "204448/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:06:23-03:00",
+      "onset": "2026-12-17T22:06:23-03:00",
+      "expires": "2026-12-18T02:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204609",
+          "municipio_nome": "Santa Teresa",
+          "municipio_slug": "santa-teresa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204955",
+          "municipio_nome": "São Roque do Canaã",
+          "municipio_slug": "sao-roque-do-canaa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Teresa",
+      "areaDesc": "Santa Teresa/ES, São Roque do Canaã/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Santa Teresa e Sao Roque do Canaa nas proximas 04 horas. Fique atento as orientacoes da DC. Emergencia 193",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Santa Teresa e São Roque do Canaã nas proximas 04 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204449/2026",
+      "entry_id": "204449/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:17:55-03:00",
+      "onset": "2026-12-17T22:17:55-03:00",
+      "expires": "2026-12-17T23:15:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204955",
+          "municipio_nome": "São Roque do Canaã",
+          "municipio_slug": "sao-roque-do-canaa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "São Roque do Canaã",
+      "areaDesc": "São Roque do Canaã/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Sao Roque do Canaa na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia 193",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em São Roque do Canaã na próxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204452/2026",
+      "entry_id": "204452/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:23:22-03:00",
+      "onset": "2026-12-17T22:23:22-03:00",
+      "expires": "2026-12-17T23:25:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201506",
+          "municipio_nome": "Colatina",
+          "municipio_slug": "colatina",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Colatina",
+      "areaDesc": "Colatina/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO em COLATINA na proxima 01 hora com risco de alagamentos. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO em COLATINA na proxima 01 hora com risco de alagamentos. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204459/2026",
+      "entry_id": "204459/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:39:54-03:00",
+      "onset": "2026-12-17T22:39:54-03:00",
+      "expires": "2026-12-17T23:35:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204609",
+          "municipio_nome": "Santa Teresa",
+          "municipio_slug": "santa-teresa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Teresa",
+      "areaDesc": "Santa Teresa/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em SANTA TEREZA na proxima 01 hora com risco de alagamento. Evite area de risco. Emergencia ligue 19",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em SANTA TEREZA na proxima 01 hora com risco de alagamento. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204461/2026",
+      "entry_id": "204461/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:51:10-03:00",
+      "onset": "2026-12-17T22:51:10-03:00",
+      "expires": "2026-12-17T23:50:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204609",
+          "municipio_nome": "Santa Teresa",
+          "municipio_slug": "santa-teresa",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Teresa",
+      "areaDesc": "Santa Teresa/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em SANTA TEREZA na proxima 01 hora com risco de alagamento. Evite area de risco.Emergencia ligue 193",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em SANTA TEREZA na proxima 01 hora com risco de alagamento. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204462/2026",
+      "entry_id": "204462/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T22:54:18-03:00",
+      "onset": "2026-12-17T22:54:18-03:00",
+      "expires": "2026-12-18T01:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203130",
+          "municipio_nome": "João Neiva",
+          "municipio_slug": "joao-neiva",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "João Neiva",
+      "areaDesc": "João Neiva/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Joao Neiva nas proximas 02 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 19",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em João Neiva nas proximas 02 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204465/2026",
+      "entry_id": "204465/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:05:33-03:00",
+      "onset": "2026-12-17T23:05:33-03:00",
+      "expires": "2026-12-18T00:05:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202108",
+          "municipio_nome": "Ecoporanga",
+          "municipio_slug": "ecoporanga",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Ecoporanga",
+      "areaDesc": "Ecoporanga/ES",
+      "event": "ALAGAMENTOS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO em ECOPORANGA na proxima 01 hora com risco de alagamento. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO em ECOPORANGA na proxima 01 hora com risco de alagamento. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204466/2026",
+      "entry_id": "204466/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:14:06-03:00",
+      "onset": "2026-12-17T23:14:06-03:00",
+      "expires": "2026-12-18T03:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203908",
+          "municipio_nome": "Nova Venécia",
+          "municipio_slug": "nova-venecia",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204708",
+          "municipio_nome": "São Gabriel da Palha",
+          "municipio_slug": "sao-gabriel-da-palha",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205176",
+          "municipio_nome": "Vila Valério",
+          "municipio_slug": "vila-valerio",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Nova Venécia",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em NOVA VENECIA, SAO GABRIEL DA PALHA E VILA VALERIO nas proximas 04 horas. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em NOVA VENECIA, SAO GABRIEL DA PALHA E VILA VALERIO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204467/2026",
+      "entry_id": "204467/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:14:18-03:00",
+      "onset": "2026-12-17T23:14:18-03:00",
+      "expires": "2026-12-18T01:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202207",
+          "municipio_nome": "Fundão",
+          "municipio_slug": "fundao",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202504",
+          "municipio_nome": "Ibiraçu",
+          "municipio_slug": "ibiracu",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Fundão",
+      "areaDesc": "Ibiraçu/ES, Fundão/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Ibiracu e Fundao nas proximas 02 horas.Fique atento as orientacoes da Defesa Civil. Emergencia 193",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Ibiraçu e Fundão nas proximas 02 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204468/2026",
+      "entry_id": "204468/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:16:10-03:00",
+      "onset": "2026-12-17T23:16:10-03:00",
+      "expires": "2026-12-18T03:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200607",
+          "municipio_nome": "Aracruz",
+          "municipio_slug": "aracruz",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Aracruz",
+      "areaDesc": "Aracruz/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Aracruz nas proximas 04 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Aracruz nas proximas 04 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204470/2026",
+      "entry_id": "204470/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:20:06-03:00",
+      "onset": "2026-12-17T23:20:06-03:00",
+      "expires": "2026-12-18T05:15:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200300",
+          "municipio_nome": "Alfredo Chaves",
+          "municipio_slug": "alfredo-chaves",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200409",
+          "municipio_nome": "Anchieta",
+          "municipio_slug": "anchieta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200508",
+          "municipio_nome": "Apiacá",
+          "municipio_slug": "apiaca",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3200706",
+          "municipio_nome": "Atilio Vivacqua",
+          "municipio_slug": "atilio-vivacqua",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201100",
+          "municipio_nome": "Bom Jesus do Norte",
+          "municipio_slug": "bom-jesus-do-norte",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201407",
+          "municipio_nome": "Castelo",
+          "municipio_slug": "castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201803",
+          "municipio_nome": "Divino de São Lourenço",
+          "municipio_slug": "divino-de-sao-lourenco",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202454",
+          "municipio_nome": "Ibatiba",
+          "municipio_slug": "ibatiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202553",
+          "municipio_nome": "Ibitirama",
+          "municipio_slug": "ibitirama",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202603",
+          "municipio_nome": "Iconha",
+          "municipio_slug": "iconha",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202801",
+          "municipio_nome": "Itapemirim",
+          "municipio_slug": "itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203106",
+          "municipio_nome": "Jerônimo Monteiro",
+          "municipio_slug": "jeronimo-monteiro",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203320",
+          "municipio_nome": "Marataízes",
+          "municipio_slug": "marataizes",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203403",
+          "municipio_nome": "Mimoso do Sul",
+          "municipio_slug": "mimoso-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203809",
+          "municipio_nome": "Muqui",
+          "municipio_slug": "muqui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204203",
+          "municipio_nome": "Piúma",
+          "municipio_slug": "piuma",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204302",
+          "municipio_nome": "Presidente Kennedy",
+          "municipio_slug": "presidente-kennedy",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204401",
+          "municipio_nome": "Rio Novo do Sul",
+          "municipio_slug": "rio-novo-do-sul",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205036",
+          "municipio_nome": "Vargem Alta",
+          "municipio_slug": "vargem-alta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Alegre",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA PERSISTENTE e VENTO  na regiao SUL e CAPARAO nas proximas 06 horas. Evite area de risco. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA PERSISTENTE e VENTO  na regiao SUL e CAPARAO nas proximas 06 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204471/2026",
+      "entry_id": "204471/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:24:08-03:00",
+      "onset": "2026-12-17T23:24:08-03:00",
+      "expires": "2026-12-18T06:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201159",
+          "municipio_nome": "Brejetuba",
+          "municipio_slug": "brejetuba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201704",
+          "municipio_nome": "Conceição do Castelo",
+          "municipio_slug": "conceicao-do-castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3201902",
+          "municipio_nome": "Domingos Martins",
+          "municipio_slug": "domingos-martins",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3203346",
+          "municipio_nome": "Marechal Floriano",
+          "municipio_slug": "marechal-floriano",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204500",
+          "municipio_nome": "Santa Leopoldina",
+          "municipio_slug": "santa-leopoldina",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3204559",
+          "municipio_nome": "Santa Maria de Jetibá",
+          "municipio_slug": "santa-maria-de-jetiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205069",
+          "municipio_nome": "Venda Nova do Imigrante",
+          "municipio_slug": "venda-nova-do-imigrante",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Brejetuba",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO para a regiao serrana nas proximas 07 horas. Proteja-se. Emergencia 193",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO para a região serrana nas proximas 07 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204472/2026",
+      "entry_id": "204472/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:25:03-03:00",
+      "onset": "2026-12-17T23:25:03-03:00",
+      "expires": "2026-12-18T06:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3205150",
+          "municipio_nome": "Vila Pavão",
+          "municipio_slug": "vila-pavao",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Vila Pavão",
+      "areaDesc": "Vila Pavão/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO para Vila Pavao nas proximas 07 horas. Fique atento as orientacoes da Defesa Civil. Emergencia 193",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO para Vila Pavão nas proximas 07 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204476/2026",
+      "entry_id": "204476/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-17T23:53:48-03:00",
+      "onset": "2026-12-17T23:53:48-03:00",
+      "expires": "2026-12-18T01:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204500",
+          "municipio_nome": "Santa Leopoldina",
+          "municipio_slug": "santa-leopoldina",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Santa Leopoldina",
+      "areaDesc": "Santa Leopoldina/ES, Serra/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Santa Leopoldina na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 19",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Santa Leopoldina na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204477/2026",
+      "entry_id": "204477/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:10:36-03:00",
+      "onset": "2026-12-18T00:10:36-03:00",
+      "expires": "2026-12-18T01:10:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3200201",
+          "municipio_nome": "Alegre",
+          "municipio_slug": "alegre",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Alegre",
+      "areaDesc": "Alegre/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Alegre na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Alegre na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204478/2026",
+      "entry_id": "204478/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:25:39-03:00",
+      "onset": "2026-12-18T00:25:39-03:00",
+      "expires": "2026-12-18T01:20:00-03:00",
+      "affected_municipios": null,
+      "municipio_nome": null,
+      "areaDesc": "mapa",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204479/2026",
+      "entry_id": "204479/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:29:02-03:00",
+      "onset": "2026-12-18T00:29:02-03:00",
+      "expires": "2026-12-18T01:25:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202454",
+          "municipio_nome": "Ibatiba",
+          "municipio_slug": "ibatiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 108358471.97
+        },
+        {
+          "municipio_id": "3203007",
+          "municipio_nome": "Iúna",
+          "municipio_slug": "iuna",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 57579318.01
+        },
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 967888.94
+        }
+      ],
+      "municipio_nome": "Ibatiba",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204480/2026",
+      "entry_id": "204480/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:30:28-03:00",
+      "onset": "2026-12-18T00:30:28-03:00",
+      "expires": "2026-12-18T06:00:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201308",
+          "municipio_nome": "Cariacica",
+          "municipio_slug": "cariacica",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3205002",
+          "municipio_nome": "Serra",
+          "municipio_slug": "serra",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Cariacica",
+      "areaDesc": "Cariacica/ES, Serra/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Cariacica e Serra nas proximas 06 horas. Fique atento as orientacoes da Defesa Civil. Emergencia193",
+      "description": "ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Cariacica e Serra nas proximas 06 horas. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204481/2026",
+      "entry_id": "204481/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:32:12-03:00",
+      "onset": "2026-12-18T00:32:12-03:00",
+      "expires": "2026-12-18T01:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202454",
+          "municipio_nome": "Ibatiba",
+          "municipio_slug": "ibatiba",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Ibatiba",
+      "areaDesc": "Ibatiba/ES, Irupi/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Santa Cruz de Irupi na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue",
+      "description": "ES)  ALERTA de CHUVA INTENSA, RAIOS e VENTO em Santa Cruz de Irupi na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204484/2026",
+      "entry_id": "204484/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:37:22-03:00",
+      "onset": "2026-12-18T00:37:22-03:00",
+      "expires": "2026-12-18T01:35:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202009",
+          "municipio_nome": "Dores do Rio Preto",
+          "municipio_slug": "dores-do-rio-preto",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        },
+        {
+          "municipio_id": "3202306",
+          "municipio_nome": "Guaçuí",
+          "municipio_slug": "guacui",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Dores do Rio Preto",
+      "areaDesc": "Guaçuí/ES, Dores do Rio Preto/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de CAPARAO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na regiao de CAPARAÓ na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204485/2026",
+      "entry_id": "204485/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:41:07-03:00",
+      "onset": "2026-12-18T00:41:07-03:00",
+      "expires": "2026-12-18T01:40:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3203106",
+          "municipio_nome": "Jerônimo Monteiro",
+          "municipio_slug": "jeronimo-monteiro",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Jerônimo Monteiro",
+      "areaDesc": "Jerônimo Monteiro/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Jeronimo Monteiro na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Jerônimo Monteiro na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204486/2026",
+      "entry_id": "204486/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T00:45:19-03:00",
+      "onset": "2026-12-18T00:45:19-03:00",
+      "expires": "2026-12-18T01:40:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Irupi",
+      "areaDesc": "Irupi/ES, Iúna/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em IRUPI E IUNA na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em IRUPI E IÚNA na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204488/2026",
+      "entry_id": "204488/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T01:28:14-03:00",
+      "onset": "2026-12-18T01:28:14-03:00",
+      "expires": "2026-12-18T02:25:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201407",
+          "municipio_nome": "Castelo",
+          "municipio_slug": "castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Castelo",
+      "areaDesc": "Castelo/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Castelo na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Castelo na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204489/2026",
+      "entry_id": "204489/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T01:36:27-03:00",
+      "onset": "2026-12-18T01:36:27-03:00",
+      "expires": "2026-12-18T02:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3201209",
+          "municipio_nome": "Cachoeiro de Itapemirim",
+          "municipio_slug": "cachoeiro-de-itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 62803791.75
+        },
+        {
+          "municipio_id": "3201407",
+          "municipio_nome": "Castelo",
+          "municipio_slug": "castelo",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 5855686.73
+        },
+        {
+          "municipio_id": "3203700",
+          "municipio_nome": "Muniz Freire",
+          "municipio_slug": "muniz-freire",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 5352481.69
+        },
+        {
+          "municipio_id": "3202801",
+          "municipio_nome": "Itapemirim",
+          "municipio_slug": "itapemirim",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": "",
+          "intersection_area_m2": 4591478.18
+        }
+      ],
+      "municipio_nome": "Cachoeiro de Itapemirim",
+      "areaDesc": "ESPÍRITO SANTO/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Extremo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204490/2026",
+      "entry_id": "204490/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-18T01:52:03-03:00",
+      "onset": "2026-12-18T01:52:03-03:00",
+      "expires": "2026-12-18T02:50:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3205036",
+          "municipio_nome": "Vargem Alta",
+          "municipio_slug": "vargem-alta",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "Vargem Alta",
+      "areaDesc": "Vargem Alta/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em VArgem Alta na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Vargem Alta na proxima hora. Fique atento as orientacoes da Defesa Civil. Emergencia ligue 193.",
+      "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+      "channel_list": "Google"
+    },
+    {
+      "identifier": "204925/2026",
+      "entry_id": "204925/2026",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2026-12-19T19:20:31-03:00",
+      "onset": "2026-12-19T19:20:31-03:00",
+      "expires": "2026-12-19T22:30:00-03:00",
+      "affected_municipios": [
+        {
+          "municipio_id": "3204807",
+          "municipio_nome": "São José do Calçado",
+          "municipio_slug": "sao-jose-do-calcado",
+          "municipio_area_km2": null,
+          "microrregiao_nome": "",
+          "mesorregiao_nome": "",
+          "regiao_imediata_nome": "",
+          "regiao_intermediaria_nome": ""
+        }
+      ],
+      "municipio_nome": "São José do Calçado",
+      "areaDesc": "São José do Calçado/ES",
+      "event": "CHUVAS INTENSAS",
+      "nivel": "Médio",
+      "headline": "Defesa Civil:(ES)  ALERTA de CHUVA, RAIOS e VENTO em Sao Jose do Calcado nas proximas 03 horas. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de CHUVA, RAIOS e VENTO em Sao Jose do Calcado nas proximas 03 horas. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento as orientacoes da Defesa Civil. Em casos de emergência ligue 193.",
+      "channel_list": "Google"
+    }
+  ]
 }
