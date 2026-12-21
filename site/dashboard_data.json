@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:06:08.875856-03:00",
+  "generated_at": "2026-12-21T02:10:29.542413-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1408,8 +1408,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 594,
-      "time_since_hours": 9.9,
+      "time_since_minutes": 599,
+      "time_since_hours": 9.98,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1494,8 +1494,8 @@
       "duration_minutes": 184,
       "duration_hours": 3.07,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 610,
-      "time_since_hours": 10.17,
+      "time_since_minutes": 614,
+      "time_since_hours": 10.23,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1567,8 +1567,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 614,
-      "time_since_hours": 10.23,
+      "time_since_minutes": 618,
+      "time_since_hours": 10.3,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1653,8 +1653,8 @@
       "duration_minutes": 182,
       "duration_hours": 3.03,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 698,
-      "time_since_hours": 11.63,
+      "time_since_minutes": 703,
+      "time_since_hours": 11.72,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1726,8 +1726,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 701,
-      "time_since_hours": 11.68,
+      "time_since_minutes": 705,
+      "time_since_hours": 11.75,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
