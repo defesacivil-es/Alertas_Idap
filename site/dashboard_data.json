@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:45:16.994859-03:00",
+  "generated_at": "2026-12-21T01:49:29.620703-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1408,8 +1408,8 @@
       "duration_minutes": 178,
       "duration_hours": 2.97,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 573,
-      "time_since_hours": 9.55,
+      "time_since_minutes": 578,
+      "time_since_hours": 9.63,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1494,8 +1494,8 @@
       "duration_minutes": 184,
       "duration_hours": 3.07,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 589,
-      "time_since_hours": 9.82,
+      "time_since_minutes": 593,
+      "time_since_hours": 9.88,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1567,8 +1567,8 @@
       "duration_minutes": 57,
       "duration_hours": 0.95,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 593,
-      "time_since_hours": 9.88,
+      "time_since_minutes": 597,
+      "time_since_hours": 9.95,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1653,8 +1653,8 @@
       "duration_minutes": 182,
       "duration_hours": 3.03,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 677,
-      "time_since_hours": 11.28,
+      "time_since_minutes": 682,
+      "time_since_hours": 11.37,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -1726,8 +1726,8 @@
       "duration_minutes": 60,
       "duration_hours": 1.0,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 680,
-      "time_since_hours": 11.33,
+      "time_since_minutes": 684,
+      "time_since_hours": 11.4,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
