@@ -1,14 +1,14 @@
 {
-  "last_run_ts": "20261222_203943",
-  "last_run_iso": "2026-12-22T23:40:40.761403+00:00",
+  "last_run_ts": "20261222_204452",
+  "last_run_iso": "2026-12-22T23:45:50.192551+00:00",
   "last_counts": {
-    "entries": 142,
+    "entries": 141,
     "feed_alerts": 0,
     "window_alerts": 0,
     "geojson_features": 0,
     "history_alerts": 5,
     "errors": 0,
-    "ignored_by_sender": 142
+    "ignored_by_sender": 141
   },
   "history_path": ".cache/historico_alertas.json",
   "window_hours": 24,
