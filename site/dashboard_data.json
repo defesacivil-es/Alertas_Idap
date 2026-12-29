@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:54:43.021013-03:00",
+  "generated_at": "2026-12-28T21:00:19.634215-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -2589,8 +2589,8 @@
       "duration_minutes": 801,
       "duration_hours": 13.35,
       "duration_bucket": "12h a 24h",
-      "time_since_minutes": 616,
-      "time_since_hours": 10.27,
+      "time_since_minutes": 621,
+      "time_since_hours": 10.35,
       "time_since_bucket": "6h a 12h",
       "is_active": true,
       "affected_municipio_ids": [
