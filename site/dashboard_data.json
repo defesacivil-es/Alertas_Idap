@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:06:36.981608-03:00",
+  "generated_at": "2027-01-01T19:11:49.114540-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -2281,12 +2281,16 @@
   ],
   "time_since_distribution": [
     {
-      "label": "Até 1h",
+      "label": "6h a 12h",
       "count": 2
     },
     {
-      "label": "6h a 12h",
-      "count": 2
+      "label": "Até 1h",
+      "count": 1
+    },
+    {
+      "label": "1h a 3h",
+      "count": 1
     },
     {
       "label": "3h a 6h",
@@ -2359,8 +2363,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 26,
-      "time_since_hours": 0.43,
+      "time_since_minutes": 31,
+      "time_since_hours": 0.52,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2475,9 +2479,9 @@
       "duration_minutes": 237,
       "duration_hours": 3.95,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 59,
-      "time_since_hours": 0.98,
-      "time_since_bucket": "Até 1h",
+      "time_since_minutes": 64,
+      "time_since_hours": 1.07,
+      "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
         "3202454",
@@ -2566,8 +2570,8 @@
       "duration_minutes": 184,
       "duration_hours": 3.07,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 201,
-      "time_since_hours": 3.35,
+      "time_since_minutes": 206,
+      "time_since_hours": 3.43,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2646,8 +2650,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 496,
-      "time_since_hours": 8.27,
+      "time_since_minutes": 501,
+      "time_since_hours": 8.35,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3179,8 +3183,8 @@
       "duration_minutes": 789,
       "duration_hours": 13.15,
       "duration_bucket": "12h a 24h",
-      "time_since_minutes": 501,
-      "time_since_hours": 8.35,
+      "time_since_minutes": 506,
+      "time_since_hours": 8.43,
       "time_since_bucket": "6h a 12h",
       "is_active": true,
       "affected_municipio_ids": [
