@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2027-01-01T18:47:16.917497+00:00",
-  "total_alerts": 1,
+  "generated_at": "2027-01-01T18:52:05.415293+00:00",
+  "total_alerts": 2,
   "features": [
     {
       "type": "Feature",
@@ -28885,6 +28885,114 @@
                 -40.223,
                 -20.253
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "identifier": "206864/2027",
+        "entry_id": "206864/2027",
+        "sender": "CENAD-SEDEC",
+        "senderName": "Defesa Civil Estadual do Espírito Santo",
+        "sent": "2027-01-01T15:45:35-03:00",
+        "status": "Actual",
+        "msgType": "Alert",
+        "category": "Met",
+        "event": "CHUVAS INTENSAS",
+        "responseType": "Execute",
+        "urgency": "Immediate",
+        "severity": "Moderate",
+        "certainty": "Observed",
+        "onset": "2027-01-01T15:45:35-03:00",
+        "expires": "2027-01-01T18:50:00-03:00",
+        "nivel": "Médio",
+        "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA  INTENSA e VENTO  na regiao SUL nas proximas 03 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "description": "(ES)  ALERTA de RAIOS, CHUVA  INTENSA e VENTO  na região SUL nas proximas 03 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
+        "instruction": "Fique atento. Em casos de emergência ligue 193.",
+        "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+        "contact": "+55 61 2034-4660",
+        "channel_list": "Google",
+        "areaDesc": "ESPÍRITO SANTO/ES",
+        "polygon_raw": "-20.567,-41.097 -20.605,-41.208 -20.768,-41.147 -20.709,-41.034 -20.567,-41.097",
+        "polygon_points": 5,
+        "has_geocode": false,
+        "uf_hint": "ES",
+        "region": "SE",
+        "municipio_id": "3201209",
+        "municipio_nome": "Cachoeiro de Itapemirim",
+        "municipio_slug": "cachoeiro-de-itapemirim",
+        "municipio_area_km2": null,
+        "microrregiao_nome": "",
+        "mesorregiao_nome": "",
+        "regiao_imediata_nome": "",
+        "regiao_intermediaria_nome": "",
+        "affected_municipios": [
+          {
+            "municipio_id": "3201209",
+            "municipio_nome": "Cachoeiro de Itapemirim",
+            "municipio_slug": "cachoeiro-de-itapemirim",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 139081314.49
+          },
+          {
+            "municipio_id": "3201407",
+            "municipio_nome": "Castelo",
+            "municipio_slug": "castelo",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 65941284.01
+          },
+          {
+            "municipio_id": "3205036",
+            "municipio_nome": "Vargem Alta",
+            "municipio_slug": "vargem-alta",
+            "municipio_area_km2": null,
+            "microrregiao_nome": "",
+            "mesorregiao_nome": "",
+            "regiao_imediata_nome": "",
+            "regiao_intermediaria_nome": "",
+            "intersection_area_m2": 26802177.99
+          }
+        ],
+        "geocode_values": null,
+        "color": "#ffd92f",
+        "sent_label": "01/01/2027 15:45",
+        "onset_label": "01/01/2027 15:45",
+        "expires_label": "01/01/2027 18:50"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.034,
+              -20.709
+            ],
+            [
+              -41.147,
+              -20.768
+            ],
+            [
+              -41.208,
+              -20.605
+            ],
+            [
+              -41.097,
+              -20.567
+            ],
+            [
+              -41.034,
+              -20.709
             ]
           ]
         ]
