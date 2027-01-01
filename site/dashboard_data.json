@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:41:40.610643-03:00",
+  "generated_at": "2027-01-01T18:45:43.041168-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,17 +1031,56 @@
     }
   ],
   "cards": {
-    "vigentes": 3,
-    "ultimas24h": 4,
+    "vigentes": 4,
+    "ultimas24h": 5,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
-    "alertasSeveros": 0,
-    "alertasSeverosExtremos": 0,
+    "alertasSeveros": 1,
+    "alertasSeverosExtremos": 1,
     "estadosComAlerta": 1,
     "municipiosOuAreasComAlerta": 78,
     "municipiosComAlertas": 78
   },
   "latest_alerts": [
+    {
+      "time": "18:40",
+      "date": "01/01/2027",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "senderNameShort": "DC Espírito Santo",
+      "event": "Chuvas Intensas",
+      "nivel": "Severo",
+      "location": "Irupi",
+      "uf": "ES",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO em IRUPI na proxima 01 hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "status": "vigente",
+      "identifier": "206927/2027",
+      "entry_id": "206927/2027",
+      "sent": "2027-01-01T18:40:18-03:00",
+      "onset": "2027-01-01T18:40:18-03:00",
+      "expires": "2027-01-01T19:40:00-03:00",
+      "category": "Met",
+      "severity": "Extreme",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "responseType": "Execute",
+      "channel_list": "Google",
+      "municipio_id": "3202652",
+      "municipio_nome": "Irupi",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "intersection_area_m2": null
+        }
+      ],
+      "affected_municipio_ids": [
+        "3202652"
+      ],
+      "affected_municipio_names": [
+        "Irupi"
+      ]
+    },
     {
       "time": "18:07",
       "date": "01/01/2027",
@@ -1867,19 +1906,23 @@
     {
       "name": "Defesa Civil Estadual do Espírito Santo",
       "short_name": "DC Espírito Santo",
-      "count": 4
+      "count": 5
     }
   ],
   "level_distribution": [
     {
       "label": "Médio",
       "count": 4
+    },
+    {
+      "label": "Severo",
+      "count": 1
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 3
+      "count": 4
     },
     {
       "label": "Onda De Calor",
@@ -1889,20 +1932,20 @@
   "uf_distribution": [
     {
       "uf": "ES",
-      "count": 4
+      "count": 5
     }
   ],
   "municipio_distribution": [
+    {
+      "municipio": "Irupi",
+      "count": 3
+    },
     {
       "municipio": "Ibatiba",
       "count": 2
     },
     {
       "municipio": "Ibitirama",
-      "count": 2
-    },
-    {
-      "municipio": "Irupi",
       "count": 2
     },
     {
@@ -2209,7 +2252,7 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 3
+      "count": 4
     },
     {
       "label": "expirado",
@@ -2219,17 +2262,17 @@
   "category_distribution": [
     {
       "label": "Met",
-      "count": 4
+      "count": 5
     }
   ],
   "duration_distribution": [
     {
-      "label": "2h a 6h",
+      "label": "Até 2h",
       "count": 2
     },
     {
-      "label": "Até 2h",
-      "count": 1
+      "label": "2h a 6h",
+      "count": 2
     },
     {
       "label": "12h a 24h",
@@ -2238,12 +2281,12 @@
   ],
   "time_since_distribution": [
     {
-      "label": "6h a 12h",
+      "label": "Até 1h",
       "count": 2
     },
     {
-      "label": "Até 1h",
-      "count": 1
+      "label": "6h a 12h",
+      "count": 2
     },
     {
       "label": "1h a 3h",
@@ -2253,10 +2296,81 @@
   "channel_distribution": [
     {
       "label": "Google",
-      "count": 4
+      "count": 5
     }
   ],
   "all_alerts": [
+    {
+      "identifier": "206927/2027",
+      "entry_id": "206927/2027",
+      "sender": "CENAD-SEDEC",
+      "senderName": "Defesa Civil Estadual do Espírito Santo",
+      "sent": "2027-01-01T18:40:18-03:00",
+      "status": "vigente",
+      "msgType": "Alert",
+      "category": "Met",
+      "event": "CHUVAS INTENSAS",
+      "responseType": "Execute",
+      "urgency": "Expected",
+      "severity": "Extreme",
+      "certainty": "Likely",
+      "onset": "2027-01-01T18:40:18-03:00",
+      "expires": "2027-01-01T19:40:00-03:00",
+      "nivel": "Severo",
+      "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO em IRUPI na proxima 01 hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "description": "(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO no distrito de SANTA CRUZ DE IRUPI  na proximas 01 hora. Evite area de risco. Fique atento. Emergencia ligue 193.",
+      "instruction": "Fique atento. Em casos de emergência ligue 193.",
+      "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
+      "contact": "+55 61 2034-4660",
+      "channel_list": "Google",
+      "areaDesc": "Irupi/ES",
+      "polygon_raw": "-20.274,-41.683 -20.291,-41.698 -20.318,-41.709 -20.331,-41.712 -20.326,-41.723 -20.341,-41.711 -20.335,-41.691 -20.317,-41.694 -20.315,-41.685 -20.302,-41.69 -20.274,-41.683",
+      "polygon_points": 11,
+      "has_geocode": false,
+      "uf_hint": "ES",
+      "region": "SE",
+      "geometry_wkt": "POLYGON ((-41.69 -20.302, -41.685 -20.315, -41.694 -20.317, -41.691 -20.335, -41.711 -20.341, -41.723 -20.326, -41.712 -20.331, -41.709 -20.318, -41.698 -20.291, -41.683 -20.274, -41.69 -20.302))",
+      "municipio_id": "3202652",
+      "municipio_nome": "Irupi",
+      "municipio_slug": "irupi",
+      "municipio_area_km2": null,
+      "microrregiao_nome": "",
+      "mesorregiao_nome": "",
+      "regiao_imediata_nome": "",
+      "regiao_intermediaria_nome": "",
+      "affected_municipios": [
+        {
+          "municipio_id": "3202652",
+          "municipio_nome": "Irupi",
+          "municipio_slug": "irupi",
+          "intersection_area_m2": null
+        }
+      ],
+      "geocode_values": null,
+      "uf": "ES",
+      "location": "Irupi",
+      "event_short": "Chuvas Intensas",
+      "status_vigencia": "vigente",
+      "date": "01/01/2027",
+      "time": "18:40",
+      "sent_br": "2027-01-01T18:40:18-03:00",
+      "onset_br": "2027-01-01T18:40:18-03:00",
+      "expires_br": "2027-01-01T19:40:00-03:00",
+      "duration_minutes": 59,
+      "duration_hours": 0.98,
+      "duration_bucket": "Até 2h",
+      "time_since_minutes": 5,
+      "time_since_hours": 0.08,
+      "time_since_bucket": "Até 1h",
+      "is_active": true,
+      "affected_municipio_ids": [
+        "3202652"
+      ],
+      "affected_municipio_names": [
+        "Irupi"
+      ],
+      "municipios_count": 1
+    },
     {
       "identifier": "206912/2027",
       "entry_id": "206912/2027",
@@ -2361,8 +2475,8 @@
       "duration_minutes": 237,
       "duration_hours": 3.95,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 34,
-      "time_since_hours": 0.57,
+      "time_since_minutes": 38,
+      "time_since_hours": 0.63,
       "time_since_bucket": "Até 1h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2452,8 +2566,8 @@
       "duration_minutes": 184,
       "duration_hours": 3.07,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 176,
-      "time_since_hours": 2.93,
+      "time_since_minutes": 180,
+      "time_since_hours": 3.0,
       "time_since_bucket": "1h a 3h",
       "is_active": true,
       "affected_municipio_ids": [
@@ -2532,8 +2646,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 471,
-      "time_since_hours": 7.85,
+      "time_since_minutes": 475,
+      "time_since_hours": 7.92,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3065,8 +3179,8 @@
       "duration_minutes": 789,
       "duration_hours": 13.15,
       "duration_bucket": "12h a 24h",
-      "time_since_minutes": 476,
-      "time_since_hours": 7.93,
+      "time_since_minutes": 480,
+      "time_since_hours": 8.0,
       "time_since_bucket": "6h a 12h",
       "is_active": true,
       "affected_municipio_ids": [
