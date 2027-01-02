@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:03:35.853817-03:00",
+  "generated_at": "2027-01-01T22:08:42.914541-03:00",
   "source": ".cache/historico_alertas.json",
   "target_senderName": "Defesa Civil Estadual do Espírito Santo",
   "target_senderNames": [
@@ -1031,7 +1031,7 @@
     }
   ],
   "cards": {
-    "vigentes": 2,
+    "vigentes": 1,
     "ultimas24h": 5,
     "autoridadesAtivas": 1,
     "alertasExtremos": 0,
@@ -1091,7 +1091,7 @@
       "location": "Ibatiba",
       "uf": "ES",
       "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA MODERADA e VENTO na regiao do CAPARAO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
-      "status": "vigente",
+      "status": "expirado",
       "identifier": "206912/2027",
       "entry_id": "206912/2027",
       "sent": "2027-01-01T18:07:09-03:00",
@@ -2252,11 +2252,11 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 2
+      "count": 1
     },
     {
       "label": "expirado",
-      "count": 3
+      "count": 4
     }
   ],
   "category_distribution": [
@@ -2355,8 +2355,8 @@
       "duration_minutes": 59,
       "duration_hours": 0.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 203,
-      "time_since_hours": 3.38,
+      "time_since_minutes": 208,
+      "time_since_hours": 3.47,
       "time_since_bucket": "3h a 6h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2373,7 +2373,7 @@
       "sender": "CENAD-SEDEC",
       "senderName": "Defesa Civil Estadual do Espírito Santo",
       "sent": "2027-01-01T18:07:09-03:00",
-      "status": "vigente",
+      "status": "expirado",
       "msgType": "Alert",
       "category": "Met",
       "event": "CHUVAS INTENSAS",
@@ -2462,7 +2462,7 @@
       "uf": "ES",
       "location": "Ibatiba",
       "event_short": "Chuvas Intensas",
-      "status_vigencia": "vigente",
+      "status_vigencia": "expirado",
       "date": "01/01/2027",
       "time": "18:07",
       "sent_br": "2027-01-01T18:07:09-03:00",
@@ -2471,10 +2471,10 @@
       "duration_minutes": 237,
       "duration_hours": 3.95,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 236,
-      "time_since_hours": 3.93,
+      "time_since_minutes": 241,
+      "time_since_hours": 4.02,
       "time_since_bucket": "3h a 6h",
-      "is_active": true,
+      "is_active": false,
       "affected_municipio_ids": [
         "3202454",
         "3202553",
@@ -2562,8 +2562,8 @@
       "duration_minutes": 184,
       "duration_hours": 3.07,
       "duration_bucket": "2h a 6h",
-      "time_since_minutes": 378,
-      "time_since_hours": 6.3,
+      "time_since_minutes": 383,
+      "time_since_hours": 6.38,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -2642,8 +2642,8 @@
       "duration_minutes": 119,
       "duration_hours": 1.98,
       "duration_bucket": "Até 2h",
-      "time_since_minutes": 673,
-      "time_since_hours": 11.22,
+      "time_since_minutes": 678,
+      "time_since_hours": 11.3,
       "time_since_bucket": "6h a 12h",
       "is_active": false,
       "affected_municipio_ids": [
@@ -3175,8 +3175,8 @@
       "duration_minutes": 789,
       "duration_hours": 13.15,
       "duration_bucket": "12h a 24h",
-      "time_since_minutes": 678,
-      "time_since_hours": 11.3,
+      "time_since_minutes": 683,
+      "time_since_hours": 11.38,
       "time_since_bucket": "6h a 12h",
       "is_active": true,
       "affected_municipio_ids": [
