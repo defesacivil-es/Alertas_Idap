@@ -1,16 +1,16 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2027-01-02T11:07:49.149244+00:00",
+  "generated_at": "2027-01-02T11:12:23.912954+00:00",
   "total_alerts": 1,
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "identifier": "207003/2027",
-        "entry_id": "207003/2027",
+        "identifier": "207014/2027",
+        "entry_id": "207014/2027",
         "sender": "CENAD-SEDEC",
         "senderName": "Defesa Civil Estadual do Espírito Santo",
-        "sent": "2027-01-02T05:13:59-03:00",
+        "sent": "2027-01-02T08:07:21-03:00",
         "status": "Actual",
         "msgType": "Alert",
         "category": "Met",
@@ -18,13 +18,13 @@
         "responseType": "Execute",
         "urgency": "Immediate",
         "severity": "Moderate",
-        "certainty": "Observed",
-        "onset": "2027-01-02T05:13:59-03:00",
-        "expires": "2027-01-02T08:10:00-03:00",
+        "certainty": "Likely",
+        "onset": "2027-01-02T08:07:21-03:00",
+        "expires": "2027-01-02T10:00:00-03:00",
         "nivel": "Médio",
-        "headline": "Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA e VENTO em Serra e Fundao nas proximas 03 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
-        "description": "(ES)  ALERTA de RAIOS, CHUVA e VENTO em Serra e Fundão nas proximas 03 horas. Evite area de risco. Fique atento. Emergencia ligue 193.",
-        "instruction": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+        "headline": "Defesa Civil:(ES) ALERTA de CHUVA, RAIOS e VENTO nas regioes de Serra e Fundao nas proximas 02 horas. Fique atento. Emergencia ligue 193.",
+        "description": "(ES) ALERTA de CHUVA, RAIOS e VENTO nas regiões de Serra e Fundão nas próximas 02 horas.",
+        "instruction": "Fique atento. Em casos de emergência ligue 193.",
         "web": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir",
         "contact": "+55 61 2034-4660",
         "channel_list": "Google",
@@ -75,9 +75,9 @@
           }
         ],
         "color": "#ffd92f",
-        "sent_label": "02/01/2027 05:13",
-        "onset_label": "02/01/2027 05:13",
-        "expires_label": "02/01/2027 08:10"
+        "sent_label": "02/01/2027 08:07",
+        "onset_label": "02/01/2027 08:07",
+        "expires_label": "02/01/2027 10:00"
       },
       "geometry": {
         "type": "Polygon",
